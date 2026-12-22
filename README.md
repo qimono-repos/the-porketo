@@ -1,106 +1,52 @@
-# Trading
+# BORSO
 
-> ## ⚠️ MANDATORY FIRST READ — every agent and the operator
->
-> **Before recommending, scoring or executing any BUY or HARVEST, read [`DECISIONS/strategy/2026-10-16-buy-and-harvest-decision-criteria.md`](DECISIONS/strategy/2026-10-16-buy-and-harvest-decision-criteria.md).** It is the single source of truth for decision criteria. It binds ChatGPT, Claude, Grok, Gemini, any other model, and the human operator alike.
->
-> - **BUY** → look at the **market**: the dip from the recent swing high (last ~2 months) **and** the news, always both together.
-> - **HARVEST** → look at **your own lot**: current lot value vs its material anchor (what was actually paid).
->
-> Never mix the two yardsticks. Measuring a buy-side dip against a lot's anchor is the error that created this rule (2026-10-16, NVDAB).
+**Finance at Qimono (TM): the trading lab, the book, and the apps around it.**
 
-> ## ⏱ CHECKPOINT ROUTINE — every slot
->
-> Slot status lives in the book's **`Slots` tab** (summary on `Dashboard!A18`): `UP TO DATE`, `CATCH UP · N units` or `AHEAD · WAIT`.
-> Follow [`protocols/catch-up-process.md`](protocols/catch-up-process.md): time → latest move → harvest → invest → log the slot.
-> When ahead, follow [`protocols/ahead-wait-process.md`](protocols/ahead-wait-process.md).
-> To size a catch-up batch with any AI, paste [`AI/prompts/catch-up-investment-batch.md`](AI/prompts/catch-up-investment-batch.md). The owed number is **units** (× 0.75 = USDC), never dollars.
-> The price worker refreshes at 03:00, 09:00, 15:00 and 21:00 Halifax, one hour before each slot (04, 10, 16, 22). So at every slot, the Prices tab is at most an hour old.
+> The artwork is on its way: [QIM-49](https://linear.app/qimono-workspace/issue/QIM-49) adds `assets/borso-mascots.png`.
 
-A model-independent trading research, knowledge, experimentation, and decision system.
+The pig closes a deal, the beaver writes the trade into the iPad ledger, and the meerkat, standing on a stack of coins, spots a rising candle and points it out to the pig.
 
-## Core Principle
+A BORSO group of Qimono (TM): one Linear initiative, one monorepo, one wiki.
 
-> The knowledge belongs to the project, not to the model.
+- **Linear initiative:** [BORSO](https://linear.app/qimono-workspace/initiative/borso-0b934aa49e34)
+- **Rules:** [FUNDAMENTO](https://github.com/qimono-repos/fundamento)
 
-Markdown is the durable knowledge layer.
+## What lives here
 
-Obsidian is the human-facing knowledge interface.
+| Folder | Member | What it is | Mascot | Linear project |
+|---|---|---|---|---|
+| [`the-porketo/`](the-porketo/) | THE-PORKETO | trading, investment and financial automation laboratory | Pork | [THE-PORKETO](https://linear.app/qimono-workspace/project/the-porketo-83a449525af6) |
+| [`QimonoPortfolio/`](QimonoPortfolio/) | QimonoPortfolio | native SwiftUI iPad app for the trading book | Beaver (proposed) | [THE-PORKETO](https://linear.app/qimono-workspace/project/the-porketo-83a449525af6) |
+| [`porketo76qimono76/`](porketo76qimono76/) | porketo76qimono76 | watchlist dashboard built with Grok App Builder | Meerkat (proposed) | [THE-PORKETO](https://linear.app/qimono-workspace/project/the-porketo-83a449525af6) |
 
-Git provides history and reversibility.
+Each member keeps its own README, `AGENTS.md` and `wiki/` in its folder. Their
+full Git history came along: `git log -- <folder>` shows it.
 
-AI systems are interchangeable collaborators.
+## The name
 
-## Repository Structure
+**BORSO** is Esperanto for *stock exchange*. Short, clean ASCII, and it
+sounds like what it is in most European languages (Börse, bourse, borsa).
 
-- AI/ - AI collaboration and handoff material
-- MARKET/ - Market knowledge and observations
-- RESEARCH/ - Research
-- STRATEGIES/ - Trading and investment strategies
-- WATCHLISTS/ - Active areas of interest
-- THESIS/ - Investment and market theses
-- RISK/ - Risk management
-- PORTFOLIO/ - Portfolio structure and reviews
-- TRADING/ - Trade planning and execution
-- JOURNAL/ - Trading journal
-- BACKTESTS/ - Backtesting
-- EXPERIMENTS/ - Hypothesis-driven experiments
-- DATA/ - Data
-- EVIDENCE/ - Evidence supporting conclusions
-- INSIGHTS/ - Durable insights and lessons
-- DECISIONS/ - Important decisions and their reasoning
-- SPECS/ - Specifications
-- REFERENCES/ - External references
-- CONVERSATIONS/ - AI conversation archive
-- REPORTS/ - Periodic reports
-- OPS/ - Operational tooling
-- ARCHIVE/ - Historical material
+## The mascots
 
-## Harvest Calculator Tooling
+- **Pork** (THE-PORKETO): the matchmaker, in a suit and sunglasses.
+- **Beaver** (QimonoPortfolio): keeps the ledger. Proposed on 2026-12-21; confirm it in STILo.
+- **Meerkat** (porketo76qimono76): always on the lookout. Proposed on 2026-12-21; confirm it in STILo.
 
-The repository now includes a small cross-language harvest-calculation scaffold:
+`porketo76qimono76` is a web app, which P8 (anti-web) does not allow as a product. It is kept here for its history and ideas; its next screen should be the iPad app next door.
 
-```text
-src/
-├── python/        # Python package + CLI
-├── clojure/       # Clojure REPL/project
-└── kotlin/        # Wear OS calculator scaffold
-```
+## How this repository works
 
-The Python and Clojure implementations share the same 50% harvest rule documented in the strategy decision. The Kotlin module provides a calculator-style Wear OS UI with:
+- **One monorepo per group.** No submodules, no subtrees: every member is a
+  plain folder with its history merged in.
+- **Agents start at** [AGENTS.md](AGENTS.md), then the [wiki](wiki/index.md).
+- **Work is tracked in Linear**, never in a file (FUNDAMENTO P13). Put the
+  issue key in the branch name (`qim-12-short-title`) and `Fixes QIM-12` in the
+  pull request.
+- **Anti-web** (FUNDAMENTO P8): every product here ships on a
+  non-conventional screen, mobile first.
 
-- asset/currency selector,
-- current-price input,
-- position input,
-- material-anchor input,
-- calculation result,
-- Binance Convert destination.
+## Licence
 
-The Wear OS UI is deliberately a **pre-trade calculator**, not an execution client. It does not authenticate with Binance or place orders.
-
-See `TRADING/harvest-cli.md` and `src/kotlin/README.md`.
-
-## Porketo Kotlin API
-
-The Ktor API and its loopback-only VPS deployment live in
-[`no-sql/kotlin-service/`](no-sql/kotlin-service/). Deployment instructions,
-service lifecycle, Atlas configuration, and rollback notes are in that
-directory's `README.md` and `deploy/README.md`.
-
-## Crisis Harvest
-
-The project has a formal crisis-harvest specification for anti-stagnation operation.
-
-When the final-harvest-day condition activates, the candidate is selected at the **strategy-lot level** by the smallest **absolute USD/USDC-equivalent gap** to that lot's harvest threshold among lots that have not reached the threshold.
-
-The crisis movement liberates **90% of the selected lot's material anchor**, leaving 10% of that anchor invested. It does not sell 90% of the aggregate wallet balance and does not merge strategy lots.
-
-The actionable notification must identify the exact lot, calculate the native asset quantity for Binance's FROM field from the notification snapshot, and use the Binance-ready move format. If the available position at execution is smaller than the specified quantity, the remaining position is sold rather than canceling the crisis movement.
-
-See SPECS/CRISIS_HARVEST_MECHANICS.md for the full mechanics and worked TAO example.
-
-## Important Rule
-
-Conversations are source material.
-
-Extract durable knowledge from conversations rather than automatically treating conversations as the knowledge base.
+Each member keeps the licence in its folder. New Qimono (TM) code and documents:
+AGPL-3.0-or-later.
