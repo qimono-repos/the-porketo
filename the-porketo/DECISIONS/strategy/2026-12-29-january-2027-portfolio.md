@@ -82,6 +82,8 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 
 **Fifth proposal, current. The two 80s are Albert's; the rest is not approved:** Anthropic 80, IonQ 80, Solana 35, Algorand 30, First Solar 15, Ronin 15, reinvestable cash about 48 (16%).
 
+![Pie chart of the proposed split: Anthropic 80, IonQ 80, Solana 35, Algorand 30, First Solar 15, Ronin 15, cash about 48](2026-12-29-january-2027-split-pie.png)
+
 | Asset | Now | Target | First step | Second buy, about 19 January |
 |---|---|---|---|---|
 | Anthropic | 100 | 80 | harvest about 20 | none |
