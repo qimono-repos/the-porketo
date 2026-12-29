@@ -16,7 +16,9 @@
 6. **The Robinhood wallet is closed.**
 7. **Anthropic harvest rule:** anchor 100 USD; harvest half of the value above it. Examples: 106 gives 3.00; 109 gives 4.50. At or below 100, no harvest.
 
-## 2. Leans, not final
+## 2. Leans from the first call
+
+The gaming coin was settled later the same evening: Ronin (see section 5a).
 
 - **Gaming coin: Ronin (RONIN/RON) over Immutable (IMX).** Reason given: infrastructure rather than one game, and a 2027 quantum path through Optimism.
 - **Gala is out.** Its lack of a quantum plan is the reason given. In his view a hack often leaves a project more secure, so the hack alone did not rule it out.
@@ -64,13 +66,16 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 ## 5. Open
 
 - The split across the six assets. Proposal in section 5a, not approved.
-- The final gaming coin.
 - The percentage of each harvest kept as cash.
 - What to do if Anthropic falls below 100. It is about a third of the money and has no exit rule.
 - New anchors for IonQ and First Solar after the top-ups.
 - What "proxy protocol" means. Working guess: the "Proxy For" idea in `../../flat/DECISIONS_architecture_2026-10-04-category-and-proxy-columns-graph-as-representation.md`, where one asset stands for its group.
 
 ## 5a. Proposed split, awaiting Albert's approval
+
+**Update, 2026-12-29 20:11 Córdoba (Albert, by voice):** Anthropic stays at 100. Ronin is the gaming coin, as the smallest position but above 10 USD. He questioned Algorand at 25, and the other amounts are still under discussion. The table below is the first proposal.
+
+**Second proposal, under discussion:** Anthropic 100, IonQ 45, First Solar 45, Solana 45, Algorand 40, Ronin 16, cash 13. That is roughly a third Anthropic, a third other stocks and a third crypto. Algorand would be added in two halves, because it is already up 45% in 30 days.
 
 Built on 2026-12-29 screenshot values, after known fees. Total about 304 USD.
 
