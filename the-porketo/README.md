@@ -9,6 +9,10 @@
 >
 > Never mix the two yardsticks. Measuring a buy-side dip against a lot's anchor is the error that created this rule (2026-10-16, NVDAB).
 
+> ## 📌 CURRENT PLAN, January 2027
+>
+> Six assets, self-funding, no fixed slots. Read [`DECISIONS/strategy/2026-12-29-january-2027-portfolio.md`](DECISIONS/strategy/2026-12-29-january-2027-portfolio.md) first. It replaces the slot routine below for January.
+
 > ## ⏱ CHECKPOINT ROUTINE — every slot
 >
 > Slot status lives in the book's **`Slots` tab** (summary on `Dashboard!A18`): `UP TO DATE`, `CATCH UP · N units` or `AHEAD · WAIT`.

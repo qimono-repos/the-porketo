@@ -1,0 +1,87 @@
+# January 2027 portfolio: from 22 assets to six
+
+**Status:** in force from 2026-12-29. Items marked *lean* or *open* are not final.
+**Decided by:** Albert (operator), in writing and on a voice call, 2026-12-29 between 19:33 and 20:07 Córdoba time (GMT-3). Voice transcripts may contain mishearings.
+**Written by:** Claude, so that any person or model can continue from here.
+**Trades done so far:** none reported. Everything below is a plan until a receipt says otherwise.
+**Supersedes, for January:** fixed slots, 1.50 USDC per slot and the units-per-slot tiers.
+
+## 1. Decided
+
+1. **Six assets only:** Anthropic (ANT), IonQ (IONQ), First Solar (FSLR), Solana (SOL), Algorand (ALGO) and one gaming *infrastructure* coin.
+2. **One quantum company.** Only IonQ stays of the eight held, because of the low budget.
+3. **Self-funding.** No fixed time slots. Nothing new goes in until a harvest pays for it. A small part of each harvest stays as cash (percentage open).
+4. **Everything outside the six is sold, accepting the losses.** This breaks the October rule of selling only at the anchor, for this clean-up only. The rule stands for the six.
+5. **Stuck Binance positions** (value below the order minimum, such as OKLO) may be topped up above the minimum and then sold whole. DOT has a similar problem.
+6. **The Robinhood wallet is closed.**
+7. **Anthropic harvest rule:** anchor 100 USD; harvest half of the value above it. Examples: 106 gives 3.00; 109 gives 4.50. At or below 100, no harvest.
+
+## 2. Leans, not final
+
+- **Gaming coin: Ronin (RONIN/RON) over Immutable (IMX).** Reason given: infrastructure rather than one game, and a 2027 quantum path through Optimism.
+- **Gala is out.** Its lack of a quantum plan is the reason given. In his view a hack often leaves a project more secure, so the hack alone did not rule it out.
+- **8 USD is too little for the gaming coin.** He wants the roughly 300 USD spread with more weight across the chosen assets.
+
+### Claude's advice against Ronin, recorded beside the lean
+
+- 24-hour volume on CoinGecko, 2026-12-29 about 19:42 Córdoba: RON about 0.34 M USD, IMX about 4.1 M, AXS about 15.2 M. Readings taken minutes apart differ slightly.
+- Price change over 7 days (CoinMarketCap, same time): RON -12.0%, IMX +0.7%. Over 30 days: RON -20.9%, IMX -24.2%.
+- Thin trading means a wider gap between buy and sell prices, which eats small harvests.
+- The quantum comparison of RON, IMX and GALA came from search headlines only. Treat it as unverified.
+
+## 3. Opening position, 2026-12-29 19:34 to 19:36 Córdoba
+
+Source: Albert's screenshots. Stored in MongoDB `the_porketo_db.trades` as EVT-0001 to EVT-0028. Total about 305 USD. Profit or loss in brackets, where the app shows it.
+
+| Venue | Stays | Goes |
+|---|---|---|
+| Lemon, 220.94 | ANT 100.41 (+34.83), SOL 32.19, FSLR 9.28 (-0.68), IONQ 4.40 (+0.17), cash 0.74 | RGTI 9.66 (-6.35), DUK 9.61 (+0.22), QNT 9.07 (+0.37), QBTS 8.80 (-7.53), OKLO 6.69 (-5.50), XNDU 6.54 (-14.50), INFQ 6.38 (+0.03), NXT 5.84 (-0.14), ENPH 5.16 (-0.82), ALB 4.42 (-0.50), QUBT 1.75 (-0.46) |
+| Binance, 45.56 | ALGO 18.92 (+1.28), IONQ 9.74 (-0.86) | XNDU 6.50 (+0.07), PSQL 4.54 (-0.70), DOT 3.05 (-3.00), OKLO 2.79 (-2.38) |
+| Robinhood, 38.99 | nothing | USDT 9.99 on Ethereum; on Solana: ZEC 9.01, CARDS 8.00, HYPE 7.67, PUMP 4.32 |
+
+Selling everything in the "Goes" column on Lemon and Binance turns about 41 USD of paper loss into real loss.
+
+**Unexplained:** Albert says he invested 100 USD in ANT, but Lemon shows 100.41 with a gain of 34.83, which implies a remaining cost near 65.58. Earlier harvests may explain it. Not checked.
+
+## 4. Order of moves
+
+1. **Robinhood first, before the end of 31 December.** Robinhood covers the network fee on Solana swaps until 01:59 on 1 January, Córdoba time (terms read from an October copy; they can change).
+   - Swap ZEC, CARDS, HYPE and PUMP into SOL inside the wallet. The swap fee is about 0.85%. The wallet shows no SOL or ETH, and sending needs one of them for the network fee.
+   - Do not send ZEC or HYPE as they are. They are Solana versions, and an exchange may not credit them.
+   - Preview the USDT swap last. It is on Ethereum, so its network fee may not be covered. If the fee is above about 1 USD, leave it for now.
+   - Check on the receiving app's deposit screen that SOL on the Solana network is open. Send a small test first.
+2. **Binance.** Stock fee about 0.17 per order; usual minimum about 5.17 for stocks and 5 USDT for spot.
+   - Sell all of XNDU (two whole shares).
+   - With that cash, buy the minimum of OKLO, then sell all OKLO. Do the same with PSQL. Try a plain full sale first: the minimum may not apply to it.
+   - Try Convert for DOT before topping it up.
+3. **Lemon, energy.** Sell DUK, OKLO, NXT, ENPH and ALB (about 31.72). Fund First Solar.
+4. **Lemon, quantum.** Sell RGTI, QBTS, QNT, XNDU, INFQ and QUBT (about 42.20). Add to IonQ after 4 January, when it joins the S&P MidCap 400. It rose about 8% on 29 December on that news.
+
+Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be opened to confirm it. App preview screens have the final word.
+
+## 5. Open
+
+- The split across the six assets. Claude will propose one for approval.
+- The final gaming coin.
+- The percentage of each harvest kept as cash.
+- What to do if Anthropic falls below 100. It is about a third of the money and has no exit rule.
+- New anchors for IonQ and First Solar after the top-ups.
+- What "proxy protocol" means. Working guess: the "Proxy For" idea in `../../flat/DECISIONS_architecture_2026-10-04-category-and-proxy-columns-graph-as-representation.md`, where one asset stands for its group.
+
+## 6. Research behind the picks
+
+Full version with links: [January 2027 portfolio: four picks](https://claude.ai/artifact/9pEso42S7J9CSKveauAch1) (private to Albert). It predates the call, so it still shows Axie Infinity for gaming.
+
+| Asset | Price, 2026-12-29 | For | Against |
+|---|---|---|---|
+| IonQ | 32.02 | Largest sales of the US quantum names compared; largest quantum holding | Operating losses growing; share count up about 28% in 2026 |
+| First Solar | 147.86 | Profitable, about 9 times earnings, 1.5 B net cash | Down about 43% in 2026; about 85% of gross profit from US tax credits |
+| Algorand | 0.1125 | Quantum-resistant accounts live | Already up 45% in 30 days; network voting not yet quantum-safe |
+
+Claude is made by Anthropic. Weigh its view on ANT with care.
+
+## How to continue
+
+1. Read this file, then the latest events in MongoDB after EVT-0028.
+2. Ask Albert which moves in section 4 are done, and ask for receipts.
+3. Book only what a receipt shows. Never book from this plan.
