@@ -22,6 +22,19 @@ Then:
 Never guess a missing number. Use British English and short, plain sentences, because I often listen instead of reading.
 ```
 
+## The team
+
+| Model | Part in January | Where to start |
+|---|---|---|
+| Claude | Decisions, records and this repository | This file, then the January decision page |
+| ChatGPT | Decisions, in short conversations. Knows the project already. | Sections 2, 4 and 7 only. Open the rest when a question needs it. |
+| Grok | Decisions, from 1 January 2027. Knows the project already. | This whole file, then ask Albert what has changed since 29 December |
+| Mistral | Second opinion. New to the team. | This whole file, then the buy and harvest criteria and the harvest ladder (section 8) |
+
+**If you remember this project from before:** your memory may be older than these decisions. Where the two differ, this file wins. The usual differences are the assets (now six), the pace (now 2 slots a day of 0.75) and the trade book (now MongoDB, not the Google Sheet).
+
+**Before you finish a conversation,** give Albert a short note to save here: what was decided, what was traded (with the receipt), and what is still open. The next model may not see your conversation.
+
 ## 1. How to work with Albert
 
 - Albert makes every trade by hand. The assistant never trades and never says a trade happened without a receipt.
