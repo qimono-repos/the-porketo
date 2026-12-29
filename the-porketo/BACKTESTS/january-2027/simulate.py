@@ -48,6 +48,7 @@ class Config:
     pick: str = "score"            # "score", "dip" (biggest dip only) or "even"
     tiers: tuple = (3, 2, 3, 2, 1, 1)   # slots in a row per pick, in ASSETS order
     repeat: bool = True            # harvest again next slot from what is left of the same gain
+    without: tuple = ()            # assets left out; their money joins the slot reserve
     slots: bool = True
     harvest: bool = True
     ionq_units: int = 7            # Binance Stocks minimum: 7 units = 5.25
@@ -103,12 +104,20 @@ def simulate(c=Config(), growth=None, trace=None):
     noise = np.random.default_rng(c.seed + 1).random((n, SLOTS, 6))
     price = np.ones((n, 6)); high = np.ones((n, 6))
     units = np.zeros((n, len(POS), 4 + SLOTS)); anchor = np.zeros_like(units)
+    out = {ASSETS.index(a) for a in c.without}
+    skip = {p for p in range(len(POS)) if P_ASSET[p] in out}
+    schedule = {d: {p: v for p, v in m.items() if p not in skip} for d, m in SCHEDULE.items()}
+    reserve = np.array(CASH)
+    for p in skip:
+        reserve[POS[p][2]] += sum(v for v, _ in OPENING[p]) + sum(m.get(p, 0) for m in SCHEDULE.values())
     for p, lots in OPENING.items():
+        if p in skip:
+            continue
         for k, (v, a) in enumerate(lots):
             units[:, p, k], anchor[:, p, k] = v, a
-    cash = np.tile(np.array(CASH), (n, 1))
-    booked = sum(sum(v.values()) for v in SCHEDULE.values())      # money kept for the second halves
-    start = units[0].sum() + sum(CASH) + booked
+    cash = np.tile(reserve, (n, 1))
+    booked = sum(sum(v.values()) for v in schedule.values())      # money kept for the second halves
+    start = units[0].sum() + reserve.sum() + booked
     fees = np.zeros(n); harvested = np.zeros((n, len(POS))); times = np.zeros((n, len(POS)))
     spent = np.zeros((n, 6)); pending = np.zeros((n, 6)); kept = np.zeros((n, len(POS)))
     current = np.full(n, -1); left = np.zeros(n, int); ix = np.arange(n)
@@ -158,8 +167,8 @@ def simulate(c=Config(), growth=None, trace=None):
                     kept[:, p] = np.where(take > 0, total - take, kept[:, p])
 
         # 2. Second halves already agreed (5 and 19 January, morning).
-        if morning and day in SCHEDULE:
-            for p, amount in SCHEDULE[day].items():
+        if morning and day in schedule:
+            for p, amount in schedule[day].items():
                 fees += buy(p, np.full(n, amount), 2 if day == 5 else 3)
                 booked -= amount
                 if trace is not None:
@@ -177,8 +186,11 @@ def simulate(c=Config(), growth=None, trace=None):
             new = left == 0
             if c.pick == "even":
                 choice = (current + 1) % 6
+                while out and np.isin(choice, list(out)).any():
+                    choice = np.where(np.isin(choice, list(out)), (choice + 1) % 6, choice)
             else:
                 score[ix[current >= 0], current[current >= 0]] = -9    # not the same twice running
+                score[:, list(out)] = -99
                 choice = score.argmax(1)
             current = np.where(new, choice, current)
             left = np.where(new, tiers[current], left) - 1
@@ -237,6 +249,9 @@ def scenarios(b):
         "Slots always buy the biggest dip": replace(b, pick="dip"),
         "Slots spread evenly by team": replace(b, pick="even"),
         "All assets one slot per pick": replace(b, tiers=(1,) * 6),
+        "Option: five assets, no Ronin, prices flat": replace(b, without=("RON",)),
+        "Option: five assets, prices up 10%": replace(b, without=("RON",), drift=0.10),
+        "Option: five assets, prices down 10%": replace(b, without=("RON",), drift=-0.10),
         "IonQ one unit at a time (0.17 fee on each 0.75)": replace(b, ionq_units=1),
     }
 

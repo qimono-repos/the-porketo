@@ -39,7 +39,19 @@ What this says:
 
 A flat average still gives slightly fewer than half of the months in profit, because a few big gains balance many small losses.
 
-All 16 variants are in [results.json](results.json). The sampling error on each percentage is about 0.35 points.
+### Option: five assets, without Ronin
+
+Not the plan at the time of writing. Ronin's 15 USD joins the slot reserve (63 in place of 48); everything else is the same, on the same simulated months.
+
+| If prices, on average | Six assets: profit | Five: profit | Six: 9 in 10 months | Five: 9 in 10 months |
+|---|---|---|---|---|
+| rise 10% | 66.1% | 65.7% | -50 and +100 | -49 and +98 |
+| stay flat | 46.6% | 46.5% | -68 and +75 | -66 and +74 |
+| fall 10% | 25.8% | 26.2% | -86 and +48 | -84 and +48 |
+
+The difference is about as small as the sampling error. Swings shrink by about 2%, and there are about 5 fewer harvests in the month (33 against 38). The 62 slots can spend at most 46.50, so most of the added 15 stays in cash unless the pace changes.
+
+All 19 variants are in [results.json](results.json). The sampling error on each percentage is about 0.35 points.
 
 ## What comes from the rules
 

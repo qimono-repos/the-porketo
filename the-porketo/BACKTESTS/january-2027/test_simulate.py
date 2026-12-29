@@ -51,6 +51,13 @@ def test_slots_and_cash_limits():
     assert (r["cash"] > -1e-6).all() and (r["units"] > -1e-9).all()
 
 
+def test_leaving_an_asset_out_keeps_the_total():
+    r = S.simulate(replace(SMALL, without=("RON",)))
+    assert abs(r["start"] - 303.34) < 1e-6
+    assert (r["units"][:, 6] == 0).all() and (r["spent"][:, 5] == 0).all()
+    assert np.allclose(r["spent"].sum(1) / S.UNIT + r["pending"].sum(1), 62)
+
+
 def test_harvest_never_leaves_a_lot_below_its_anchor():
     g = np.ones((SMALL.paths, S.SLOTS, 6)); g[:, 6] = 1.2      # one jump on 4 January
     r = S.simulate(replace(SMALL, slots=False), g)
