@@ -1,5 +1,7 @@
 # AGENTS.md: BORSO
 
+**Trading work:** start with [HANDOFF-2026-12.md](HANDOFF-2026-12.md), the current state and next moves.
+
 BORSO is a group monorepo of Qimono (TM). Finance at Qimono (TM): the trading lab, the book, and the apps around it.
 
 | Folder | Member | What it is |

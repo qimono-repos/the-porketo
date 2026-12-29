@@ -9,6 +9,8 @@
 >
 > Never mix the two yardsticks. Measuring a buy-side dip against a lot's anchor is the error that created this rule (2026-10-16, NVDAB).
 
+> **New here, or taking over from another model?** Read [HANDOFF-2026-12.md](../HANDOFF-2026-12.md) first.
+
 > ## 📌 CURRENT PLAN, January 2027
 >
 > Six assets, self-funding, two slots a day at 11:30 and 23:30 Paramaribo, 0.75 USD each. Split approved on 29 December. Read [`DECISIONS/strategy/2026-12-29-january-2027-portfolio.md`](DECISIONS/strategy/2026-12-29-january-2027-portfolio.md) first. It replaces the slot routine below for January.

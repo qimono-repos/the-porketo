@@ -23,3 +23,7 @@ Link relevant concepts, evidence, decisions, theses, strategies, and references 
 ## Notes
 
 This README can evolve as the project architecture becomes clearer.
+
+## Current handoff
+
+- [HANDOFF-2026-12.md](../../../HANDOFF-2026-12.md), kept at the repository root so that any model finds it.

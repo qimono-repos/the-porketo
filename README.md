@@ -1,5 +1,7 @@
 # BORSO
 
+> **Continuing the trading work? Start here:** [HANDOFF-2026-12.md](HANDOFF-2026-12.md), the end-of-December handoff for any language model or person.
+
 **Finance at Qimono (TM): the trading lab, the book, and the apps around it.**
 
 > The artwork is on its way: [QIM-49](https://linear.app/qimono-workspace/issue/QIM-49) adds `assets/borso-mascots.png`.

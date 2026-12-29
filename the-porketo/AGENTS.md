@@ -1,5 +1,7 @@
 # AGENTS.md: THE-PORKETO
 
+**Current state and next moves:** [HANDOFF-2026-12.md](../HANDOFF-2026-12.md).
+
 THE-PORKETO is a personal trading, investment and financial automation laboratory.
 It is mostly markdown (decisions, journal, protocols, research) with some scripts.
 
