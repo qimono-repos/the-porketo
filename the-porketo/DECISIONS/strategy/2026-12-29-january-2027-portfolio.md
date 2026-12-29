@@ -95,7 +95,36 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 
 After fees the cash is about 30 on Lemon and 18 on Binance. IonQ ends at 60 on Lemon and 20 on Binance; its Binance part is one order, because halves of 5.13 would fall under the minimum of about 5.17.
 
-Agreed at 20:19: the Anthropic anchor moves to 80. Still open: the rule for spending the 48, which Albert asked to have explained. Claude suggests four parts of about 12, each used only when one of the six is 10% or more below its last buy price.
+Agreed at 20:19: the Anthropic anchor moves to 80.
+
+### Using the reserve (about 48 USD): the existing system
+
+**Decided by Albert, 20:22:** the reserve follows the system already in this repository. Claude's rule of buying only after a 10% fall is dropped.
+
+What applies, unchanged:
+
+- **Unit:** 0.75 USD. The reserve is about 64 units.
+- **Every slot:** harvest first, then invest ([catch-up process](../../protocols/catch-up-process.md)). Missed slots carry forward.
+- **Teams A, B, C** weigh 3, 2 and 1 units, by conviction and survival risk ([tiers](three-units-per-slot-fibonacci-tiers.md)).
+- **What to buy:** the scoring in [buy and harvest criteria](2026-10-16-buy-and-harvest-decision-criteria.md), limited to the six assets.
+- **How much to harvest:** the [harvest ladder](../../protocols/harvest-ladder.md), never above 50% of the excess.
+- **Recording:** ["Everything is a number"](../architecture/2026-10-04-everything-is-a-number-and-formulas-over-truncated-literals.md), 4 October. Store how a fee is derived, not the rounded 0.00.
+
+**Pace, proposed, waiting for Albert:**
+
+| Pace | Units a day | The 64 units last |
+|---|---|---|
+| October rule, 3 units a slot, 3 slots a day | 9 | about 7 days |
+| 1 unit a slot, 3 slots a day | 3 | about 21 days |
+| 1 unit a slot, 2 slots a day (suggested) | 2 | all January: 62 units, 46.50 USD |
+
+Harvests refill the pot. With 1 unit a slot, a Team A pick takes three slots, B two and C one. This adapts the rule of exactly 3 units per slot, so it needs Albert's yes.
+
+**Venue limit:** about 18 of the reserve (24 units) is on Binance and 30 (40 units) on Lemon. Single units work through Binance Convert for crypto. IonQ on Binance Stocks has a minimum near 5.17, so it needs 7 units together (5.25). Lemon's minimum order is not recorded here and must be checked.
+
+**Rule clash to settle:** Albert's Anthropic examples take exactly half of the excess (3.00 on 6, 4.50 on 9). The ladder would give 2.25 and 3.75. Until Albert chooses, his own Anthropic rule stands.
+
+No calendar events have been created for January.
 
 **Fourth proposal, superseded:** Anthropic 100, IonQ 100, Solana 35, Algorand 30, First Solar 15, Ronin 15, cash about 8.
 
