@@ -1,0 +1,1550 @@
+[
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "stock",
+  "asset": "ANT",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "100"
+  },
+  "anchorBasis": "Albert's harvest anchor (bought 100 USD on IPO day; harvest half of value above 100). Lemon's own cost basis is 65.58 after his harvests.",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": null,
+  "unitsStatus": "unknown",
+  "signedUnits": null,
+  "fee": null,
+  "venue": "Lemon Cash",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "100.41"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "34.83"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "65.58"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Lemon does not show unit counts for stocks.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Anthropic"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "stock",
+  "asset": "RGTI",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "16.01"
+  },
+  "anchorBasis": "venue cost = displayed value - displayed unrealized P&L",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": null,
+  "unitsStatus": "unknown",
+  "signedUnits": null,
+  "fee": null,
+  "venue": "Lemon Cash",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "9.66"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "-6.35"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "16.01"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Lemon does not show unit counts for stocks.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Rigetti Computing"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "stock",
+  "asset": "DUK",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "9.39"
+  },
+  "anchorBasis": "venue cost = displayed value - displayed unrealized P&L",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": null,
+  "unitsStatus": "unknown",
+  "signedUnits": null,
+  "fee": null,
+  "venue": "Lemon Cash",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "9.61"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "0.22"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "9.39"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Lemon does not show unit counts for stocks.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Duke Energy"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "stock",
+  "asset": "FSLR",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "9.96"
+  },
+  "anchorBasis": "venue cost = displayed value - displayed unrealized P&L",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": null,
+  "unitsStatus": "unknown",
+  "signedUnits": null,
+  "fee": null,
+  "venue": "Lemon Cash",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "9.28"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "-0.68"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "9.96"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Lemon does not show unit counts for stocks.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "First Solar"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "stock",
+  "asset": "QNT",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "8.70"
+  },
+  "anchorBasis": "venue cost = displayed value - displayed unrealized P&L",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": null,
+  "unitsStatus": "unknown",
+  "signedUnits": null,
+  "fee": null,
+  "venue": "Lemon Cash",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "9.07"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "0.37"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "8.70"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Lemon does not show unit counts for stocks.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Quantinuum Inc. Class A (stock, not the Quant token)"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "stock",
+  "asset": "QBTS",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "16.33"
+  },
+  "anchorBasis": "venue cost = displayed value - displayed unrealized P&L",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": null,
+  "unitsStatus": "unknown",
+  "signedUnits": null,
+  "fee": null,
+  "venue": "Lemon Cash",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "8.80"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "-7.53"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "16.33"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Lemon does not show unit counts for stocks.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "D-Wave Quantum"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "stock",
+  "asset": "OKLO",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "12.19"
+  },
+  "anchorBasis": "venue cost = displayed value - displayed unrealized P&L",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": null,
+  "unitsStatus": "unknown",
+  "signedUnits": null,
+  "fee": null,
+  "venue": "Lemon Cash",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "6.69"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "-5.50"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "12.19"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Lemon does not show unit counts for stocks.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Oklo"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "stock",
+  "asset": "XNDU",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "21.04"
+  },
+  "anchorBasis": "venue cost = displayed value - displayed unrealized P&L",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": null,
+  "unitsStatus": "unknown",
+  "signedUnits": null,
+  "fee": null,
+  "venue": "Lemon Cash",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "6.54"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "-14.50"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "21.04"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Lemon does not show unit counts for stocks.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Xanadu Quantum Technologies"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "stock",
+  "asset": "INFQ",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "6.35"
+  },
+  "anchorBasis": "venue cost = displayed value - displayed unrealized P&L",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": null,
+  "unitsStatus": "unknown",
+  "signedUnits": null,
+  "fee": null,
+  "venue": "Lemon Cash",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "6.38"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "0.03"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "6.35"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Lemon does not show unit counts for stocks.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Infleqtion"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "stock",
+  "asset": "NXT",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "5.98"
+  },
+  "anchorBasis": "venue cost = displayed value - displayed unrealized P&L",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": null,
+  "unitsStatus": "unknown",
+  "signedUnits": null,
+  "fee": null,
+  "venue": "Lemon Cash",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "5.84"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "-0.14"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "5.98"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Lemon does not show unit counts for stocks.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Nextpower"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "stock",
+  "asset": "ENPH",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "5.98"
+  },
+  "anchorBasis": "venue cost = displayed value - displayed unrealized P&L",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": null,
+  "unitsStatus": "unknown",
+  "signedUnits": null,
+  "fee": null,
+  "venue": "Lemon Cash",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "5.16"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "-0.82"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "5.98"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Lemon does not show unit counts for stocks.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Enphase Energy"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "stock",
+  "asset": "ALB",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "4.92"
+  },
+  "anchorBasis": "venue cost = displayed value - displayed unrealized P&L",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": null,
+  "unitsStatus": "unknown",
+  "signedUnits": null,
+  "fee": null,
+  "venue": "Lemon Cash",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "4.42"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "-0.50"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "4.92"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Lemon does not show unit counts for stocks.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Albemarle"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "stock",
+  "asset": "IONQ",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "4.23"
+  },
+  "anchorBasis": "venue cost = displayed value - displayed unrealized P&L",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": null,
+  "unitsStatus": "unknown",
+  "signedUnits": null,
+  "fee": null,
+  "venue": "Lemon Cash",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "4.40"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "0.17"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "4.23"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Lemon does not show unit counts for stocks.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "IonQ"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "stock",
+  "asset": "QUBT",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "2.21"
+  },
+  "anchorBasis": "venue cost = displayed value - displayed unrealized P&L",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": null,
+  "unitsStatus": "unknown",
+  "signedUnits": null,
+  "fee": null,
+  "venue": "Lemon Cash",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "1.75"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "-0.46"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "2.21"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Lemon does not show unit counts for stocks.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Quantum Computing Inc."
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "crypto",
+  "asset": "SOL",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "32.19"
+  },
+  "anchorBasis": "opening value (cost not shown by Lemon)",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": {
+   "$numberDecimal": "0.54404182"
+  },
+  "unitsStatus": "known",
+  "signedUnits": {
+   "$numberDecimal": "0.54404182"
+  },
+  "fee": null,
+  "venue": "Lemon Cash",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "32.19"
+  },
+  "venueUnrealizedPnlUsd": null,
+  "costBasisUsdc": null,
+  "costBasisStatus": "unknown",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Lemon shows no purchase cost; bought with ANT harvest profits per Albert.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Solana"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "cash",
+  "asset": "USD",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "0.74"
+  },
+  "anchorBasis": "cash",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": {
+   "$numberDecimal": "0.74"
+  },
+  "unitsStatus": "known",
+  "signedUnits": {
+   "$numberDecimal": "0.74"
+  },
+  "fee": null,
+  "venue": "Lemon Cash",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "0.74"
+  },
+  "venueUnrealizedPnlUsd": null,
+  "costBasisUsdc": null,
+  "costBasisStatus": "not applicable",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Cash; Lemon shows a 1.8% yield badge.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Lemon 'Dólares digitales'"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "crypto",
+  "asset": "ALGO",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USDT",
+  "anchorUsdc": {
+   "$numberDecimal": "17.64"
+  },
+  "anchorBasis": "venue cost = displayed value - displayed unrealized P&L",
+  "executionPrice": null,
+  "markPrice": {
+   "$numberDecimal": "0.1126"
+  },
+  "units": {
+   "$numberDecimal": "168.09126876"
+  },
+  "unitsStatus": "known",
+  "signedUnits": {
+   "$numberDecimal": "168.09126876"
+  },
+  "fee": null,
+  "venue": "Binance",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "18.92"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "1.28"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "17.64"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents).",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Algorand"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "stock",
+  "asset": "IONQ",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USDT",
+  "anchorUsdc": {
+   "$numberDecimal": "10.59900396"
+  },
+  "anchorBasis": "venue cost = displayed value - displayed unrealized P&L",
+  "executionPrice": null,
+  "markPrice": {
+   "$numberDecimal": "31.94"
+  },
+  "units": {
+   "$numberDecimal": "0.30497795"
+  },
+  "unitsStatus": "known",
+  "signedUnits": {
+   "$numberDecimal": "0.30497795"
+  },
+  "fee": null,
+  "venue": "Binance",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "9.74"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "-0.85900396"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "10.59900396"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents).",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "IonQ Inc (US stock)"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "stock",
+  "asset": "XNDU",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USDT",
+  "anchorUsdc": {
+   "$numberDecimal": "6.426"
+  },
+  "anchorBasis": "venue cost = displayed value - displayed unrealized P&L",
+  "executionPrice": null,
+  "markPrice": {
+   "$numberDecimal": "3.25"
+  },
+  "units": {
+   "$numberDecimal": "2.00"
+  },
+  "unitsStatus": "known",
+  "signedUnits": {
+   "$numberDecimal": "2.00"
+  },
+  "fee": null,
+  "venue": "Binance",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "6.50"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "0.074"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "6.426"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents).",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Xanadu Quantum Technologies Class A (US stock)"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "stock",
+  "asset": "PSQL",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USDT",
+  "anchorUsdc": {
+   "$numberDecimal": "5.24381999"
+  },
+  "anchorBasis": "venue cost = displayed value - displayed unrealized P&L",
+  "executionPrice": null,
+  "markPrice": {
+   "$numberDecimal": "5.23"
+  },
+  "units": {
+   "$numberDecimal": "0.868"
+  },
+  "unitsStatus": "known",
+  "signedUnits": {
+   "$numberDecimal": "0.868"
+  },
+  "fee": null,
+  "venue": "Binance",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "4.54"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "-0.70381999"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "5.24381999"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents).",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Bleichroeder Acquisition Corp. II Class A (US stock)"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "crypto",
+  "asset": "DOT",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USDT",
+  "anchorUsdc": {
+   "$numberDecimal": "6.05"
+  },
+  "anchorBasis": "venue cost = displayed value - displayed unrealized P&L",
+  "executionPrice": null,
+  "markPrice": {
+   "$numberDecimal": "0.52"
+  },
+  "units": {
+   "$numberDecimal": "5.88"
+  },
+  "unitsStatus": "known",
+  "signedUnits": {
+   "$numberDecimal": "5.88"
+  },
+  "fee": null,
+  "venue": "Binance",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "3.05"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "-3"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "6.05"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents).",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Polkadot"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "stock",
+  "asset": "OKLO",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USDT",
+  "anchorUsdc": {
+   "$numberDecimal": "5.17"
+  },
+  "anchorBasis": "venue cost = displayed value - displayed unrealized P&L",
+  "executionPrice": null,
+  "markPrice": {
+   "$numberDecimal": "20.16"
+  },
+  "units": {
+   "$numberDecimal": "0.13855088"
+  },
+  "unitsStatus": "known",
+  "signedUnits": {
+   "$numberDecimal": "0.13855088"
+  },
+  "fee": null,
+  "venue": "Binance",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "2.79"
+  },
+  "venueUnrealizedPnlUsd": {
+   "$numberDecimal": "-2.38"
+  },
+  "costBasisUsdc": {
+   "$numberDecimal": "5.17"
+  },
+  "costBasisStatus": "derived",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents).",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Oklo Inc. (US stock)"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "cash",
+  "asset": "USD",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USDT",
+  "anchorUsdc": {
+   "$numberDecimal": "0.00516471"
+  },
+  "anchorBasis": "cash",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": {
+   "$numberDecimal": "0.00516471"
+  },
+  "unitsStatus": "known",
+  "signedUnits": {
+   "$numberDecimal": "0.00516471"
+  },
+  "fee": null,
+  "venue": "Binance",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "0.00516471"
+  },
+  "venueUnrealizedPnlUsd": null,
+  "costBasisUsdc": null,
+  "costBasisStatus": "not applicable",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Dust. IBM dust of 0.00000028 USDT also shown, not booked.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "USD fiat"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "cash",
+  "asset": "USDT",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "9.99"
+  },
+  "anchorBasis": "opening value (Albert 2026-11-07: all of Robinhood counts as first funding)",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": {
+   "$numberDecimal": "10"
+  },
+  "unitsStatus": "known",
+  "signedUnits": {
+   "$numberDecimal": "10"
+  },
+  "fee": null,
+  "venue": "Robinhood (self-custody wallet)",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "9.99"
+  },
+  "venueUnrealizedPnlUsd": null,
+  "costBasisUsdc": null,
+  "costBasisStatus": "unknown",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Network: Ethereum. Robinhood shows no purchase cost; daily % change on screen is not P&L.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Tether (on Ethereum)"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "crypto",
+  "asset": "ZEC",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "9.01"
+  },
+  "anchorBasis": "opening value (Albert 2026-11-07: all of Robinhood counts as first funding)",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": {
+   "$numberDecimal": "0.0103275"
+  },
+  "unitsStatus": "known",
+  "signedUnits": {
+   "$numberDecimal": "0.0103275"
+  },
+  "fee": null,
+  "venue": "Robinhood (self-custody wallet)",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "9.01"
+  },
+  "venueUnrealizedPnlUsd": null,
+  "costBasisUsdc": null,
+  "costBasisStatus": "unknown",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Network: Solana. Robinhood shows no purchase cost; daily % change on screen is not P&L.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Zcash (on Solana)"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "crypto",
+  "asset": "CARDS",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "8.00"
+  },
+  "anchorBasis": "opening value (Albert 2026-11-07: all of Robinhood counts as first funding)",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": {
+   "$numberDecimal": "55.527806"
+  },
+  "unitsStatus": "known",
+  "signedUnits": {
+   "$numberDecimal": "55.527806"
+  },
+  "fee": null,
+  "venue": "Robinhood (self-custody wallet)",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "8.00"
+  },
+  "venueUnrealizedPnlUsd": null,
+  "costBasisUsdc": null,
+  "costBasisStatus": "unknown",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Network: Solana. Robinhood shows no purchase cost; daily % change on screen is not P&L.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Collector Crypt (on Solana)"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "crypto",
+  "asset": "HYPE",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "7.67"
+  },
+  "anchorBasis": "opening value (Albert 2026-11-07: all of Robinhood counts as first funding)",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": {
+   "$numberDecimal": "0.11801089"
+  },
+  "unitsStatus": "known",
+  "signedUnits": {
+   "$numberDecimal": "0.11801089"
+  },
+  "fee": null,
+  "venue": "Robinhood (self-custody wallet)",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "7.67"
+  },
+  "venueUnrealizedPnlUsd": null,
+  "costBasisUsdc": null,
+  "costBasisStatus": "unknown",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Network: Solana. Robinhood shows no purchase cost; daily % change on screen is not P&L.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "HYPE (on Solana)"
+ },
+ {
+  "executedAt": {
+   "$date": "2026-12-29T22:35:00Z"
+  },
+  "executedAtLocal": "2026-12-29 19:34-19:36 Córdoba (UTC-3), read off dashboard screenshots",
+  "executedAtPrecision": "approx",
+  "assetClass": "crypto",
+  "asset": "PUMP",
+  "underlying": null,
+  "action": "RECON",
+  "harvest": false,
+  "lotId": null,
+  "quoteAsset": "USD",
+  "anchorUsdc": {
+   "$numberDecimal": "4.32"
+  },
+  "anchorBasis": "opening value (Albert 2026-11-07: all of Robinhood counts as first funding)",
+  "executionPrice": null,
+  "markPrice": null,
+  "units": {
+   "$numberDecimal": "1264.192064"
+  },
+  "unitsStatus": "known",
+  "signedUnits": {
+   "$numberDecimal": "1264.192064"
+  },
+  "fee": null,
+  "venue": "Robinhood (self-custody wallet)",
+  "method": "Opening balance (dashboard screenshot)",
+  "venueOrderId": null,
+  "relatedEvents": [
+   "OPENING-2026-12-29"
+  ],
+  "openingValueUsd": {
+   "$numberDecimal": "4.32"
+  },
+  "venueUnrealizedPnlUsd": null,
+  "costBasisUsdc": null,
+  "costBasisStatus": "unknown",
+  "usdcEqCashFlow": {
+   "$numberDecimal": "0"
+  },
+  "usdcWalletFlow": null,
+  "usdtWalletFlow": null,
+  "tier": null,
+  "slots": null,
+  "forecast": null,
+  "notes": "Opening balance for the restart. Values as displayed (cents). Network: Solana. Robinhood shows no purchase cost; daily % change on screen is not P&L.",
+  "bookedAt": {
+   "$date": "2026-12-29T23:00:00Z"
+  },
+  "bookedBy": "Claude",
+  "assetName": "Pump.fun (on Solana)"
+ }
+]
