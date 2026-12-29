@@ -14,7 +14,7 @@
 4. **Everything outside the six is sold, accepting the losses.** This breaks the October rule of selling only at the anchor, for this clean-up only. The rule stands for the six.
 5. **Stuck Binance positions** (value below the order minimum, such as OKLO) may be topped up above the minimum and then sold whole. DOT has a similar problem.
 6. **The Robinhood wallet is closed.**
-7. **Anthropic harvest rule:** anchor 100 USD; harvest half of the value above it. Examples: 106 gives 3.00; 109 gives 4.50. At or below 100, no harvest.
+7. **Anthropic harvest rule:** anchor 100 USD; harvest half of the value above it. Examples: 106 gives 3.00; 109 gives 4.50. At or below 100, no harvest. *20:18: Albert now wants the position at 80; Claude proposes moving the anchor to 80 with it, not confirmed (section 5a).*
 
 ## 2. Leans from the first call
 
@@ -78,7 +78,24 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 
 **Update, 20:15 Córdoba (Albert, by voice):** he likes buying in two halves and wants it applied to other assets too. First Solar and Ronin are the two smallest, each above 10 USD. Solana is not fixed at 32.
 
-**Fourth proposal, current, not approved:** Anthropic 100, IonQ 100, Solana 35, Algorand 30, First Solar 15, Ronin 15, cash about 8.
+**Update, 20:18 Córdoba (Albert, by voice):** Anthropic and IonQ at 80 each instead of 100, to keep more money to reinvest during the rest of January, not only 8.
+
+**Fifth proposal, current. The two 80s are Albert's; the rest is not approved:** Anthropic 80, IonQ 80, Solana 35, Algorand 30, First Solar 15, Ronin 15, reinvestable cash about 48 (16%).
+
+| Asset | Now | Target | First step | Second buy, about 19 January |
+|---|---|---|---|---|
+| Anthropic | 100 | 80 | harvest about 20 | none |
+| IonQ | 14 | 80 | 33, on 5 January (23 Lemon, 10 Binance) | 33, Lemon |
+| Solana | 32 | 35 | 3 | none |
+| Algorand | 19 | 30 | 5.50, once the Robinhood money arrives | 5.50 |
+| First Solar | 9 | 15 | 6 | none |
+| Ronin | 0 | 15 | 7.50, once the Robinhood money arrives | 7.50 |
+
+After fees the cash is about 30 on Lemon and 18 on Binance. IonQ ends at 60 on Lemon and 20 on Binance; its Binance part is one order, because halves of 5.13 would fall under the minimum of about 5.17.
+
+Open with this proposal: the Anthropic anchor (Claude suggests 80, otherwise it must rise 25% before the next harvest), and the rule for spending the 48. Claude suggests four parts of about 12, each used only when one of the six is 10% or more below its last buy price.
+
+**Fourth proposal, superseded:** Anthropic 100, IonQ 100, Solana 35, Algorand 30, First Solar 15, Ronin 15, cash about 8.
 
 | Asset | Now | Target | First buy | Second buy, about 19 January |
 |---|---|---|---|---|
