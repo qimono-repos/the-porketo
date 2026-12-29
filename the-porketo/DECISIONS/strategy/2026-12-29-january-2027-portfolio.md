@@ -17,6 +17,7 @@
 7. **Anthropic harvest rule:** anchor 80 USD once the position is cut to 80 (agreed by Albert, 20:19); harvest half of the value above it. Examples: 86 gives 3.00; 89 gives 4.50. At or below 80, no harvest. Until the cut is made, the anchor is 100.
 8. **The split, approved 20:26:** ANT 80, IONQ 80, SOL 35, ALGO 30, FSLR 15, RON 15, reserve about 48. Schedule in section 5a.
 9. **Two slots a day,** 1 unit of 0.75 each, at 11:30 and 23:30 Paramaribo ([calendar file](../../calendar/porketo-january-2027.ics)).
+10. **No special rule for Anthropic below 80** (Albert, 20:34). It is treated like the other five: the slots may buy it lower, and harvesting waits until a lot is back above its anchor. There is no exit rule. The slots limit what can be added to 0.75 at a time.
 
 ## 2. Leans from the first call
 
@@ -69,7 +70,6 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 ## 5. Open
 
 - The percentage of each harvest kept as cash.
-- What to do if Anthropic falls below its anchor of 80. It is about a quarter of the money and has no exit rule.
 - New anchors for the five other assets after the top-ups.
 - Anthropic harvests: exactly half of the excess, or the harvest ladder.
 

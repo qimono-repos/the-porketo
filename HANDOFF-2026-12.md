@@ -122,6 +122,8 @@ At each slot:
 
 **Anthropic:** the anchor is 80 once the position has been cut to 80. Until then it is 100. Albert's rule is to take exactly half of what is above it: 86 gives 3.00 and 89 gives 4.50.
 
+**If Anthropic falls below 80,** nothing special happens. Albert decided on 29 December to treat it like the other five: the slots may buy it lower, and harvesting waits until it is back above its anchor. There is no exit rule.
+
 **Self-funding:** no new money comes in from outside. Harvests refill the reserve.
 
 ## 6. Recording a trade
@@ -141,7 +143,6 @@ EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | units | 
 | Question | Recommendation |
 |---|---|
 | Anthropic harvests: exact half, or the ladder steps? The ladder gives 2.25 and 3.75 where Albert's examples give 3.00 and 4.50. | Keep Albert's exact half. It is his most recent explicit rule. |
-| What if Anthropic falls below 80? It is about a quarter of the money and has no exit rule. | None yet. Discuss it with Albert. |
 | How much of each harvest stays as cash? | None yet. Discuss it after the first harvests. |
 | Anchors for the new purchases | Use the existing rule: each purchase is its own lot, and its anchor is the amount paid. |
 | Lemon's current fee and minimum order | Read them on Lemon's preview screen at the first sale. |
