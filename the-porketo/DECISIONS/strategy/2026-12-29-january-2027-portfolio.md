@@ -24,7 +24,7 @@
 The gaming coin was settled later the same evening: Ronin (see section 5a).
 
 - **Gaming coin: Ronin (RONIN/RON) over Immutable (IMX).** Reason given: infrastructure rather than one game, and a 2027 quantum path through Optimism.
-- **Gala is out.** Its lack of a quantum plan is the reason given. In his view a hack often leaves a project more secure, so the hack alone did not rule it out.
+- **Gala is out.** Its lack of a quantum plan is the reason given. In his view a hack often leaves a project more secure, so the hack alone did not rule it out. It stays followed, with Take-Two Interactive, on the [gaming bench](../../WATCHLISTS/gaming-bench.md).
 - **8 USD is too little for the gaming coin.** He wants the roughly 300 USD spread with more weight across the chosen assets.
 
 ### Claude's advice against Ronin, recorded beside the lean
