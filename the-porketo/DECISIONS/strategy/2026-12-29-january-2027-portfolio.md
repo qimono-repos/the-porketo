@@ -76,7 +76,21 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 
 **Update, 20:13 Córdoba (Albert, by voice):** IonQ should be second strongest, at 100 USD if possible, for an even race between the AI proxy (Anthropic) and the quantum proxy (IonQ). Each one stands for its whole theme. This also settles what "proxy protocol" means.
 
-**Third proposal, fits that wish, not approved:** Anthropic 100, IonQ 100, Solana 32, First Solar 30, Algorand 19, Ronin 15, cash about 7. Solana and Algorand are left as they are. IonQ would sit about 58 on Lemon and 42 on Binance, the Binance part funded mostly by the Robinhood money. Claude suggests two buys after 4 January, about two weeks apart. Risk noted: two stocks would hold about two thirds of the money, and IonQ is loss-making and down about 27% in 2026.
+**Update, 20:15 Córdoba (Albert, by voice):** he likes buying in two halves and wants it applied to other assets too. First Solar and Ronin are the two smallest, each above 10 USD. Solana is not fixed at 32.
+
+**Fourth proposal, current, not approved:** Anthropic 100, IonQ 100, Solana 35, Algorand 30, First Solar 15, Ronin 15, cash about 8.
+
+| Asset | Now | Target | First buy | Second buy, about 19 January |
+|---|---|---|---|---|
+| IonQ | 14 | 100 | 43, on 5 January | 43 |
+| Algorand | 19 | 30 | 5.50, once the Robinhood money arrives | 5.50 |
+| Ronin | 0 | 15 | 7.50, once the Robinhood money arrives | 7.50 |
+| First Solar | 9 | 15 | 6 | none |
+| Solana | 32 | 35 | 3 | none |
+
+Binance halves stay above its 5 USDT spot minimum. By venue: Lemon holds SOL 35, FSLR 15, IONQ about 68; Binance holds IONQ about 32, ALGO 30, RONIN 15.
+
+**Third proposal, superseded:** Anthropic 100, IonQ 100, Solana 32, First Solar 30, Algorand 19, Ronin 15, cash about 7. Solana and Algorand are left as they are. IonQ would sit about 58 on Lemon and 42 on Binance, the Binance part funded mostly by the Robinhood money. Claude suggests two buys after 4 January, about two weeks apart. Risk noted: two stocks would hold about two thirds of the money, and IonQ is loss-making and down about 27% in 2026.
 
 **Second proposal, superseded:** Anthropic 100, IonQ 45, First Solar 45, Solana 45, Algorand 40, Ronin 16, cash 12. That is roughly a third Anthropic, a third other stocks and a third crypto. Algorand would be added in two halves, because it is already up 45% in 30 days.
 
