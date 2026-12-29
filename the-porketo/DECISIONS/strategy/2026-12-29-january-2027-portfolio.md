@@ -71,7 +71,7 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 
 - The percentage of each harvest kept as cash.
 - New anchors for the five other assets after the top-ups.
-- Anthropic harvests: exactly half of the excess, or the harvest ladder.
+- Anthropic harvests: exactly half of the excess, or the harvest ladder. The [January simulation](../../BACKTESTS/january-2027/README.md) finds no real difference between them.
 
 ## 5a. The split, approved by Albert at 20:26, and how it was reached
 
