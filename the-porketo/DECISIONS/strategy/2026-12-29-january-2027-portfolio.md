@@ -14,7 +14,7 @@
 4. **Everything outside the six is sold, accepting the losses.** This breaks the October rule of selling only at the anchor, for this clean-up only. The rule stands for the six.
 5. **Stuck Binance positions** (value below the order minimum, such as OKLO) may be topped up above the minimum and then sold whole. DOT has a similar problem.
 6. **The Robinhood wallet is closed.**
-7. **Anthropic harvest rule:** anchor 100 USD; harvest half of the value above it. Examples: 106 gives 3.00; 109 gives 4.50. At or below 100, no harvest.
+7. **Anthropic harvest rule:** anchor 80 USD once the position is cut to 80 (agreed by Albert, 20:19); harvest half of the value above it. Examples: 86 gives 3.00; 89 gives 4.50. At or below 80, no harvest. Until the cut is made, the anchor is 100.
 
 ## 2. Leans from the first call
 
@@ -67,15 +67,51 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 
 - The split across the six assets. Proposal in section 5a, not approved.
 - The percentage of each harvest kept as cash.
-- What to do if Anthropic falls below 100. It is about a third of the money and has no exit rule.
+- What to do if Anthropic falls below its anchor of 80. It is about a quarter of the money and has no exit rule.
 - New anchors for IonQ and First Solar after the top-ups.
-- What "proxy protocol" means. Working guess: the "Proxy For" idea in `../../flat/DECISIONS_architecture_2026-10-04-category-and-proxy-columns-graph-as-representation.md`, where one asset stands for its group.
 
 ## 5a. Proposed split, awaiting Albert's approval
 
 **Update, 2026-12-29 20:11 Córdoba (Albert, by voice):** Anthropic stays at 100. Ronin is the gaming coin, as the smallest position but above 10 USD. He questioned Algorand at 25, and the other amounts are still under discussion. The table below is the first proposal.
 
-**Second proposal, under discussion:** Anthropic 100, IonQ 45, First Solar 45, Solana 45, Algorand 40, Ronin 16, cash 12. That is roughly a third Anthropic, a third other stocks and a third crypto. Algorand would be added in two halves, because it is already up 45% in 30 days.
+**Update, 20:13 Córdoba (Albert, by voice):** IonQ should be second strongest, at 100 USD if possible, for an even race between the AI proxy (Anthropic) and the quantum proxy (IonQ). Each one stands for its whole theme. This also settles what "proxy protocol" means.
+
+**Update, 20:15 Córdoba (Albert, by voice):** he likes buying in two halves and wants it applied to other assets too. First Solar and Ronin are the two smallest, each above 10 USD. Solana is not fixed at 32.
+
+**Update, 20:18 Córdoba (Albert, by voice):** Anthropic and IonQ at 80 each instead of 100, to keep more money to reinvest during the rest of January, not only 8.
+
+**Fifth proposal, current. The two 80s are Albert's; the rest is not approved:** Anthropic 80, IonQ 80, Solana 35, Algorand 30, First Solar 15, Ronin 15, reinvestable cash about 48 (16%).
+
+![Pie chart of the proposed split: Anthropic 80, IonQ 80, Solana 35, Algorand 30, First Solar 15, Ronin 15, cash about 48](2026-12-29-january-2027-split-pie.png)
+
+| Asset | Now | Target | First step | Second buy, about 19 January |
+|---|---|---|---|---|
+| Anthropic | 100 | 80 | harvest about 20 | none |
+| IonQ | 14 | 80 | 33, on 5 January (23 Lemon, 10 Binance) | 33, Lemon |
+| Solana | 32 | 35 | 3 | none |
+| Algorand | 19 | 30 | 5.50, once the Robinhood money arrives | 5.50 |
+| First Solar | 9 | 15 | 6 | none |
+| Ronin | 0 | 15 | 7.50, once the Robinhood money arrives | 7.50 |
+
+After fees the cash is about 30 on Lemon and 18 on Binance. IonQ ends at 60 on Lemon and 20 on Binance; its Binance part is one order, because halves of 5.13 would fall under the minimum of about 5.17.
+
+Agreed at 20:19: the Anthropic anchor moves to 80. Still open: the rule for spending the 48, which Albert asked to have explained. Claude suggests four parts of about 12, each used only when one of the six is 10% or more below its last buy price.
+
+**Fourth proposal, superseded:** Anthropic 100, IonQ 100, Solana 35, Algorand 30, First Solar 15, Ronin 15, cash about 8.
+
+| Asset | Now | Target | First buy | Second buy, about 19 January |
+|---|---|---|---|---|
+| IonQ | 14 | 100 | 43, on 5 January | 43 |
+| Algorand | 19 | 30 | 5.50, once the Robinhood money arrives | 5.50 |
+| Ronin | 0 | 15 | 7.50, once the Robinhood money arrives | 7.50 |
+| First Solar | 9 | 15 | 6 | none |
+| Solana | 32 | 35 | 3 | none |
+
+Binance halves stay above its 5 USDT spot minimum. By venue: Lemon holds SOL 35, FSLR 15, IONQ about 68; Binance holds IONQ about 32, ALGO 30, RONIN 15.
+
+**Third proposal, superseded:** Anthropic 100, IonQ 100, Solana 32, First Solar 30, Algorand 19, Ronin 15, cash about 7. Solana and Algorand are left as they are. IonQ would sit about 58 on Lemon and 42 on Binance, the Binance part funded mostly by the Robinhood money. Claude suggests two buys after 4 January, about two weeks apart. Risk noted: two stocks would hold about two thirds of the money, and IonQ is loss-making and down about 27% in 2026.
+
+**Second proposal, superseded:** Anthropic 100, IonQ 45, First Solar 45, Solana 45, Algorand 40, Ronin 16, cash 12. That is roughly a third Anthropic, a third other stocks and a third crypto. Algorand would be added in two halves, because it is already up 45% in 30 days.
 
 Built on 2026-12-29 screenshot values, after known fees. Total about 304 USD.
 
