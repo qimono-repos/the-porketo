@@ -16,7 +16,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:porketo-2027-01-slot1@the-porketo
-DTSTAMP:20261229T232500Z
+DTSTAMP:20261229T234800Z
+SEQUENCE:1
 DTSTART;TZID=America/Paramaribo:20270101T113000
 DURATION:PT15M
 RRULE:FREQ=DAILY;COUNT=31
@@ -27,22 +28,22 @@ DESCRIPTION:JANUARY SLOT · 11:30 Paramaribo (GMT-3)\nSlot # of 62 = (day
  very day.\n\n1. Harvest first: protocols/harvest-ladder.md (step ≤ 50% 
  of excess\, minimum 0.30 USDT\; no step fits = wait). Settles in USDT.\n2
  . Invest: 1 unit = 0.75 USD from the reserve. An A pick takes 3 slots\, B
-  takes 2\, C takes 1. Missed slots carry forward.\n3. Only the six: Anthr
- opic\, IonQ\, First Solar\, Solana\, Algorand\, Ronin.\n4. Single units: 
- Binance Convert\, crypto only. IonQ on Binance Stocks needs about 5.17\, 
- so save up 7 units (5.25). Check Lemon's minimum in the app.\n5. Book rea
- l fills only\, from the receipt\, in MongoDB (the_porketo_db.trades).\n\n
- Cadence: 2 slots a day\, 62 slots\, 46.50 USD.\n\nGoogle Sheet (book)\n\n
- https://docs.google.com/spreadsheets/d/1X5JbgerRy5gv6uttPw3dOlw3Dj-qXfmOB
- DKlx1vX9V0\n\nBinance Convert\n\nhttps://www.binance.com/en/convert/USDC/
- BTC\n\nYahoo Finance portfolio\n\nhttps://finance.yahoo.com/portfolio/p_1
- /view/v1\n\nCoinMarketCap watchlist\n\nhttps://coinmarketcap.com/?tableRa
- nkBy=watchlist\n\nJanuary plan (repo)\n\nhttps://github.com/qimono-repos/
- the-porketo/blob/trunk/the-porketo/DECISIONS/strategy/2026-12-29-january-
- 2027-portfolio.md\n\nRepo (the-porketo)\n\nhttps://github.com/qimono-repo
- s/the-porketo\n\nClaude project (trading)\n\nhttps://claude.ai/project/01
- a0f176-9461-7388-85aa-cf9990c1f158\n\nChatGPT project (trading)\n\nhttps:
- //chatgpt.com/g/g-p-6abc2892f6f48191b4f9922cc0627e68/project
+  takes 2\, C takes 1. Missed slots carry forward.\n3. Only the five: Anth
+ ropic\, IonQ\, First Solar\, Solana\, Algorand.\n4. Single units: Binance
+  Convert\, crypto only. IonQ on Binance Stocks needs about 5.17\, so save
+  up 7 units (5.25). Check Lemon's minimum in the app.\n5. Book real fills
+  only\, from the receipt\, in MongoDB (the_porketo_db.trades).\n\nCadence
+ : 2 slots a day\, 62 slots\, 46.50 USD.\n\nGoogle Sheet (book)\n\nhttps:/
+ /docs.google.com/spreadsheets/d/1X5JbgerRy5gv6uttPw3dOlw3Dj-qXfmOBDKlx1vX
+ 9V0\n\nBinance Convert\n\nhttps://www.binance.com/en/convert/USDC/BTC\n\n
+ Yahoo Finance portfolio\n\nhttps://finance.yahoo.com/portfolio/p_1/view/v
+ 1\n\nCoinMarketCap watchlist\n\nhttps://coinmarketcap.com/?tableRankBy=wa
+ tchlist\n\nJanuary plan (repo)\n\nhttps://github.com/qimono-repos/the-por
+ keto/blob/trunk/the-porketo/DECISIONS/strategy/2026-12-29-january-2027-po
+ rtfolio.md\n\nRepo (the-porketo)\n\nhttps://github.com/qimono-repos/the-p
+ orketo\n\nClaude project (trading)\n\nhttps://claude.ai/project/01a0f176-
+ 9461-7388-85aa-cf9990c1f158\n\nChatGPT project (trading)\n\nhttps://chatg
+ pt.com/g/g-p-6abc2892f6f48191b4f9922cc0627e68/project
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -52,7 +53,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:porketo-2027-01-slot2@the-porketo
-DTSTAMP:20261229T232500Z
+DTSTAMP:20261229T234800Z
+SEQUENCE:1
 DTSTART;TZID=America/Paramaribo:20270101T233000
 DURATION:PT15M
 RRULE:FREQ=DAILY;COUNT=31
@@ -65,22 +67,22 @@ DESCRIPTION:JANUARY SLOT · 23:30 Paramaribo (GMT-3)\nSlot # of 62 = (day
  dder.md (step ≤ 50% of excess\, minimum 0.30 USDT\; no step fits = wait
  ). Settles in USDT.\n2. Invest: 1 unit = 0.75 USD from the reserve. An A 
  pick takes 3 slots\, B takes 2\, C takes 1. Missed slots carry forward.\n
- 3. Only the six: Anthropic\, IonQ\, First Solar\, Solana\, Algorand\, Ron
- in.\n4. Single units: Binance Convert\, crypto only. IonQ on Binance Stoc
- ks needs about 5.17\, so save up 7 units (5.25). Check Lemon's minimum in
-  the app.\n5. Book real fills only\, from the receipt\, in MongoDB (the_p
- orketo_db.trades).\n\nCadence: 2 slots a day\, 62 slots\, 46.50 USD.\n\nG
- oogle Sheet (book)\n\nhttps://docs.google.com/spreadsheets/d/1X5JbgerRy5g
- v6uttPw3dOlw3Dj-qXfmOBDKlx1vX9V0\n\nBinance Convert\n\nhttps://www.binanc
- e.com/en/convert/USDC/BTC\n\nYahoo Finance portfolio\n\nhttps://finance.y
- ahoo.com/portfolio/p_1/view/v1\n\nCoinMarketCap watchlist\n\nhttps://coin
- marketcap.com/?tableRankBy=watchlist\n\nJanuary plan (repo)\n\nhttps://gi
- thub.com/qimono-repos/the-porketo/blob/trunk/the-porketo/DECISIONS/strate
- gy/2026-12-29-january-2027-portfolio.md\n\nRepo (the-porketo)\n\nhttps://
- github.com/qimono-repos/the-porketo\n\nClaude project (trading)\n\nhttps:
- //claude.ai/project/01a0f176-9461-7388-85aa-cf9990c1f158\n\nChatGPT proje
- ct (trading)\n\nhttps://chatgpt.com/g/g-p-6abc2892f6f48191b4f9922cc0627e6
- 8/project
+ 3. Only the five: Anthropic\, IonQ\, First Solar\, Solana\, Algorand.\n4.
+  Single units: Binance Convert\, crypto only. IonQ on Binance Stocks need
+ s about 5.17\, so save up 7 units (5.25). Check Lemon's minimum in the ap
+ p.\n5. Book real fills only\, from the receipt\, in MongoDB (the_porketo_
+ db.trades).\n\nCadence: 2 slots a day\, 62 slots\, 46.50 USD.\n\nGoogle S
+ heet (book)\n\nhttps://docs.google.com/spreadsheets/d/1X5JbgerRy5gv6uttPw
+ 3dOlw3Dj-qXfmOBDKlx1vX9V0\n\nBinance Convert\n\nhttps://www.binance.com/e
+ n/convert/USDC/BTC\n\nYahoo Finance portfolio\n\nhttps://finance.yahoo.co
+ m/portfolio/p_1/view/v1\n\nCoinMarketCap watchlist\n\nhttps://coinmarketc
+ ap.com/?tableRankBy=watchlist\n\nJanuary plan (repo)\n\nhttps://github.co
+ m/qimono-repos/the-porketo/blob/trunk/the-porketo/DECISIONS/strategy/2026
+ -12-29-january-2027-portfolio.md\n\nRepo (the-porketo)\n\nhttps://github.
+ com/qimono-repos/the-porketo\n\nClaude project (trading)\n\nhttps://claud
+ e.ai/project/01a0f176-9461-7388-85aa-cf9990c1f158\n\nChatGPT project (tra
+ ding)\n\nhttps://chatgpt.com/g/g-p-6abc2892f6f48191b4f9922cc0627e68/proje
+ ct
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

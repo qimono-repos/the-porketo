@@ -26,4 +26,4 @@ This README can evolve as the project architecture becomes clearer.
 
 ## Lists
 
-- [gaming-bench.md](gaming-bench.md): Take-Two and Gala, followed but not held in January 2027.
+- [gaming-bench.md](gaming-bench.md): Ronin, Take-Two and Gala, followed but not held in January 2027.

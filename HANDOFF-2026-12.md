@@ -31,7 +31,7 @@ Never guess a missing number. Use British English and short, plain sentences, be
 | Grok | Decisions, from 1 January 2027. Knows the project already. | This whole file, then ask Albert what has changed since 29 December |
 | Mistral | Second opinion. New to the team. | This whole file, then the buy and harvest criteria and the harvest ladder (section 8) |
 
-**If you remember this project from before:** your memory may be older than these decisions. Where the two differ, this file wins. The usual differences are the assets (now six), the pace (now 2 slots a day of 0.75) and the trade book (now MongoDB, not the Google Sheet).
+**If you remember this project from before:** your memory may be older than these decisions. Where the two differ, this file wins. The usual differences are the assets (now five), the pace (now 2 slots a day of 0.75) and the trade book (now MongoDB, not the Google Sheet).
 
 **Before you finish a conversation,** give Albert a short note to save here: what was decided, what was traded (with the receipt), and what is still open. The next model may not see your conversation.
 
@@ -48,7 +48,7 @@ Never guess a missing number. Use British English and short, plain sentences, be
 
 ## 2. The approved January portfolio
 
-Six assets and a cash reserve, about 303 USD in total. Approved by Albert on 29 December, 20:26. Values in USD, from screenshots taken that day at 19:34 to 19:36.
+Five assets and a cash reserve, about 303 USD in total. Approved by Albert on 29 December, 20:26; Ronin left the list at 20:44 and its 15 USD joined the reserve. Values in USD, from screenshots taken that day at 19:34 to 19:36.
 
 | Asset | Ticker | Role | Now | Target | Difference | Where |
 |---|---|---|---|---|---|---|
@@ -57,8 +57,7 @@ Six assets and a cash reserve, about 303 USD in total. Approved by Albert on 29 
 | Solana | SOL | Crypto | 32.19 | 35 | +3 | Lemon |
 | Algorand | ALGO | Quantum-ready crypto | 18.92 | 30 | +11 | Binance |
 | First Solar | FSLR | Energy | 9.28 | 15 | +6 | Lemon |
-| Ronin | RON | Gaming infrastructure | 0 | 15 | +15 | Binance |
-| Reserve | cash | Pays for the daily slots | 0.74 | about 48 | +47 | Lemon 30, Binance 18 |
+| Reserve | cash | Pays for the daily slots | 0.74 | about 63 | +62 | Lemon 30, Binance 33 |
 
 ![Pie chart of the targets in the table above](the-porketo/DECISIONS/strategy/2026-12-29-january-2027-split-pie.png)
 
@@ -88,7 +87,7 @@ Lemon does not show how many units of each stock are held.
    2. For OKLO and PSQL, try a plain full sale first. If the minimum blocks it, buy just enough to pass it, then sell everything.
    3. Sell DOT with Convert.
 
-**3. Binance: first half of the crypto buys,** once the Robinhood money is there. ALGO 5.50 and RON 7.50. Check first that Convert offers RON. RON trades thinly, so if the price quoted is poor, stop and tell Albert.
+**3. Binance: first half of the Algorand buy,** once the Robinhood money is there. ALGO 5.50.
 
 **4. Lemon, energy.** Sell DUK, OKLO, NXT, ENPH and ALB. Buy about 6 of FSLR and 3 of SOL.
 
@@ -98,7 +97,7 @@ Lemon does not show how many units of each stock are held.
 
 **7. IonQ, first half, on 5 January:** about 33 (23 on Lemon, 10 on Binance). IonQ joins the S&P MidCap 400 before the open on 4 January, and rose about 8% on 29 December on that news. Waiting avoids buying in that rush.
 
-**8. Second halves, about 19 January:** IonQ 33 on Lemon, ALGO 5.50, RON 7.50.
+**8. Second halves, about 19 January:** IonQ 33 on Lemon, ALGO 5.50.
 
 Lemon charged 0.5% per trade on earlier receipts. Its current fee and minimum order are not confirmed.
 
@@ -112,9 +111,9 @@ Two slots a day, 1 to 31 January, 62 in all. Slot number = (day - 1) × 2 + 1 fo
 At each slot:
 
 1. **Harvest first.** Compare each lot with its anchor, which is the amount really paid for it. Take 50% of the excess and move to the nearest step: 0.30, 0.45, 0.75, 1.50, 2.25, 3.75 or 6.00. The step must never be more than 50% of the excess; if it is, take the next step down. If no step fits, wait.
-2. **Then invest one unit of 0.75 USD** from the reserve, only in the six assets.
+2. **Then invest one unit of 0.75 USD** from the reserve, only in the five assets.
    - Score: dip from the 2-month high 40%, upside 20%, news 25%, volatility 10%, momentum 5%.
-   - Team A (strong conviction and low risk of disappearing) takes 3 slots, Team B takes 2, Team C takes 1. ALGO and RON are capped lower, because a protocol can be hacked.
+   - Team A (strong conviction and low risk of disappearing) takes 3 slots, Team B takes 2, Team C takes 1. ALGO is capped lower, because a protocol can be hacked.
 3. **Missed slots carry forward.** They are not forgiven.
 4. **Small orders:** single units suit crypto through Binance Convert. IonQ on Binance needs about 5.17, so save 7 units (5.25) first.
 
@@ -122,7 +121,7 @@ At each slot:
 
 **Anthropic:** the anchor is 80 once the position has been cut to 80. Until then it is 100. Albert's rule is to take exactly half of what is above it: 86 gives 3.00 and 89 gives 4.50.
 
-**If Anthropic falls below 80,** nothing special happens. Albert decided on 29 December to treat it like the other five: the slots may buy it lower, and harvesting waits until it is back above its anchor. There is no exit rule.
+**If Anthropic falls below 80,** nothing special happens. Albert decided on 29 December to treat it like the others: the slots may buy it lower, and harvesting waits until it is back above its anchor. There is no exit rule.
 
 **Self-funding:** no new money comes in from outside. Harvests refill the reserve.
 
@@ -147,9 +146,9 @@ EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | units | 
 | Anchors for the new purchases | Use the existing rule: each purchase is its own lot, and its anchor is the amount paid. |
 | Lemon's current fee and minimum order | Read them on Lemon's preview screen at the first sale. |
 
-**Known risks:** IonQ loses money and fell about 27% in 2026. Algorand had already risen 45% in 30 days. Ronin's trading volume was only about 0.34 million USD a day. Ronin has not itself promised a quantum-safe date.
+**Known risks:** IonQ loses money and fell about 27% in 2026. Algorand had already risen 45% in 30 days. The five tend to fall together: Anthropic and IonQ are two thirds of the invested money, and the cash reserve is the only cushion.
 
-**Bias to know about:** Claude, which wrote this file, is made by Anthropic, one of the six assets. A second opinion on that position is welcome.
+**Bias to know about:** Claude, which wrote this file, is made by Anthropic, one of the five assets. A second opinion on that position is welcome.
 
 ## 8. Where everything is
 
@@ -162,7 +161,7 @@ EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | units | 
 | Harvest ladder | [harvest-ladder.md](the-porketo/protocols/harvest-ladder.md) |
 | Catching up on missed slots | [catch-up-process.md](the-porketo/protocols/catch-up-process.md) |
 | "Everything is a number" | [2026-10-04-everything-is-a-number…](the-porketo/DECISIONS/architecture/2026-10-04-everything-is-a-number-and-formulas-over-truncated-literals.md) |
-| Gaming assets followed but not held (Take-Two, Gala) | [gaming-bench.md](the-porketo/WATCHLISTS/gaming-bench.md) |
+| Gaming assets followed but not held (Ronin, Take-Two, Gala) | [gaming-bench.md](the-porketo/WATCHLISTS/gaming-bench.md) |
 | January calendar file | [porketo-january-2027.ics](the-porketo/calendar/porketo-january-2027.ics) |
 | Trade book: fields and rules | [no-sql/the_porketo_db](the-porketo/no-sql/the_porketo_db/README.md) |
 | Opening balances | [opening-2026-12-29](the-porketo/no-sql/the_porketo_db/opening-2026-12-29/README.md) |

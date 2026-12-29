@@ -1,27 +1,27 @@
-# January 2027 portfolio: from 22 assets to six
+# January 2027 portfolio: from 22 assets to five
 
 **Status:** in force from 2026-12-29. Items marked *lean* or *open* are not final.
-**Decided by:** Albert (operator), in writing and on a voice call, 2026-12-29 between 19:33 and 20:26 Córdoba time (GMT-3). Voice transcripts may contain mishearings.
+**Decided by:** Albert (operator), in writing and on a voice call, 2026-12-29 between 19:33 and 20:44 Córdoba time (GMT-3). Voice transcripts may contain mishearings.
 **Written by:** Claude, so that any person or model can continue from here.
 **Trades done so far:** none reported. Everything below is a plan until a receipt says otherwise.
 **Supersedes, for January:** November's cadence of 6 slots a day at 1.50 USDC. January runs 2 slots a day at 0.75 (section 5a).
 
 ## 1. Decided
 
-1. **Six assets only:** Anthropic (ANT), IonQ (IONQ), First Solar (FSLR), Solana (SOL), Algorand (ALGO) and Ronin (RON), the gaming *infrastructure* coin.
+1. **Five assets only:** Anthropic (ANT), IonQ (IONQ), First Solar (FSLR), Solana (SOL) and Algorand (ALGO). Ronin was the sixth until 20:44, when Albert moved it to the [gaming bench](../../WATCHLISTS/gaming-bench.md), to be kept in view for later with Take-Two and Gala.
 2. **One quantum company.** Only IonQ stays of the eight held, because of the low budget.
-3. **Self-funding.** No new money from outside. Slots spend the 48 USD reserve, and harvests refill it. A small part of each harvest stays as cash (percentage open).
-4. **Everything outside the six is sold, accepting the losses.** This breaks the October rule of selling only at the anchor, for this clean-up only. The rule stands for the six.
+3. **Self-funding.** No new money from outside. Slots spend the 63 USD reserve, and harvests refill it. A small part of each harvest stays as cash (percentage open).
+4. **Everything outside the five is sold, accepting the losses.** This breaks the October rule of selling only at the anchor, for this clean-up only. The rule stands for the five.
 5. **Stuck Binance positions** (value below the order minimum, such as OKLO) may be topped up above the minimum and then sold whole. DOT has a similar problem.
 6. **The Robinhood wallet is closed.**
 7. **Anthropic harvest rule:** anchor 80 USD once the position is cut to 80 (agreed by Albert, 20:19); harvest half of the value above it. Examples: 86 gives 3.00; 89 gives 4.50. At or below 80, no harvest. Until the cut is made, the anchor is 100.
-8. **The split, approved 20:26:** ANT 80, IONQ 80, SOL 35, ALGO 30, FSLR 15, RON 15, reserve about 48. Schedule in section 5a.
+8. **The split, approved 20:26, without Ronin since 20:44:** ANT 80, IONQ 80, SOL 35, ALGO 30, FSLR 15, reserve about 63 (Ronin's 15 joined it). Schedule in section 5a.
 9. **Two slots a day,** 1 unit of 0.75 each, at 11:30 and 23:30 Paramaribo ([calendar file](../../calendar/porketo-january-2027.ics)).
-10. **No special rule for Anthropic below 80** (Albert, 20:34). It is treated like the other five: the slots may buy it lower, and harvesting waits until a lot is back above its anchor. There is no exit rule. The slots limit what can be added to 0.75 at a time.
+10. **No special rule for Anthropic below 80** (Albert, 20:34). It is treated like the others: the slots may buy it lower, and harvesting waits until a lot is back above its anchor. There is no exit rule. The slots limit what can be added to 0.75 at a time.
 
 ## 2. Leans from the first call
 
-The gaming coin was settled later the same evening: Ronin (see section 5a).
+The gaming coin was settled as Ronin later the same evening, then moved to the bench at 20:44. This section is kept for when gaming returns.
 
 - **Gaming coin: Ronin (RONIN/RON) over Immutable (IMX).** Reason given: infrastructure rather than one game, and a 2027 quantum path through Optimism.
 - **Gala is out.** Its lack of a quantum plan is the reason given. In his view a hack often leaves a project more secure, so the hack alone did not rule it out. It stays followed, with Take-Two Interactive, on the [gaming bench](../../WATCHLISTS/gaming-bench.md).
@@ -70,7 +70,7 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 ## 5. Open
 
 - The percentage of each harvest kept as cash.
-- New anchors for the five other assets after the top-ups.
+- New anchors for the four other assets after the top-ups.
 - Anthropic harvests: exactly half of the excess, or the harvest ladder. The [January simulation](../../BACKTESTS/january-2027/README.md) finds no real difference between them.
 
 ## 5a. The split, approved by Albert at 20:26, and how it was reached
@@ -83,9 +83,9 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 
 **Update, 20:18 Córdoba (Albert, by voice):** Anthropic and IonQ at 80 each instead of 100, to keep more money to reinvest during the rest of January, not only 8.
 
-**Approved split (fifth proposal):** Anthropic 80, IonQ 80, Solana 35, Algorand 30, First Solar 15, Ronin 15, reinvestable cash about 48 (16%).
+**Current split:** Anthropic 80, IonQ 80, Solana 35, Algorand 30, First Solar 15, reinvestable cash about 63 (21%). It is the split approved at 20:26 with Ronin's 15 moved to cash at 20:44.
 
-![Pie chart of the approved split: Anthropic 80, IonQ 80, Solana 35, Algorand 30, First Solar 15, Ronin 15, cash about 48](2026-12-29-january-2027-split-pie.png)
+![Pie chart of the approved split: Anthropic 80, IonQ 80, Solana 35, Algorand 30, First Solar 15, cash about 63](2026-12-29-january-2027-split-pie.png)
 
 | Asset | Now | Target | First step | Second buy, about 19 January |
 |---|---|---|---|---|
@@ -94,36 +94,35 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 | Solana | 32 | 35 | 3 | none |
 | Algorand | 19 | 30 | 5.50, once the Robinhood money arrives | 5.50 |
 | First Solar | 9 | 15 | 6 | none |
-| Ronin | 0 | 15 | 7.50, once the Robinhood money arrives | 7.50 |
 
-After fees the cash is about 30 on Lemon and 18 on Binance. IonQ ends at 60 on Lemon and 20 on Binance; its Binance part is one order, because halves of 5.13 would fall under the minimum of about 5.17.
+After fees the cash is about 30 on Lemon and 33 on Binance. IonQ ends at 60 on Lemon and 20 on Binance; its Binance part is one order, because halves of 5.13 would fall under the minimum of about 5.17.
 
 Agreed at 20:19: the Anthropic anchor moves to 80.
 
-### Using the reserve (about 48 USD): the existing system
+### Using the reserve (about 63 USD): the existing system
 
 **Decided by Albert, 20:22:** the reserve follows the system already in this repository. Claude's rule of buying only after a 10% fall is dropped.
 
 What applies, unchanged:
 
-- **Unit:** 0.75 USD. The reserve is about 64 units.
+- **Unit:** 0.75 USD. The reserve is about 84 units.
 - **Every slot:** harvest first, then invest ([catch-up process](../../protocols/catch-up-process.md)). Missed slots carry forward.
 - **Teams A, B, C** weigh 3, 2 and 1 units, by conviction and survival risk ([tiers](three-units-per-slot-fibonacci-tiers.md)).
-- **What to buy:** the scoring in [buy and harvest criteria](2026-10-16-buy-and-harvest-decision-criteria.md), limited to the six assets.
+- **What to buy:** the scoring in [buy and harvest criteria](2026-10-16-buy-and-harvest-decision-criteria.md), limited to the five assets.
 - **How much to harvest:** the [harvest ladder](../../protocols/harvest-ladder.md), never above 50% of the excess.
 - **Recording:** ["Everything is a number"](../architecture/2026-10-04-everything-is-a-number-and-formulas-over-truncated-literals.md), 4 October. Store how a fee is derived, not the rounded 0.00.
 
-**Pace, decided by Albert, 20:25:** 1 unit a slot, 2 slots a day, at 11:30 and 23:30 Paramaribo (the second is 11:30 in Seoul, to watch the KOSPI).
+**Pace, decided by Albert, 20:25 (when the reserve was 64 units):** 1 unit a slot, 2 slots a day, at 11:30 and 23:30 Paramaribo (the second is 11:30 in Seoul, to watch the KOSPI).
 
-| Pace | Units a day | The 64 units last |
+| Pace | Units a day | The 84 units last |
 |---|---|---|
-| October rule, 3 units a slot, 3 slots a day | 9 | about 7 days |
-| 1 unit a slot, 3 slots a day | 3 | about 21 days |
-| 1 unit a slot, 2 slots a day (chosen) | 2 | all January: 62 units, 46.50 USD |
+| October rule, 3 units a slot, 3 slots a day | 9 | about 9 days |
+| 1 unit a slot, 3 slots a day | 3 | about 28 days |
+| 1 unit a slot, 2 slots a day (chosen) | 2 | all January: 62 units, 46.50 USD, with about 17 left over |
 
 Harvests refill the pot. With 1 unit a slot, a Team A pick takes three slots, B two and C one. This adapts the rule of exactly 3 units per slot for January.
 
-**Venue limit:** about 18 of the reserve (24 units) is on Binance and 30 (40 units) on Lemon. Single units work through Binance Convert for crypto. IonQ on Binance Stocks has a minimum near 5.17, so it needs 7 units together (5.25). Lemon's minimum order is not recorded here and must be checked.
+**Venue limit:** about 33 of the reserve (44 units) is on Binance and 30 (40 units) on Lemon. Single units work through Binance Convert for crypto. IonQ on Binance Stocks has a minimum near 5.17, so it needs 7 units together (5.25). Lemon's minimum order is not recorded here and must be checked.
 
 **Rule clash to settle:** Albert's Anthropic examples take exactly half of the excess (3.00 on 6, 4.50 on 9). The ladder would give 2.25 and 3.75. Until Albert chooses, his own Anthropic rule stands.
 
@@ -161,6 +160,15 @@ Built on 2026-12-29 screenshot values, after known fees. Total about 304 USD.
 - Every new buy is above Binance's 5 USDT spot minimum. The Binance IonQ lot (9.74) is not topped up there.
 - A half-of-excess harvest on a 20 USD coin is small: a 10% rise gives 1.00. That is below the 5 USDT spot minimum, so use Convert.
 - If the thin trading shows up as a poor price on the first gaming buy, stop and put the second 10 elsewhere.
+
+## 5b. How diverse the five are
+
+Different ideas, but they tend to move together.
+
+- Anthropic and IonQ are 160 of the 240 USD invested (67%). In the [simulation](../../BACKTESTS/january-2027/README.md), run with six assets, they caused about 75% of the swings.
+- Measured correlation of daily moves, autumn 2026 (1 = always together, 0 = unrelated): ANT and IONQ 0.50, FSLR and IONQ 0.44, FSLR and ANT 0.47, FSLR and SOL 0.52, FSLR and ALGO 0.53, SOL and ALGO 0.28, ANT and SOL 0.10. ANT rests on only 25 daily moves, so its figures are weak.
+- First Solar is a different business with smaller swings, but it did not move independently in this period.
+- In the [October review](../../PORTFOLIO/reviews/2026-10-24-harvest-drought-diagnosis.md), only the defensive group (energy, utility, IBM) moved against AI. None of the five belongs to it. The cash reserve is the only cushion.
 
 ## 6. Research behind the picks
 

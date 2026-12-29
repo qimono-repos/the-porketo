@@ -13,7 +13,7 @@
 
 > ## 📌 CURRENT PLAN, January 2027
 >
-> Six assets, self-funding, two slots a day at 11:30 and 23:30 Paramaribo, 0.75 USD each. Split approved on 29 December. Read [`DECISIONS/strategy/2026-12-29-january-2027-portfolio.md`](DECISIONS/strategy/2026-12-29-january-2027-portfolio.md) first. It replaces the slot routine below for January.
+> Five assets, self-funding, two slots a day at 11:30 and 23:30 Paramaribo, 0.75 USD each. Split approved on 29 December. Read [`DECISIONS/strategy/2026-12-29-january-2027-portfolio.md`](DECISIONS/strategy/2026-12-29-january-2027-portfolio.md) first. It replaces the slot routine below for January.
 
 > ## ⏱ CHECKPOINT ROUTINE — every slot
 >
