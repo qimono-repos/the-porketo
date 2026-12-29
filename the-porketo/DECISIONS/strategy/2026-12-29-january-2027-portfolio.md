@@ -1,20 +1,22 @@
 # January 2027 portfolio: from 22 assets to six
 
 **Status:** in force from 2026-12-29. Items marked *lean* or *open* are not final.
-**Decided by:** Albert (operator), in writing and on a voice call, 2026-12-29 between 19:33 and 20:07 Córdoba time (GMT-3). Voice transcripts may contain mishearings.
+**Decided by:** Albert (operator), in writing and on a voice call, 2026-12-29 between 19:33 and 20:26 Córdoba time (GMT-3). Voice transcripts may contain mishearings.
 **Written by:** Claude, so that any person or model can continue from here.
 **Trades done so far:** none reported. Everything below is a plan until a receipt says otherwise.
-**Supersedes, for January:** fixed slots, 1.50 USDC per slot and the units-per-slot tiers.
+**Supersedes, for January:** November's cadence of 6 slots a day at 1.50 USDC. January runs 2 slots a day at 0.75 (section 5a).
 
 ## 1. Decided
 
-1. **Six assets only:** Anthropic (ANT), IonQ (IONQ), First Solar (FSLR), Solana (SOL), Algorand (ALGO) and one gaming *infrastructure* coin.
+1. **Six assets only:** Anthropic (ANT), IonQ (IONQ), First Solar (FSLR), Solana (SOL), Algorand (ALGO) and Ronin (RON), the gaming *infrastructure* coin.
 2. **One quantum company.** Only IonQ stays of the eight held, because of the low budget.
-3. **Self-funding.** No fixed time slots. Nothing new goes in until a harvest pays for it. A small part of each harvest stays as cash (percentage open).
+3. **Self-funding.** No new money from outside. Slots spend the 48 USD reserve, and harvests refill it. A small part of each harvest stays as cash (percentage open).
 4. **Everything outside the six is sold, accepting the losses.** This breaks the October rule of selling only at the anchor, for this clean-up only. The rule stands for the six.
 5. **Stuck Binance positions** (value below the order minimum, such as OKLO) may be topped up above the minimum and then sold whole. DOT has a similar problem.
 6. **The Robinhood wallet is closed.**
 7. **Anthropic harvest rule:** anchor 80 USD once the position is cut to 80 (agreed by Albert, 20:19); harvest half of the value above it. Examples: 86 gives 3.00; 89 gives 4.50. At or below 80, no harvest. Until the cut is made, the anchor is 100.
+8. **The split, approved 20:26:** ANT 80, IONQ 80, SOL 35, ALGO 30, FSLR 15, RON 15, reserve about 48. Schedule in section 5a.
+9. **Two slots a day,** 1 unit of 0.75 each, at 11:30 and 23:30 Paramaribo ([calendar file](../../calendar/porketo-january-2027.ics)).
 
 ## 2. Leans from the first call
 
@@ -59,18 +61,19 @@ Selling everything in the "Goes" column on Lemon and Binance turns about 41 USD 
    - With that cash, buy the minimum of OKLO, then sell all OKLO. Do the same with PSQL. Try a plain full sale first: the minimum may not apply to it.
    - Try Convert for DOT before topping it up.
 3. **Lemon, energy.** Sell DUK, OKLO, NXT, ENPH and ALB (about 31.72). Fund First Solar.
-4. **Lemon, quantum.** Sell RGTI, QBTS, QNT, XNDU, INFQ and QUBT (about 42.20). Add to IonQ after 4 January, when it joins the S&P MidCap 400. It rose about 8% on 29 December on that news.
+4. **Lemon, Anthropic.** Harvest about 20 to bring it from 100 to 80. The money joins the reserve.
+5. **Lemon, quantum.** Sell RGTI, QBTS, QNT, XNDU, INFQ and QUBT (about 42.20). Add to IonQ after 4 January, when it joins the S&P MidCap 400. It rose about 8% on 29 December on that news.
 
 Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be opened to confirm it. App preview screens have the final word.
 
 ## 5. Open
 
-- The split across the six assets. Proposal in section 5a, not approved.
 - The percentage of each harvest kept as cash.
 - What to do if Anthropic falls below its anchor of 80. It is about a quarter of the money and has no exit rule.
-- New anchors for IonQ and First Solar after the top-ups.
+- New anchors for the five other assets after the top-ups.
+- Anthropic harvests: exactly half of the excess, or the harvest ladder.
 
-## 5a. Proposed split, awaiting Albert's approval
+## 5a. The split, approved by Albert at 20:26, and how it was reached
 
 **Update, 2026-12-29 20:11 Córdoba (Albert, by voice):** Anthropic stays at 100. Ronin is the gaming coin, as the smallest position but above 10 USD. He questioned Algorand at 25, and the other amounts are still under discussion. The table below is the first proposal.
 
@@ -80,9 +83,9 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 
 **Update, 20:18 Córdoba (Albert, by voice):** Anthropic and IonQ at 80 each instead of 100, to keep more money to reinvest during the rest of January, not only 8.
 
-**Fifth proposal, current. The two 80s are Albert's; the rest is not approved:** Anthropic 80, IonQ 80, Solana 35, Algorand 30, First Solar 15, Ronin 15, reinvestable cash about 48 (16%).
+**Approved split (fifth proposal):** Anthropic 80, IonQ 80, Solana 35, Algorand 30, First Solar 15, Ronin 15, reinvestable cash about 48 (16%).
 
-![Pie chart of the proposed split: Anthropic 80, IonQ 80, Solana 35, Algorand 30, First Solar 15, Ronin 15, cash about 48](2026-12-29-january-2027-split-pie.png)
+![Pie chart of the approved split: Anthropic 80, IonQ 80, Solana 35, Algorand 30, First Solar 15, Ronin 15, cash about 48](2026-12-29-january-2027-split-pie.png)
 
 | Asset | Now | Target | First step | Second buy, about 19 January |
 |---|---|---|---|---|
