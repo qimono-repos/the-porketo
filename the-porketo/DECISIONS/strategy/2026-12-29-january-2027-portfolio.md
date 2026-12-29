@@ -14,7 +14,7 @@
 4. **Everything outside the six is sold, accepting the losses.** This breaks the October rule of selling only at the anchor, for this clean-up only. The rule stands for the six.
 5. **Stuck Binance positions** (value below the order minimum, such as OKLO) may be topped up above the minimum and then sold whole. DOT has a similar problem.
 6. **The Robinhood wallet is closed.**
-7. **Anthropic harvest rule:** anchor 100 USD; harvest half of the value above it. Examples: 106 gives 3.00; 109 gives 4.50. At or below 100, no harvest. *20:18: Albert now wants the position at 80; Claude proposes moving the anchor to 80 with it, not confirmed (section 5a).*
+7. **Anthropic harvest rule:** anchor 80 USD once the position is cut to 80 (agreed by Albert, 20:19); harvest half of the value above it. Examples: 86 gives 3.00; 89 gives 4.50. At or below 80, no harvest. Until the cut is made, the anchor is 100.
 
 ## 2. Leans from the first call
 
@@ -67,7 +67,7 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 
 - The split across the six assets. Proposal in section 5a, not approved.
 - The percentage of each harvest kept as cash.
-- What to do if Anthropic falls below 100. It is about a third of the money and has no exit rule.
+- What to do if Anthropic falls below its anchor of 80. It is about a quarter of the money and has no exit rule.
 - New anchors for IonQ and First Solar after the top-ups.
 
 ## 5a. Proposed split, awaiting Albert's approval
@@ -95,7 +95,7 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 
 After fees the cash is about 30 on Lemon and 18 on Binance. IonQ ends at 60 on Lemon and 20 on Binance; its Binance part is one order, because halves of 5.13 would fall under the minimum of about 5.17.
 
-Open with this proposal: the Anthropic anchor (Claude suggests 80, otherwise it must rise 25% before the next harvest), and the rule for spending the 48. Claude suggests four parts of about 12, each used only when one of the six is 10% or more below its last buy price.
+Agreed at 20:19: the Anthropic anchor moves to 80. Still open: the rule for spending the 48, which Albert asked to have explained. Claude suggests four parts of about 12, each used only when one of the six is 10% or more below its last buy price.
 
 **Fourth proposal, superseded:** Anthropic 100, IonQ 100, Solana 35, Algorand 30, First Solar 15, Ronin 15, cash about 8.
 
