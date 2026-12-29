@@ -54,12 +54,13 @@ Selling everything in the "Goes" column on Lemon and Binance turns about 41 USD 
 
 Each app holds its own players, with no transfers between apps (approved by Albert, 20:48).
 
-1. **Robinhood, before the end of 31 December.** It covers the network fee on Solana swaps until 01:59 on 1 January, Córdoba time (terms read from an October copy; they can change).
+1. **Robinhood, as soon as possible.** It covers the network fee on swaps. The end date of 31 December, seen in an October copy, is [no longer on its page](https://robinhood.com/us/en/support/articles/covered-network-fees-robinhood-wallet/), but the cover can stop without notice.
    - Swap ZEC, CARDS, HYPE and PUMP into SOL and leave it there. About 29.00 becomes about 28.75 after a fee near 0.85%.
-   - Leave the 10 USDT alone. It is on Ethereum, where network fees can be high.
-2. **Binance.** Stock fee about 0.17 per order; usual minimum about 5.17 for stocks and 5 USDT for spot.
+   - Leave the 10 USDT alone, unless the preview below is cheap.
+   - *Proposed by Claude, not approved:* preview a swap of the 10 USDT into USDC on Solana. Ethereum swaps are now covered too, but bridge fees are not, and a first-time token approval may need ETH, which the wallet does not hold. If it asks for no ETH and all fees together are under 0.50, take it: Solana then has its own reserve of about 12 units. If not, swap PUMP into USDC instead of SOL (about 4, or 5 units).
+2. **Binance.** Stock fee [0.17 per order, minimum investment 5](https://www.binance.com/en/fee/stocks), so 5.17 in all.
    - Sell all of IONQ (0.30497795) and all of XNDU (two whole shares).
-   - For OKLO and PSQL, try a plain full sale first. If the minimum blocks it, buy just enough to pass it, then sell everything.
+   - For OKLO and PSQL, try a plain full sale first. Whether a sale under 5 USD is allowed is not confirmed. If it is blocked, buy just enough to pass the minimum, then sell everything; that costs 0.34 per stock in fees.
    - Try Convert for DOT before topping it up.
    - Invest 5.50 in ALGO now and 5.50 about 19 January, to reach 30.
 3. **Lemon, sell.** SOL (32.19); DUK, OKLO, NXT, ENPH and ALB (31.72); RGTI, QBTS, QNT, XNDU, INFQ and QUBT (42.20); and about 20 of ANT, down to 80.
@@ -133,7 +134,17 @@ Harvests refill the pot. With 1 unit a slot, a Team A pick takes three slots, B 
 - The reserve does not move between apps. Binance's 15 can only buy ALGO; Lemon's 45 can only buy ANT, IONQ and FSLR.
 - **Solana has no reserve of its own.** Slots cannot buy it until a Solana harvest leaves some USDC in the Robinhood wallet.
 - Lemon's minimum order is not confirmed. Albert is checking Lemon. If 0.75 is too small there, units are saved up until they pass the minimum.
-- Robinhood and Binance fees are being checked.
+
+**Fees checked on 29 December** (official pages; the app's preview screen has the final word):
+
+| App | Fee | Smallest useful size |
+|---|---|---|
+| Robinhood swap | [0.80%](https://robinhood.com/us/en/support/articles/send-receive-and-swap-crypto) plus about 0.05% for the provider | 0.50: below that the network fee is not covered. So Solana harvests start at the 0.75 step |
+| Binance Convert | No separate fee; the cost is inside the quoted price | [0.01 USDC for ALGO](https://www.binance.com/en/convert/USDC/ALGO), so single units work |
+| Binance Stocks | 0.17 per order | 5 |
+| Lemon | 0.5% on old receipts | Albert is checking |
+
+No official page was found that confirms either app's terms for Argentina.
 
 **Rule clash to settle:** Albert's Anthropic examples take exactly half of the excess (3.00 on 6, 4.50 on 9). The ladder would give 2.25 and 3.75. Until Albert chooses, his own Anthropic rule stands.
 

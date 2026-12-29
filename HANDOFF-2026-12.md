@@ -76,14 +76,14 @@ Lemon does not show how many units of each stock are held.
 
 ## 4. Next moves, in order
 
-**1. Robinhood, before the end of 31 December.** It covers the network fee on Solana swaps until 01:59 on 1 January, Córdoba time. This comes from an October copy of the terms, so trust the fee shown on screen.
+**1. Robinhood, as soon as possible.** It covers the network fee on swaps of 0.50 or more. Its page no longer shows an end date (an October copy said 31 December), but the cover can stop without notice. Trust the fee shown on screen.
    1. In the wallet, swap ZEC, CARDS, HYPE and PUMP into SOL. The swap fee is about 0.85%. Expect about 28.75 in SOL.
    2. Leave the SOL there. Nothing is sent to another app.
-   3. Leave the 10 USDT where it is.
+   3. Leave the 10 USDT where it is, unless Albert approves this proposal: preview a swap into USDC on Solana, and take it only if it asks for no ETH and all fees together are under 0.50. That would give Solana its own reserve. The fallback is to swap PUMP into USDC instead of SOL, so preview the USDT before swapping PUMP.
 
-**2. Binance: sell everything except ALGO.** Stock orders cost about 0.17 and usually need at least 5.17.
+**2. Binance: sell everything except ALGO.** Stock orders cost 0.17, and the minimum investment is 5.
    1. Sell all of IONQ and all of XNDU.
-   2. For OKLO and PSQL, try a plain full sale first. If the minimum blocks it, buy just enough to pass it, then sell everything.
+   2. For OKLO and PSQL, try a plain full sale first. Whether sales under 5 are allowed is not confirmed. If blocked, buy just enough to pass it, then sell everything.
    3. Sell DOT with Convert.
 
 **3. Binance: invest 5.50 in ALGO** through Convert.
@@ -107,7 +107,7 @@ Two slots a day, 1 to 31 January, 62 in all. Slot number = (day - 1) × 2 + 1 fo
 
 At each slot:
 
-1. **Harvest first.** Compare each lot with its anchor, which is the amount really paid for it. Take 50% of the excess and move to the nearest step: 0.30, 0.45, 0.75, 1.50, 2.25, 3.75 or 6.00. The step must never be more than 50% of the excess; if it is, take the next step down. If no step fits, wait.
+1. **Harvest first.** Compare each lot with its anchor, which is the amount really paid for it. Take 50% of the excess and move to the nearest step: 0.30, 0.45, 0.75, 1.50, 2.25, 3.75 or 6.00. The step must never be more than 50% of the excess; if it is, take the next step down. If no step fits, wait. For Solana, start at the 0.75 step, because Robinhood does not cover the network fee on swaps under 0.50.
 2. **Then invest one unit of 0.75 USD** from the reserve, only in the five assets.
    - Score: dip from the 2-month high 40%, upside 20%, news 25%, volatility 10%, momentum 5%.
    - Team A (strong conviction and low risk of disappearing) takes 3 slots, Team B takes 2, Team C takes 1. ALGO is capped lower, because a protocol can be hacked.
