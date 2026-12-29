@@ -10,12 +10,12 @@
 
 1. **Five assets only:** Anthropic (ANT), IonQ (IONQ), First Solar (FSLR), Solana (SOL) and Algorand (ALGO). Ronin was the sixth until 20:44, when Albert moved it to the [gaming bench](../../WATCHLISTS/gaming-bench.md), to be kept in view for later with Take-Two and Gala.
 2. **One quantum company.** Only IonQ stays of the eight held, because of the low budget.
-3. **Self-funding.** No new money from outside. Slots spend the reserve of about 60 USD, and harvests refill it. A small part of each harvest stays as cash (percentage open).
+3. **Self-funding.** No new money from outside. Slots spend the reserve of about 64 USD, and harvests refill it. A small part of each harvest stays as cash (percentage open).
 4. **Everything outside the five is sold, accepting the losses.** This breaks the October rule of selling only at the anchor, for this clean-up only. The rule stands for the five.
 5. **Stuck Binance positions** (value below the order minimum, such as OKLO) may be topped up above the minimum and then sold whole. DOT has a similar problem.
 6. **Each app holds its own players** (20:48). Robinhood: SOL. Binance: ALGO. Lemon: ANT, IONQ and FSLR. This replaces the earlier decision to close Robinhood.
 7. **Anthropic harvest rule:** anchor 80 USD once the position is cut to 80 (agreed by Albert, 20:19); harvest half of the value above it. Examples: 86 gives 3.00; 89 gives 4.50. At or below 80, no harvest. Until the cut is made, the anchor is 100.
-8. **The split, approved 20:26, without Ronin since 20:44:** ANT 80, IONQ 80, ALGO 30, FSLR 15 and, since the 20:48 layout, SOL about 29. Reserve about 60. Schedule in section 5a.
+8. **The split, approved 20:26, without Ronin since 20:44:** ANT 80, IONQ 80, ALGO 30, FSLR 15 and, since the 20:48 layout, SOL about 29, raised to about 34 at 20:54, when Albert decided to remove the 10 USDT ("sitting there doing nothing") and accepted losing some fee. Reserve about 64. Schedule in section 5a.
 9. **Two slots a day,** 1 unit of 0.75 each, at 11:30 and 23:30 Paramaribo ([calendar file](../../calendar/porketo-january-2027.ics)).
 10. **No special rule for Anthropic below 80** (Albert, 20:34). It is treated like the others: the slots may buy it lower, and harvesting waits until a lot is back above its anchor. There is no exit rule. The slots limit what can be added to 0.75 at a time.
 
@@ -55,9 +55,9 @@ Selling everything in the "Goes" column on Lemon and Binance turns about 41 USD 
 Each app holds its own players, with no transfers between apps (approved by Albert, 20:48).
 
 1. **Robinhood, as soon as possible.** It covers the network fee on swaps. The end date of 31 December, seen in an October copy, is [no longer on its page](https://robinhood.com/us/en/support/articles/covered-network-fees-robinhood-wallet/), but the cover can stop without notice.
-   - Swap ZEC, CARDS, HYPE and PUMP into SOL and leave it there. About 29.00 becomes about 28.75 after a fee near 0.85%.
-   - Leave the 10 USDT alone, unless the preview below is cheap.
-   - *Proposed by Claude, not approved:* preview a swap of the 10 USDT into USDC on Solana. Ethereum swaps are now covered too, but bridge fees are not, and a first-time token approval may need ETH, which the wallet does not hold. If it asks for no ETH and all fees together are under 0.50, take it: Solana then has its own reserve of about 12 units. If not, swap PUMP into USDC instead of SOL (about 4, or 5 units).
+   - Swap ZEC, CARDS and HYPE into SOL and leave it there (24.68 before fees).
+   - Swap the 10 USDT on Ethereum into SOL on Solana. The USDT is still held until Albert reports this swap. It crosses networks (0.73% plus about 0.12%); the bridge fee is not covered, and a first-time approval may ask for ETH, which the wallet does not hold. If it asks for ETH, stop and look for another route. With the three coins, about 34.67 becomes about 34.4, before any bridge fee.
+   - Swap PUMP (4.32) into USDC on Solana, as Solana's own small reserve: about 4.28, or 5 units. *Chosen by Claude; Albert can change it.*
 2. **Binance.** Stock fee [0.17 per order, minimum investment 5](https://www.binance.com/en/fee/stocks), so 5.17 in all.
    - Sell all of IONQ (0.30497795) and all of XNDU (two whole shares).
    - For OKLO and PSQL, try a plain full sale first. Whether a sale under 5 USD is allowed is not confirmed. If it is blocked, buy just enough to pass the minimum, then sell everything; that costs 0.34 per stock in fees.
@@ -88,31 +88,31 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 
 | App | Players at the end | Reserve | Notes |
 |---|---|---|---|
-| Robinhood wallet | SOL about 29 | none | 10 USDT stay parked on Ethereum and are not counted as reserve |
+| Robinhood wallet | SOL about 34 | about 4, only for SOL | SOL from ZEC, CARDS, HYPE and the 10 USDT; reserve from PUMP |
 | Binance | ALGO 30 | about 15 | Everything else there is sold, IonQ included |
 | Lemon | ANT 80, IONQ 80, FSLR 15 | about 45 | Its SOL is sold; Solana now lives in Robinhood |
 
-Checked against the opening balances, with fees of 0.17 per Binance stock order (six orders assumed), 0.5% on Lemon and 0.85% on Robinhood: 28.75 in SOL, a reserve of 14.54 on Binance and 44.90 on Lemon, and 9.99 parked. It fits. The reserve is a little under the earlier 63, because the 10 USDT stay parked and SOL is about 6 smaller.
+Checked against the opening balances, with fees of 0.17 per Binance stock order (six orders assumed), 0.5% on Lemon and 0.85% on Robinhood: 34.37 in SOL, and a reserve of 14.54 on Binance, 44.90 on Lemon and 4.28 on Robinhood. It fits. The bridge fee for the USDT is not known yet and comes off the SOL.
 
-![Pie chart of the approved split: Anthropic 80, IonQ 80, Solana 29, Algorand 30, First Solar 15, cash about 60, parked USDT 10](2026-12-29-january-2027-split-pie.png)
+![Pie chart of the approved split: Anthropic 80, IonQ 80, Solana 34, Algorand 30, First Solar 15, cash about 64](2026-12-29-january-2027-split-pie.png)
 
 | Asset | Now | Target | First step | Second buy, about 19 January |
 |---|---|---|---|---|
 | Anthropic | 100 | 80 | harvest about 20 | none |
 | IonQ | 14 (4 Lemon, 10 Binance) | 80, all on Lemon | sell the Binance part; invest 38 on Lemon on 5 January | 38 |
-| Solana | 32 on Lemon | about 29, in Robinhood | swap the four small coins; sell the Lemon part | none |
+| Solana | 32 on Lemon | about 34, in Robinhood | swap three small coins and the 10 USDT; sell the Lemon part | none |
 | Algorand | 19 | 30 | 5.50 | 5.50 |
 | First Solar | 9 | 15 | 6 | none |
 
 Agreed at 20:19: the Anthropic anchor moves to 80.
 
-### Using the reserve (about 60 USD): the existing system
+### Using the reserve (about 64 USD): the existing system
 
 **Decided by Albert, 20:22:** the reserve follows the system already in this repository. Claude's rule of buying only after a 10% fall is dropped.
 
 What applies, unchanged:
 
-- **Unit:** 0.75 USD. The reserve is about 79 units: 19 on Binance and 60 on Lemon.
+- **Unit:** 0.75 USD. The reserve is about 84 units: 19 on Binance, 60 on Lemon and 5 on Robinhood.
 - **Every slot:** harvest first, then invest ([catch-up process](../../protocols/catch-up-process.md)). Missed slots carry forward.
 - **Teams A, B, C** weigh 3, 2 and 1 units, by conviction and survival risk ([tiers](three-units-per-slot-fibonacci-tiers.md)).
 - **What to buy:** the scoring in [buy and harvest criteria](2026-10-16-buy-and-harvest-decision-criteria.md), limited to the five assets.
@@ -121,18 +121,18 @@ What applies, unchanged:
 
 **Pace, decided by Albert, 20:25 (when the reserve was 64 units):** 1 unit a slot, 2 slots a day, at 11:30 and 23:30 Paramaribo (the second is 11:30 in Seoul, to watch the KOSPI).
 
-| Pace | Units a day | The 79 units last |
+| Pace | Units a day | The 84 units last |
 |---|---|---|
 | October rule, 3 units a slot, 3 slots a day | 9 | about 9 days |
-| 1 unit a slot, 3 slots a day | 3 | about 26 days |
-| 1 unit a slot, 2 slots a day (chosen) | 2 | all January: 62 units, 46.50 USD, with about 13 left over |
+| 1 unit a slot, 3 slots a day | 3 | about 28 days |
+| 1 unit a slot, 2 slots a day (chosen) | 2 | all January: 62 units, 46.50 USD, with about 17 USD left over |
 
 Harvests refill the pot. With 1 unit a slot, a Team A pick takes three slots, B two and C one. This adapts the rule of exactly 3 units per slot for January.
 
 **Venue limits:**
 
 - The reserve does not move between apps. Binance's 15 can only buy ALGO; Lemon's 45 can only buy ANT, IONQ and FSLR.
-- **Solana has no reserve of its own.** Slots cannot buy it until a Solana harvest leaves some USDC in the Robinhood wallet.
+- **Solana's reserve is small:** about 5 units on Robinhood, from PUMP. After that, only its own harvests refill it.
 - Lemon's minimum order is not confirmed. Albert is checking Lemon. If 0.75 is too small there, units are saved up until they pass the minimum.
 
 **Fees checked on 29 December** (official pages; the app's preview screen has the final word):
