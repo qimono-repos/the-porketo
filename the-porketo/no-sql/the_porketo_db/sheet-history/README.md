@@ -24,3 +24,12 @@ So the history lives in `the_porketo_db.sheet_history`, never in `trades`, and e
 - `sheet-history.json` is the full set, notes and forecasts included. Atlas got a slimmer copy through the connector
   (no notes, no forecast columns, long text cut to 32 characters). Run `import.mongosh.js` to replace it with the full one.
 - `sheet-tabs.raw.json` is the raw Sheet read of 29 Dec; `convert_sheet_tabs.py` turns it into `sheet-history.json`.
+
+## Status
+
+IMPORTED 2026-12-29 ~23:30 UTC through the Atlas connector: 212 documents in `sheet_history`
+(Crypto Trades 111, Trades 44, Trades-October 57). The cash-flow sums on Atlas match the table above to the last decimal.
+Index `sourceTab_sourceRow`. `trades` was not touched (still EVT-0001 to EVT-0028).
+
+Known Sheet quirk kept as-is: in a few Crypto Trades rows (for example CRT-0038, CRT-0053 to CRT-0059) the Platform
+column holds a number (the signed units), so `venue` is a number there. Fix only with a note, never silently.
