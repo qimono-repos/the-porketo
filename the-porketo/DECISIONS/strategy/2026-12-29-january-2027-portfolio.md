@@ -110,21 +110,21 @@ What applies, unchanged:
 - **How much to harvest:** the [harvest ladder](../../protocols/harvest-ladder.md), never above 50% of the excess.
 - **Recording:** ["Everything is a number"](../architecture/2026-10-04-everything-is-a-number-and-formulas-over-truncated-literals.md), 4 October. Store how a fee is derived, not the rounded 0.00.
 
-**Pace, proposed, waiting for Albert:**
+**Pace, decided by Albert, 20:25:** 1 unit a slot, 2 slots a day, at 11:30 and 23:30 Paramaribo (the second is 11:30 in Seoul, to watch the KOSPI).
 
 | Pace | Units a day | The 64 units last |
 |---|---|---|
 | October rule, 3 units a slot, 3 slots a day | 9 | about 7 days |
 | 1 unit a slot, 3 slots a day | 3 | about 21 days |
-| 1 unit a slot, 2 slots a day (suggested) | 2 | all January: 62 units, 46.50 USD |
+| 1 unit a slot, 2 slots a day (chosen) | 2 | all January: 62 units, 46.50 USD |
 
-Harvests refill the pot. With 1 unit a slot, a Team A pick takes three slots, B two and C one. This adapts the rule of exactly 3 units per slot, so it needs Albert's yes.
+Harvests refill the pot. With 1 unit a slot, a Team A pick takes three slots, B two and C one. This adapts the rule of exactly 3 units per slot for January.
 
 **Venue limit:** about 18 of the reserve (24 units) is on Binance and 30 (40 units) on Lemon. Single units work through Binance Convert for crypto. IonQ on Binance Stocks has a minimum near 5.17, so it needs 7 units together (5.25). Lemon's minimum order is not recorded here and must be checked.
 
 **Rule clash to settle:** Albert's Anthropic examples take exactly half of the excess (3.00 on 6, 4.50 on 9). The ladder would give 2.25 and 3.75. Until Albert chooses, his own Anthropic rule stands.
 
-No calendar events have been created for January.
+Calendar: [`porketo-january-2027.ics`](../../calendar/porketo-january-2027.ics), for Albert to import. No events were created directly.
 
 **Fourth proposal, superseded:** Anthropic 100, IonQ 100, Solana 35, Algorand 30, First Solar 15, Ronin 15, cash about 8.
 
