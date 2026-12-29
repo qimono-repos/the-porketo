@@ -48,16 +48,17 @@ Never guess a missing number. Use British English and short, plain sentences, be
 
 ## 2. The approved January portfolio
 
-Five assets and a cash reserve, about 303 USD in total. Approved by Albert on 29 December, 20:26; Ronin left the list at 20:44 and its 15 USD joined the reserve. Values in USD, from screenshots taken that day at 19:34 to 19:36.
+Five assets and a cash reserve, about 303 USD in total, approved by Albert on 29 December. **Each app holds its own players and its own reserve, with no transfers between apps** (20:48). Values in USD, from screenshots taken that day at 19:34 to 19:36.
 
 | Asset | Ticker | Role | Now | Target | Difference | Where |
 |---|---|---|---|---|---|---|
-| Anthropic | ANT | Stands for all of AI | 100.41 | 80 | -20 | Lemon |
-| IonQ | IONQ | Stands for all of quantum | 14.14 | 80 | +66 | Lemon 60, Binance 20 |
-| Solana | SOL | Crypto | 32.19 | 35 | +3 | Lemon |
-| Algorand | ALGO | Quantum-ready crypto | 18.92 | 30 | +11 | Binance |
-| First Solar | FSLR | Energy | 9.28 | 15 | +6 | Lemon |
-| Reserve | cash | Pays for the daily slots | 0.74 | about 63 | +62 | Lemon 30, Binance 33 |
+| Anthropic | ANT | Stands for all of AI | 100.41 | 80 | -20 | Lemon only |
+| IonQ | IONQ | Stands for all of quantum | 14.14 | 80 | +66 | Lemon only |
+| Solana | SOL | Crypto | 32.19, in Lemon | about 29, in Robinhood | -3 | Robinhood only |
+| Algorand | ALGO | Quantum-ready crypto | 18.92 | 30 | +11 | Binance only |
+| First Solar | FSLR | Energy | 9.28 | 15 | +6 | Lemon only |
+| Reserve | cash | Pays for the daily slots | 0.74 | about 60 | +59 | Lemon 45, Binance 15 |
+| Parked | USDT | Left on Ethereum; not part of the reserve | 10 | 10 | 0 | Robinhood |
 
 ![Pie chart of the targets in the table above](the-porketo/DECISIONS/strategy/2026-12-29-january-2027-split-pie.png)
 
@@ -67,37 +68,33 @@ Selling everything else pays for this. It turns about 41 USD of paper losses int
 
 | Place | Total | Stays | To be sold |
 |---|---|---|---|
-| Lemon Cash | 220.94 | ANT 100.41, SOL 32.19 (0.54404182 SOL), FSLR 9.28, IONQ 4.40, cash 0.74 | RGTI 9.66, DUK 9.61, QNT 9.07, QBTS 8.80, OKLO 6.69, XNDU 6.54, INFQ 6.38, NXT 5.84, ENPH 5.16, ALB 4.42, QUBT 1.75 |
-| Binance | 45.56 | ALGO 18.92 (168.09126876), IONQ 9.74 (0.30497795) | XNDU 6.50 (2.00 shares), PSQL 4.54 (0.868), DOT 3.05 (5.88), OKLO 2.79 (0.13855088) |
-| Robinhood wallet | 38.99 | nothing; it is being closed | On Solana: ZEC 9.01, CARDS 8.00, HYPE 7.67, PUMP 4.32. On Ethereum: 10 USDT |
+| Lemon Cash | 220.94 | ANT 100.41 (80 of it), FSLR 9.28, IONQ 4.40, cash 0.74 | RGTI 9.66, DUK 9.61, QNT 9.07, QBTS 8.80, OKLO 6.69, XNDU 6.54, INFQ 6.38, NXT 5.84, ENPH 5.16, ALB 4.42, QUBT 1.75, SOL 32.19 (0.54404182 SOL) |
+| Binance | 45.56 | ALGO 18.92 (168.09126876) | IONQ 9.74 (0.30497795), XNDU 6.50 (2.00 shares), PSQL 4.54 (0.868), DOT 3.05 (5.88), OKLO 2.79 (0.13855088) |
+| Robinhood wallet | 38.99 | 10 USDT on Ethereum | To swap into SOL: ZEC 9.01, CARDS 8.00, HYPE 7.67, PUMP 4.32 |
 
 Lemon does not show how many units of each stock are held.
 
 ## 4. Next moves, in order
 
 **1. Robinhood, before the end of 31 December.** It covers the network fee on Solana swaps until 01:59 on 1 January, Córdoba time. This comes from an October copy of the terms, so trust the fee shown on screen.
-   1. In the wallet, swap ZEC, CARDS, HYPE and PUMP into SOL. The swap fee is about 0.85%.
-   2. Do not send ZEC or HYPE as they are. They are Solana versions, and an exchange may not credit them.
-   3. In Binance, check that deposits of SOL on the Solana network are open. Copy that address.
-   4. Send a small test. When it arrives, send the rest, keeping a little SOL for the network fee.
-   5. Look at the 10 USDT last. It is on Ethereum, so if the fee is above about 1 USD, leave it for now.
+   1. In the wallet, swap ZEC, CARDS, HYPE and PUMP into SOL. The swap fee is about 0.85%. Expect about 28.75 in SOL.
+   2. Leave the SOL there. Nothing is sent to another app.
+   3. Leave the 10 USDT where it is.
 
-**2. Binance: sell what does not stay.** Stock orders cost about 0.17 and usually need at least 5.17.
-   1. Sell all of XNDU.
+**2. Binance: sell everything except ALGO.** Stock orders cost about 0.17 and usually need at least 5.17.
+   1. Sell all of IONQ and all of XNDU.
    2. For OKLO and PSQL, try a plain full sale first. If the minimum blocks it, buy just enough to pass it, then sell everything.
    3. Sell DOT with Convert.
 
-**3. Binance: first half of the Algorand buy,** once the Robinhood money is there. ALGO 5.50.
+**3. Binance: invest 5.50 in ALGO** through Convert.
 
-**4. Lemon, energy.** Sell DUK, OKLO, NXT, ENPH and ALB. Buy about 6 of FSLR and 3 of SOL.
+**4. Lemon: sell** SOL, DUK, OKLO, NXT, ENPH, ALB, RGTI, QBTS, QNT, XNDU, INFQ and QUBT. Harvest about 20 of ANT, down to 80.
 
-**5. Lemon, Anthropic.** Harvest about 20, down to 80. The money joins the reserve.
+**5. Lemon: invest about 6 in FSLR.**
 
-**6. Lemon, quantum.** Sell RGTI, QBTS, QNT, XNDU, INFQ and QUBT.
+**6. Lemon: IonQ, first half, on 5 January:** about 38. IonQ joins the S&P MidCap 400 before the open on 4 January, and rose about 8% on 29 December on that news. Waiting avoids buying in that rush.
 
-**7. IonQ, first half, on 5 January:** about 33 (23 on Lemon, 10 on Binance). IonQ joins the S&P MidCap 400 before the open on 4 January, and rose about 8% on 29 December on that news. Waiting avoids buying in that rush.
-
-**8. Second halves, about 19 January:** IonQ 33 on Lemon, ALGO 5.50.
+**7. Second halves, about 19 January:** IonQ 38 on Lemon, ALGO 5.50 on Binance.
 
 Lemon charged 0.5% per trade on earlier receipts. Its current fee and minimum order are not confirmed.
 
@@ -115,7 +112,7 @@ At each slot:
    - Score: dip from the 2-month high 40%, upside 20%, news 25%, volatility 10%, momentum 5%.
    - Team A (strong conviction and low risk of disappearing) takes 3 slots, Team B takes 2, Team C takes 1. ALGO is capped lower, because a protocol can be hacked.
 3. **Missed slots carry forward.** They are not forgiven.
-4. **Small orders:** single units suit crypto through Binance Convert. IonQ on Binance needs about 5.17, so save 7 units (5.25) first.
+4. **Each reserve stays in its app.** Binance's 15 buys only ALGO, through Convert. Lemon's 45 buys ANT, IONQ and FSLR; if Lemon's minimum order is above 0.75, save units up. Solana has no reserve until one of its own harvests leaves some USDC in the Robinhood wallet.
 
 **Do not mix the two yardsticks.** To buy, look at the market's 2-month high and the news. To harvest, look at the lot's own anchor.
 

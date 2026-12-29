@@ -4,8 +4,8 @@ Slot # of 62 = (day of January − 1) × 2 + {K}.
 
 1. Harvest first: protocols/harvest-ladder.md (step ≤ 50% of excess, minimum 0.30 USDT; no step fits = wait). Settles in USDT.
 2. Invest: 1 unit = 0.75 USD from the reserve. An A pick takes 3 slots, B takes 2, C takes 1. Missed slots carry forward.
-3. Only the five: Anthropic, IonQ, First Solar, Solana, Algorand.
-4. Single units: Binance Convert, crypto only. IonQ on Binance Stocks needs about 5.17, so save up 7 units (5.25). Check Lemon's minimum in the app.
+3. Only the assets on the January plan page (link below).
+4. Each app buys only its own assets, from its own reserve. The plan page says which, and gives the minimum orders.
 5. Book real fills only, from the receipt, in MongoDB (the_porketo_db.trades).
 
 Cadence: 2 slots a day, 62 slots, 46.50 USD.
