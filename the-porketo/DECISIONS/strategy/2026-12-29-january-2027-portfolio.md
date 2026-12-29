@@ -69,13 +69,16 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 - The percentage of each harvest kept as cash.
 - What to do if Anthropic falls below 100. It is about a third of the money and has no exit rule.
 - New anchors for IonQ and First Solar after the top-ups.
-- What "proxy protocol" means. Working guess: the "Proxy For" idea in `../../flat/DECISIONS_architecture_2026-10-04-category-and-proxy-columns-graph-as-representation.md`, where one asset stands for its group.
 
 ## 5a. Proposed split, awaiting Albert's approval
 
 **Update, 2026-12-29 20:11 Córdoba (Albert, by voice):** Anthropic stays at 100. Ronin is the gaming coin, as the smallest position but above 10 USD. He questioned Algorand at 25, and the other amounts are still under discussion. The table below is the first proposal.
 
-**Second proposal, under discussion:** Anthropic 100, IonQ 45, First Solar 45, Solana 45, Algorand 40, Ronin 16, cash 12. That is roughly a third Anthropic, a third other stocks and a third crypto. Algorand would be added in two halves, because it is already up 45% in 30 days.
+**Update, 20:13 Córdoba (Albert, by voice):** IonQ should be second strongest, at 100 USD if possible, for an even race between the AI proxy (Anthropic) and the quantum proxy (IonQ). Each one stands for its whole theme. This also settles what "proxy protocol" means.
+
+**Third proposal, fits that wish, not approved:** Anthropic 100, IonQ 100, Solana 32, First Solar 30, Algorand 19, Ronin 15, cash about 7. Solana and Algorand are left as they are. IonQ would sit about 58 on Lemon and 42 on Binance, the Binance part funded mostly by the Robinhood money. Claude suggests two buys after 4 January, about two weeks apart. Risk noted: two stocks would hold about two thirds of the money, and IonQ is loss-making and down about 27% in 2026.
+
+**Second proposal, superseded:** Anthropic 100, IonQ 45, First Solar 45, Solana 45, Algorand 40, Ronin 16, cash 12. That is roughly a third Anthropic, a third other stocks and a third crypto. Algorand would be added in two halves, because it is already up 45% in 30 days.
 
 Built on 2026-12-29 screenshot values, after known fees. Total about 304 USD.
 
