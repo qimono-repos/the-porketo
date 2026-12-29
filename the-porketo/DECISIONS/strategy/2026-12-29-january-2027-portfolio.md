@@ -27,7 +27,9 @@
 - 24-hour volume on CoinGecko, 2026-12-29 about 19:42 Córdoba: RON about 0.34 M USD, IMX about 4.1 M, AXS about 15.2 M. Readings taken minutes apart differ slightly.
 - Price change over 7 days (CoinMarketCap, same time): RON -12.0%, IMX +0.7%. Over 30 days: RON -20.9%, IMX -24.2%.
 - Thin trading means a wider gap between buy and sell prices, which eats small harvests.
-- The quantum comparison of RON, IMX and GALA came from search headlines only. Treat it as unverified.
+- On Binance alone, the pair showed 103,084 RONIN traded in 24 hours, roughly 2,750 USD at 0.0267 ([Cryptometer](https://www.cryptometer.io/data/binance/ronin/usdt), 2026-12-29 20:08 Córdoba). The page labels it "$103.08K" too, so the unit is unclear. Check the order book in the app.
+- Prices on that page move in steps of 0.0001, which is about 0.37% of the price. If that is the pair's real step, it is the smallest possible gap between buying and selling.
+- The quantum comparison of RON, IMX and GALA came from search headlines only. Since then one article was read: Optimism targets 2027 for the network and 2029 for wallets, still needs governance approval, and [does not name Ronin](https://crypto.news/optimism-post-quantum-upgrade-2027-wallet-migration-2029/). So Ronin's quantum date is an inference, not a Ronin commitment.
 
 ## 3. Opening position, 2026-12-29 19:34 to 19:36 Córdoba
 
@@ -61,12 +63,31 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 
 ## 5. Open
 
-- The split across the six assets. Claude will propose one for approval.
+- The split across the six assets. Proposal in section 5a, not approved.
 - The final gaming coin.
 - The percentage of each harvest kept as cash.
 - What to do if Anthropic falls below 100. It is about a third of the money and has no exit rule.
 - New anchors for IonQ and First Solar after the top-ups.
 - What "proxy protocol" means. Working guess: the "Proxy For" idea in `../../flat/DECISIONS_architecture_2026-10-04-category-and-proxy-columns-graph-as-representation.md`, where one asset stands for its group.
+
+## 5a. Proposed split, awaiting Albert's approval
+
+Built on 2026-12-29 screenshot values, after known fees. Total about 304 USD.
+
+| Asset | Target USD | Share | Where | How it gets there |
+|---|---|---|---|---|
+| Anthropic | 100 | 33% | Lemon | Untouched |
+| IonQ | 50 | 16% | Lemon 40, Binance 10 | Add about 36 on Lemon after 4 January |
+| Solana | 50 | 16% | Lemon 32, plus 18 from Robinhood | Keep part of the Robinhood SOL |
+| First Solar | 45 | 15% | Lemon | Add about 36 |
+| Algorand | 25 | 8% | Binance | Add about 6 |
+| Gaming coin | 20 | 7% | Binance | Two buys of 10, about two weeks apart |
+| Cash | 13 | 4% | Lemon 3, Binance 10 | First reserve |
+
+- Send the Robinhood SOL to **Binance**, not Lemon: Binance needs about 10 more than its own sales give. Check first that SOL deposits on the Solana network are open there.
+- Every new buy is above Binance's 5 USDT spot minimum. The Binance IonQ lot (9.74) is not topped up there.
+- A half-of-excess harvest on a 20 USD coin is small: a 10% rise gives 1.00. That is below the 5 USDT spot minimum, so use Convert.
+- If the thin trading shows up as a poor price on the first gaming buy, stop and put the second 10 elsewhere.
 
 ## 6. Research behind the picks
 
