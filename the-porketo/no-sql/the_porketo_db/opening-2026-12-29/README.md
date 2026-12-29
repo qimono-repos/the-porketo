@@ -36,3 +36,10 @@ in the screenshots, so they are not in the book.
 
 `opening-balances.json` has no `_id`s; `import.mongosh.js` gives them the next
 free `EVT-####` numbers, refuses to run twice, and prints a per-venue check.
+
+## Status
+
+**Imported 2026-12-29 ~22:50 UTC** through the MongoDB Atlas connector as
+`EVT-0001` … `EVT-0028` (the collection was empty before). Fields that are `null`
+in the JSON were left out of the stored documents. Checked after import: 28
+documents, Lemon 220.94, Binance 45.55, Robinhood 38.99, all values Decimal128.
