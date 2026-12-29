@@ -75,7 +75,7 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 
 **Update, 2026-12-29 20:11 Córdoba (Albert, by voice):** Anthropic stays at 100. Ronin is the gaming coin, as the smallest position but above 10 USD. He questioned Algorand at 25, and the other amounts are still under discussion. The table below is the first proposal.
 
-**Second proposal, under discussion:** Anthropic 100, IonQ 45, First Solar 45, Solana 45, Algorand 40, Ronin 16, cash 13. That is roughly a third Anthropic, a third other stocks and a third crypto. Algorand would be added in two halves, because it is already up 45% in 30 days.
+**Second proposal, under discussion:** Anthropic 100, IonQ 45, First Solar 45, Solana 45, Algorand 40, Ronin 16, cash 12. That is roughly a third Anthropic, a third other stocks and a third crypto. Algorand would be added in two halves, because it is already up 45% in 30 days.
 
 Built on 2026-12-29 screenshot values, after known fees. Total about 304 USD.
 
