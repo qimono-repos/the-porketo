@@ -142,7 +142,7 @@ EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | units | 
 
 | Question | Recommendation |
 |---|---|
-| Anthropic harvests: exact half, or the ladder steps? The ladder gives 2.25 and 3.75 where Albert's examples give 3.00 and 4.50. | Keep Albert's exact half. It is his most recent explicit rule. |
+| Anthropic harvests: exact half, or the ladder steps? The ladder gives 2.25 and 3.75 where Albert's examples give 3.00 and 4.50. | Keep Albert's exact half. It is his most recent explicit rule, and in the [January simulation](the-porketo/BACKTESTS/january-2027/README.md) both give the same chance of profit. |
 | How much of each harvest stays as cash? | None yet. Discuss it after the first harvests. |
 | Anchors for the new purchases | Use the existing rule: each purchase is its own lot, and its anchor is the amount paid. |
 | Lemon's current fee and minimum order | Read them on Lemon's preview screen at the first sale. |
@@ -158,6 +158,7 @@ EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | units | 
 | Full January decision, with its history | [2026-12-29-january-2027-portfolio.md](the-porketo/DECISIONS/strategy/2026-12-29-january-2027-portfolio.md) |
 | Buy and harvest criteria (read before any trade) | [2026-10-16-buy-and-harvest-decision-criteria.md](the-porketo/DECISIONS/strategy/2026-10-16-buy-and-harvest-decision-criteria.md) |
 | Teams A, B and C | [three-units-per-slot-fibonacci-tiers.md](the-porketo/DECISIONS/strategy/three-units-per-slot-fibonacci-tiers.md) (its 3 units per slot is 1 in January) |
+| January simulation: how often the month ends in profit | [BACKTESTS/january-2027](the-porketo/BACKTESTS/january-2027/README.md) |
 | Harvest ladder | [harvest-ladder.md](the-porketo/protocols/harvest-ladder.md) |
 | Catching up on missed slots | [catch-up-process.md](the-porketo/protocols/catch-up-process.md) |
 | "Everything is a number" | [2026-10-04-everything-is-a-number…](the-porketo/DECISIONS/architecture/2026-10-04-everything-is-a-number-and-formulas-over-truncated-literals.md) |
