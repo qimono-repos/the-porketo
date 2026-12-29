@@ -54,10 +54,10 @@ Five assets and a cash reserve, about 303 USD in total, approved by Albert on 29
 |---|---|---|---|---|---|---|
 | Anthropic | ANT | Stands for all of AI | 100.41 | 80 | -20 | Lemon only |
 | IonQ | IONQ | Stands for all of quantum | 14.14 | 80 | +66 | Lemon only |
-| Solana | SOL | Crypto | 32.19, in Lemon | about 34, in Robinhood | +2 | Robinhood only |
+| Solana | SOL | Crypto | 32.19, in Lemon | about 25, in Robinhood | -7 | Robinhood only |
 | Algorand | ALGO | Quantum-ready crypto | 18.92 | 30 | +11 | Binance only |
 | First Solar | FSLR | Energy | 9.28 | 15 | +6 | Lemon only |
-| Reserve | cash | Pays for the daily slots | 0.74 | about 64 | +63 | Lemon 45, Binance 15, Robinhood 4 |
+| Reserve | cash | Pays for the daily slots | 0.74 | about 74 | +73 | Lemon 45, Binance 15, Robinhood 14 |
 
 ![Pie chart of the targets in the table above](the-porketo/DECISIONS/strategy/2026-12-29-january-2027-split-pie.png)
 
@@ -69,7 +69,7 @@ Selling everything else pays for this. It turns about 41 USD of paper losses int
 |---|---|---|---|
 | Lemon Cash | 220.94 | ANT 100.41 (80 of it), FSLR 9.28, IONQ 4.40, cash 0.74 | RGTI 9.66, DUK 9.61, QNT 9.07, QBTS 8.80, OKLO 6.69, XNDU 6.54, INFQ 6.38, NXT 5.84, ENPH 5.16, ALB 4.42, QUBT 1.75, SOL 32.19 (0.54404182 SOL) |
 | Binance | 45.56 | ALGO 18.92 (168.09126876) | IONQ 9.74 (0.30497795), XNDU 6.50 (2.00 shares), PSQL 4.54 (0.868), DOT 3.05 (5.88), OKLO 2.79 (0.13855088) |
-| Robinhood wallet | 38.99 | nothing | To swap into SOL: USDT 10 (on Ethereum), ZEC 9.01, CARDS 8.00, HYPE 7.67. To swap into USDC: PUMP 4.32 |
+| Robinhood wallet | 38.99 | nothing | To swap into SOL: ZEC 9.01, CARDS 8.00, HYPE 7.67. To swap into USDC: USDT 10 (on Ethereum), PUMP 4.32 |
 
 Lemon does not show how many units of each stock are held.
 
@@ -78,8 +78,8 @@ Lemon does not show how many units of each stock are held.
 **1. Robinhood, as soon as possible.** It covers the network fee on swaps of 0.50 or more. Its page no longer shows an end date (an October copy said 31 December), but the cover can stop without notice. Trust the fee shown on screen.
    1. In the wallet, swap ZEC, CARDS and HYPE into SOL. The swap fee is about 0.85%.
    2. Leave the SOL there. Nothing is sent to another app.
-   3. Swap the 10 USDT on Ethereum into SOL on Solana. Albert decided on 29 December to remove it and accepts losing some fee. The USDT is still held until Albert reports this swap. It crosses networks (0.73% plus about 0.12%); the bridge fee is not covered, and a first-time approval may ask for ETH, which the wallet does not hold. If it asks for ETH, stop and look for another route. Expect about 34 in SOL in all.
-   4. Swap PUMP into USDC on Solana, about 4, as Solana's own small reserve.
+   3. Swap the 10 USDT on Ethereum into USDC on Solana. Albert decided on 29 December to stop parking it and accepts losing some fee. The USDT is still held until Albert reports this swap. It crosses networks (0.73% plus about 0.12%); the bridge fee is not covered and not known yet, and a first-time approval may ask for ETH, which the wallet does not hold. If it asks for ETH, stop and look for another route.
+   4. Swap PUMP into USDC on Solana. That makes about 14 free to invest in SOL.
 
 **2. Binance: sell everything except ALGO.** Stock orders cost 0.17, and the minimum investment is 5.
    1. Sell all of IONQ and all of XNDU.
@@ -112,7 +112,8 @@ At each slot:
    - Score: dip from the 2-month high 40%, upside 20%, news 25%, volatility 10%, momentum 5%.
    - Team A (strong conviction and low risk of disappearing) takes 3 slots, Team B takes 2, Team C takes 1. ALGO is capped lower, because a protocol can be hacked.
 3. **Missed slots carry forward.** They are not forgiven.
-4. **Each reserve stays in its app.** Binance's 15 buys only ALGO, through Convert. Lemon's 45 buys ANT, IONQ and FSLR; if Lemon's minimum order is above 0.75, save units up. Robinhood's 4 buys only SOL, about 5 units, and Solana's harvests refill it.
+4. **Each reserve stays in its app.** Binance's 15 buys only ALGO, through Convert. Lemon's 45 buys ANT, IONQ and FSLR; if Lemon's minimum order is above 0.75, save units up. Robinhood's 14 buys only SOL.
+5. **Two pockets in every app.** USDC is the money to invest; USDT is where harvests land. Never swap one into the other. Clean-up sales are not harvests, so their proceeds go to USDC where the app allows it. Lemon may not offer USDC (Albert is checking); if not, track its harvested part as a number in MongoDB. Claude's reading, not confirmed by Albert: once an app's USDC is used up, slots there buy directly from its USDT.
 
 **Do not mix the two yardsticks.** To buy, look at the market's 2-month high and the news. To harvest, look at the lot's own anchor.
 
