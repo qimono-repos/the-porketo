@@ -17,5 +17,14 @@ So the three net amounts must add up to **15.01** (values at 17:20 minus 0.5% gi
 For every row: `assetClass` stock, `venue` "Lemon Cash", `quoteAsset` USDT, `harvest` false,
 `relatedEvents` includes "JANUARY-2027-CLEANUP", `fee.rate` 0.005, `fee.base` = printed gross.
 
-After these, Oklo (OKLO, about 6.33, opening EVT-0007, anchor 12.19) is the only stock in
-Lemon outside the January plan; Albert has not decided yet.
+## Oklo, sold by 17:32
+
+| # | Action | Asset | Units | Price | Net USDt | Opening event (anchor) | Value at 17:20 |
+|---|---|---|---|---|---|---|---|
+| 4 | SELL | OKLO | all, null | null (app showed about 19.07) | null | EVT-0007 (12.19) | 6.33 |
+
+**Check:** Lemon USDt read as **34.63** after the sale (28.29 before), so net about **6.34**.
+Lemon now holds only the January plan: ANT, IONQ, FSLR, JKS.
+
+Possible next event (not final, do not book yet): Albert may withdraw roughly 9 to 10.60 USDt
+from Lemon to local currency. Book it as action WITHDRAW, with no reason stated.
