@@ -2,7 +2,7 @@
 
 **For:** any language model (ChatGPT, Mistral, Gemini, Grok, Claude) or person continuing this work with Albert.
 **Written by:** Claude, 2026-12-29, 20:35 Paramaribo time (GMT-3).
-**State:** the January 2027 plan is approved. **The clean-up trades are done except the last step on Lemon (section 4, updated 30 December, 17:15).** If this file and a later receipt disagree, the receipt wins.
+**State:** the January 2027 plan is approved. **The clean-up trades are done except the last step on Lemon (section 4, updated 30 December, 17:20).** If this file and a later receipt disagree, the receipt wins.
 
 This file stands on its own. The links are for detail.
 
@@ -76,13 +76,13 @@ Lemon does not show how many units of each stock are held.
 
 ## 4. Next moves, in order
 
-**Now, 30 December, 16:48 Paramaribo time** (screenshots; Binance at 16:24, Robinhood from the evening of the 29th):
+**Now, 30 December, 17:20 Paramaribo time** (screenshots; Binance at 16:24, Robinhood from the evening of the 29th):
 
 | App | In place | Cash | Still to do |
 |---|---|---|---|
 | Robinhood | SOL 0.41604686 (about 25) | 14.16 USDC | nothing |
 | Binance | ALGO 257.11580648 (about 30) | 15.20 USDC | nothing |
-| Lemon | IONQ 79.29, ANT 79.01 | 18.84 USDt at 17:12, before any JKS buy | bring FSLR to 12 and buy 12 of JKS; sell DUK, NXT, ENPH and ALB; decide on OKLO. Values: DUK 9.54, FSLR 9.04, OKLO 6.32, NXT 5.67, ENPH 4.99 and ALB 4.36 |
+| Lemon | IONQ 79.29, ANT 79.01 (both 16:48); JKS 12.03, FSLR 12.02 (17:20) | about 3.80 USDt, calculated (18.84 less 12.06 and 2.98) | sell DUK, NXT, ENPH and ALB; decide on OKLO. Values at 17:20: DUK 9.53, OKLO 6.33, NXT 5.71, ENPH 4.99 and ALB 4.35 |
 
 **Only step 5 is open.** The other steps are kept for the record.
 
@@ -107,7 +107,7 @@ Lemon does not show how many units of each stock are held.
    - **ANT cut done 30 Dec 16:34-16:36 Paramaribo time (EVT-0042 to EVT-0044):** 0.07882 ANT at 151.68 paid out in local currency by mistake, then converted to 11.35 USDt (the detour cost about 0.55); 0.06 ANT at 151.54, net 9.04 USDt. ANT now 79.38, anchor now 80. Lemon USDt 21.12.
    - **SOL sold 30 Dec by 16:40 Paramaribo time (EVT-0045):** all 0.54404182 SOL for 31.66 USDt net (fee not captured). Lemon holds no SOL. Lemon USDt 52.78.
 
-**5. Lemon, last step: the diversity pick.** On 30 December, 17:10, Albert chose a solar pair, FSLR and Jinko (JKS), and ruled out fossil fuels (so no CVX or DUK). At 17:15 Albert set 12 USD for each, an even start. A 6 USDt buy of JKS was on screen at 17:12; check first whether it went through, and count it. To do: sell DUK, NXT, ENPH and ALB, bring FSLR from about 9 to 12, and buy 12 of JKS. Still open: whether OKLO is sold (Claude suggests yes). See decision 17 of the decision page.
+**5. Lemon, last step: the diversity pick.** On 30 December, 17:10, Albert chose a solar pair, FSLR and Jinko (JKS), and ruled out fossil fuels (so no CVX or DUK). At 17:15 Albert set 12 USD for each, an even start. **Both bought at 17:18 and 17:19:** JKS at 6.73, FSLR at 145.96. To do: sell DUK, NXT, ENPH and ALB. Still open: whether OKLO is sold (Claude suggests yes). See decision 17 of the decision page.
 
 **6. IonQ: done 30 December.** Albert bought it up to 79.29 in one go. The buys planned for 5 and 19 January are cancelled, for IonQ and for ALGO.
 

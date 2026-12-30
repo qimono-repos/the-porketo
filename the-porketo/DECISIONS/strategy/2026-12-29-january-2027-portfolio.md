@@ -70,13 +70,13 @@ Selling everything in the "Goes" column on Lemon and Binance turns about 41 USD 
 
 Each app holds its own players, with no transfers between apps (approved by Albert, 20:48).
 
-**Now, 30 December, 16:48 Paramaribo time** (screenshots; Binance at 16:24, Robinhood from the evening of the 29th):
+**Now, 30 December, 17:20 Paramaribo time** (screenshots; Binance at 16:24, Robinhood from the evening of the 29th):
 
 | App | In place | Cash | Still to do |
 |---|---|---|---|
 | Robinhood | SOL 0.41604686 (about 25) | 14.16 USDC | nothing |
 | Binance | ALGO 257.11580648 (about 30) | 15.20 USDC | nothing |
-| Lemon | IONQ 79.29, ANT 79.01 | 18.84 USDt at 17:12, before any JKS buy | bring FSLR to 12 and buy 12 of JKS (decision 17); sell DUK, NXT, ENPH and ALB; decide on OKLO. Values: DUK 9.54, FSLR 9.04, OKLO 6.32, NXT 5.67, ENPH 4.99 and ALB 4.36 |
+| Lemon | IONQ 79.29, ANT 79.01 (both 16:48); JKS 12.03, FSLR 12.02 (17:20) | about 3.80 USDt, calculated (18.84 less 12.06 and 2.98) | sell DUK, NXT, ENPH and ALB; decide on OKLO. Values at 17:20: DUK 9.53, OKLO 6.33, NXT 5.71, ENPH 4.99 and ALB 4.35 |
 
 The steps as they were planned and done:
 
@@ -90,7 +90,7 @@ The steps as they were planned and done:
    - ~~Try Convert for DOT before topping it up.~~ **Done, the first clean-up move (30 Dec, ~01:05 UTC, EVT-0029/0030):** 5.88 DOT to 26.75795755 ALGO with Binance Convert, fee 0. ALGO is now 194.84922631 (about 22.02). Loss about 3.00, accepted. A 24 Oct limit sell (DOT/USDC 1.15) had locked the DOT and was cancelled first.
    - **ALGO done in one go:** 7.30 USDC bought 62.26658017 ALGO (EVT-0041), which brings it to about 30. The second buy planned for 19 January is no longer needed.
 3. **Lemon, sell: DONE 30 December, except the last step.** SOL, the six other quantum stocks (RGTI, QBTS, QNT, XNDU, INFQ, QUBT) and about 20 of ANT are sold. **Last step:** sell DUK, NXT, ENPH and ALB. OKLO waits for Albert; Claude suggests selling it.
-4. **Lemon, invest.** FSLR from about 9 to 12, and 12 of JKS (decision 17). **IONQ done:** Albert bought it up to 79.29 in one go on 30 December, instead of two halves on 5 and 19 January. Both dates are cancelled.
+4. **Lemon, invest.** **The solar pair is done** (30 December, receipts): 1.783590963 JKS at 6.73, 12.06 USDt debited (17:18); 0.020347761 FSLR at 145.96, 2.98 USDt debited (17:19). These prices are the start of the comparison. **IONQ done:** Albert bought it up to 79.29 in one go on 30 December, instead of two halves on 5 and 19 January. Both dates are cancelled.
 
 Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be opened to confirm it. App preview screens have the final word.
 
@@ -221,9 +221,22 @@ Different ideas, but they tend to move together.
 - First Solar is a different business with smaller swings, but it did not move independently in this period.
 - In the [October review](../../PORTFOLIO/reviews/2026-10-24-harvest-drought-diagnosis.md), only the defensive group (energy, utility, IBM) moved against AI. None of the six belongs to it. The cash reserve is the only cushion.
 
+### Oklo (OKLO): sell or keep? Open, 30 December, 17:25
+
+Claude suggests selling it and following it from the bench; Albert has not decided. Same test as in the section below, daily closes to 29 December:
+
+| | Correlation | Worst-day average | Rose on |
+|---|---|---|---|
+| OKLO | 0.72 | -7.1% | 1/24 |
+| Cameco (CCJ) | 0.58 | -4.1% | 2/24 |
+| Constellation (CEG; also owns gas plants) | 0.33 | -1.5% | 7/24 |
+
+- **For:** about 3.1 billion USD in cash and securities, a test reactor running since August, and [preliminary safety approval for the Idaho plant](https://www.fool.com/earnings/call-transcripts/2026/11/06/oklo-oklo-q3-2026-earnings-call-transcript/).
+- **Against:** [1.9 million USD of revenue against a 71 million operating loss in the third quarter](https://finance.yahoo.com/markets/stocks/articles/oklo-down-75-2026-first-044510317.html), the first plant now due in 2028 or 2029, and no commercial licence from the regulator. It cost about 12.19 and is worth 6.33, so it needs about +93% before a harvest.
+
 ### Which holding is the diversity pick? Settled, 30 December
 
-**Update, 30 December, 17:10 (Paramaribo time). Albert chose a solar pair: First Solar (FSLR) and Jinko (JKS).** Chevron and Duke are out, because Albert does not want fossil fuels. At 17:15 Albert set 12 USD for each (decision 17). **Still open:** whether OKLO is sold; Claude suggests selling it. A 6 USDt buy of JKS was on Albert's screen at 17:12; no receipt yet, so it is not known whether it went through. The comparison below is the record of how we got here.
+**Update, 30 December, 17:10 (Paramaribo time). Albert chose a solar pair: First Solar (FSLR) and Jinko (JKS).** Chevron and Duke are out, because Albert does not want fossil fuels. At 17:15 Albert set 12 USD for each (decision 17). **Still open:** whether OKLO is sold; Claude suggests selling it. Both were bought at 17:18 and 17:19 (EVT-0046 and EVT-0047); see [the solar race](2026-12-30-solar-race.md). The comparison below is the record of how we got here.
 
 What Claude checked about JKS (Jinko Holdings, formerly JinkoSolar; daily closes to 29 December, Yahoo; same test as the table below):
 
