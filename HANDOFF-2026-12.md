@@ -82,7 +82,7 @@ Lemon does not show how many units of each stock are held.
 |---|---|---|---|
 | Robinhood | SOL 0.41604686 (about 25) | 14.16 USDC | nothing |
 | Binance | ALGO 257.11580648 (about 30) | 15.20 USDC | nothing |
-| Lemon | IONQ 79.29, ANT 79.01 (both 16:48); JKS 12.03, FSLR 12.02 (17:20) | 28.29 USDt (read by Albert, 17:28) | decide on OKLO (6.33 at 17:20). DUK, NXT, ENPH and ALB are sold |
+| Lemon | IONQ 79.29, ANT 79.01 (both 16:48); JKS 12.03, FSLR 12.02 (17:20) | 28.29 USDt (read by Albert, 17:28) | sell OKLO (decided 17:30, no receipt yet; about 6.30 net expected). DUK, NXT, ENPH and ALB are sold |
 
 **Only step 5 is open.** The other steps are kept for the record.
 
@@ -107,7 +107,7 @@ Lemon does not show how many units of each stock are held.
    - **ANT cut done 30 Dec 16:34-16:36 Paramaribo time (EVT-0042 to EVT-0044):** 0.07882 ANT at 151.68 paid out in local currency by mistake, then converted to 11.35 USDt (the detour cost about 0.55); 0.06 ANT at 151.54, net 9.04 USDt. ANT now 79.38, anchor now 80. Lemon USDt 21.12.
    - **SOL sold 30 Dec by 16:40 Paramaribo time (EVT-0045):** all 0.54404182 SOL for 31.66 USDt net (fee not captured). Lemon holds no SOL. Lemon USDt 52.78.
 
-**5. Lemon, last step: the diversity pick.** On 30 December, 17:10, Albert chose a solar pair, FSLR and Jinko (JKS), and ruled out fossil fuels (so no CVX or DUK). At 17:15 Albert set 12 USD for each, an even start. **Both bought at 17:18 and 17:19:** JKS at 6.73, FSLR at 145.96. DUK, NXT, ENPH and ALB were sold by 17:28. Still open: whether OKLO is sold (Claude suggests yes). See decision 17 of the decision page.
+**5. Lemon, last step: the diversity pick.** On 30 December, 17:10, Albert chose a solar pair, FSLR and Jinko (JKS), and ruled out fossil fuels (so no CVX or DUK). At 17:15 Albert set 12 USD for each, an even start. **Both bought at 17:18 and 17:19:** JKS at 6.73, FSLR at 145.96. DUK, NXT, ENPH and ALB were sold by 17:28. At 17:30 Albert decided to sell OKLO as well. From 1 January, if it trades below 19 USD, a slot may buy it back one unit (0.25) at a time. See decisions 17 and 18 of the decision page.
 
 **6. IonQ: done 30 December.** Albert bought it up to 79.29 in one go. The buys planned for 5 and 19 January are cancelled, for IonQ and for ALGO.
 

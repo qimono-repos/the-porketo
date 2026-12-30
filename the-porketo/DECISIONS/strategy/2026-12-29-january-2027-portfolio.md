@@ -34,6 +34,7 @@
 15. **No decimals in our own notation** (same message): (46 + 1/2)π, never 46.5π, stored as plain Unicode text. Decimals stay at the edge, for what an app asks you to type and what a receipt prints.
 16. **Harvest half of the gain, rounded down to an easy angle of π** (Albert, 2026-12-30, 00:39 and 00:53). The steps of 0.30, 0.45 and so on are dropped. Keep the whole dollars, then use π/6, π/4, π/3, π/2, 2π/3, 3π/4 or 5π/6 for the rest: 89 against 80 gives 4 + 1/2, and 88.90 gives 4 + 1/3. The first harvest is possible at a gain of 1/3 USD, if the app accepts the size. Same rule for all the assets ([harvest protocol](../../protocols/harvest-ladder.md)).
 17. **A solar pair, 12 USD each** (Albert, 2026-12-30, 17:15): First Solar and Jinko start even, so that the two can be compared day by day. Following Jinko is also a reason to learn about politics in Asia. Solar is 24 in total instead of 15, and Lemon's reserve goes from about 45 to about 35 (an estimate, if OKLO is sold too; about 28 if it is kept). Albert ruled out fossil fuels, so not Chevron or Duke. Claude had suggested 9 and 6, because Jinko is losing money and is down about 75% in a year.
+18. **Oklo is sold, and may come back in small pieces** (Albert, 2026-12-30, 17:30). Albert sells the whole position (about 6.35, cost about 12.19) to start January with more cash. From 1 January, if OKLO trades below 19 USD, a slot may buy it one unit (0.25 USD) at a time, as a new lot with its own anchor. The app showed 19.07 when Albert decided. US markets are closed on 1 January, so the first normal session is Monday 4 January. *Claude's suggestion, not confirmed by Albert:* at most 3 USD of OKLO during January.
 
 ## 2. Leans from the first call
 
@@ -76,7 +77,7 @@ Each app holds its own players, with no transfers between apps (approved by Albe
 |---|---|---|---|
 | Robinhood | SOL 0.41604686 (about 25) | 14.16 USDC | nothing |
 | Binance | ALGO 257.11580648 (about 30) | 15.20 USDC | nothing |
-| Lemon | IONQ 79.29, ANT 79.01 (both 16:48); JKS 12.03, FSLR 12.02 (17:20) | 28.29 USDt (read by Albert, 17:28) | decide on OKLO (6.33 at 17:20). DUK, NXT, ENPH and ALB are sold |
+| Lemon | IONQ 79.29, ANT 79.01 (both 16:48); JKS 12.03, FSLR 12.02 (17:20) | 28.29 USDt (read by Albert, 17:28) | sell OKLO (decided 17:30, no receipt yet; about 6.30 net expected). DUK, NXT, ENPH and ALB are sold |
 
 The steps as they were planned and done:
 
@@ -89,7 +90,7 @@ The steps as they were planned and done:
    - For OKLO and PSQL, try a plain full sale first. Whether a sale under 5 USD is allowed is not confirmed. If it is blocked, buy just enough to pass the minimum, then sell everything; that costs 0.34 per stock in fees.
    - ~~Try Convert for DOT before topping it up.~~ **Done, the first clean-up move (30 Dec, ~01:05 UTC, EVT-0029/0030):** 5.88 DOT to 26.75795755 ALGO with Binance Convert, fee 0. ALGO is now 194.84922631 (about 22.02). Loss about 3.00, accepted. A 24 Oct limit sell (DOT/USDC 1.15) had locked the DOT and was cancelled first.
    - **ALGO done in one go:** 7.30 USDC bought 62.26658017 ALGO (EVT-0041), which brings it to about 30. The second buy planned for 19 January is no longer needed.
-3. **Lemon, sell: DONE 30 December, except the last step.** SOL, the six other quantum stocks (RGTI, QBTS, QNT, XNDU, INFQ, QUBT) and about 20 of ANT are sold. **Last step:** DUK, NXT, ENPH and ALB are sold (30 December, by 17:28). OKLO waits for Albert; Claude suggests selling it.
+3. **Lemon, sell: DONE 30 December, except the last step.** SOL, the six other quantum stocks (RGTI, QBTS, QNT, XNDU, INFQ, QUBT) and about 20 of ANT are sold. **Last step:** DUK, NXT, ENPH and ALB are sold (30 December, by 17:28). OKLO is being sold (decision 18); no receipt yet.
 4. **Lemon, invest.** **The solar pair is done** (30 December, receipts): 1.783590963 JKS at 6.73, 12.06 USDt debited (17:18); 0.020347761 FSLR at 145.96, 2.98 USDt debited (17:19). These prices are the start of the comparison. **IONQ done:** Albert bought it up to 79.29 in one go on 30 December, instead of two halves on 5 and 19 January. Both dates are cancelled.
 
 Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be opened to confirm it. App preview screens have the final word.
@@ -221,9 +222,9 @@ Different ideas, but they tend to move together.
 - First Solar is a different business with smaller swings, but it did not move independently in this period.
 - In the [October review](../../PORTFOLIO/reviews/2026-10-24-harvest-drought-diagnosis.md), only the defensive group (energy, utility, IBM) moved against AI. None of the six belongs to it. The cash reserve is the only cushion.
 
-### Oklo (OKLO): sell or keep? Open, 30 December, 17:25
+### Oklo (OKLO): sell or keep? Settled, 30 December, 17:30: sell (decision 18)
 
-Claude suggests selling it and following it from the bench; Albert has not decided. Same test as in the section below, daily closes to 29 December:
+Claude suggested selling it and following it from the bench, and Albert agreed. Same test as in the section below, daily closes to 29 December:
 
 | | Correlation | Worst-day average | Rose on |
 |---|---|---|---|
@@ -236,7 +237,7 @@ Claude suggests selling it and following it from the bench; Albert has not decid
 
 ### Which holding is the diversity pick? Settled, 30 December
 
-**Update, 30 December, 17:10 (Paramaribo time). Albert chose a solar pair: First Solar (FSLR) and Jinko (JKS).** Chevron and Duke are out, because Albert does not want fossil fuels. At 17:15 Albert set 12 USD for each (decision 17). **Still open:** whether OKLO is sold; Claude suggests selling it. Both were bought at 17:18 and 17:19 (EVT-0046 and EVT-0047); see [the solar race](2026-12-30-solar-race.md). The comparison below is the record of how we got here.
+**Update, 30 December, 17:10 (Paramaribo time). Albert chose a solar pair: First Solar (FSLR) and Jinko (JKS).** Chevron and Duke are out, because Albert does not want fossil fuels. At 17:15 Albert set 12 USD for each (decision 17). OKLO is sold too (decision 18). Both were bought at 17:18 and 17:19 (EVT-0046 and EVT-0047); see [the solar race](2026-12-30-solar-race.md). The comparison below is the record of how we got here.
 
 What Claude checked about JKS (Jinko Holdings, formerly JinkoSolar; daily closes to 29 December, Yahoo; same test as the table below):
 
