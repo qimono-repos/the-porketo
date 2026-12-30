@@ -1,5 +1,7 @@
 # Pending: Lemon quantum exits of 30 December 2026 (NOT yet in `trades`)
 
+**BOOKED 30 Dec 20:50 UTC.** IonQ buy EVT-0064 (receipt: 2.196483516 at 34.13, invested 74.95, fee 0.38, debited 75.33; anchor OPEN). Six sales EVT-0065 to EVT-0070: cash only as the group total 41.39 = 75.33 - 33.94 (calculated, field cashGroup); realized about -29.25 against anchors 70.64. INFQ, QBTS, QNT, RGTI units marked unconfirmed (from earlier screens).
+
 Status: **draft, waiting for the receipts** (price, gross, fee 0.5%, net USDt).
 Nothing is estimated. Ids are given at insert time (next free when written: EVT-0046).
 
