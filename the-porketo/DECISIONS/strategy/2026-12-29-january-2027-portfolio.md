@@ -3,7 +3,7 @@
 **Status:** in force from 2026-12-29. Items marked *lean* or *open* are not final.
 **Decided by:** Albert (operator), in writing and on a voice call, 2026-12-29 between 19:33 and 20:48 Paramaribo time (GMT-3). Voice transcripts may contain mishearings.
 **Written by:** Claude, so that any person or model can continue from here.
-**Trades done so far (30 December):** everything except the diversity pick on Lemon. See "Now" in section 4. The trade book holds the receipts; some of the last trades are still waiting for theirs.
+**Trades done so far (30 December):** all of them. See "Now" in section 4. The trade book holds the receipts; some of the last trades are still waiting for theirs.
 **Supersedes, for January:** November's cadence of 6 slots a day at 1.50 USDC. January runs 2 slots a day at 0.75 USD (section 5a).
 **Unit:** from 1 January 2027, 1 unit = 0.25 USD = π/4, so a slot is 3 units (decision 13). Where a dated note below says "1 unit of 0.75", it uses the unit of 2026.
 
@@ -71,13 +71,13 @@ Selling everything in the "Goes" column on Lemon and Binance turns about 41 USD 
 
 Each app holds its own players, with no transfers between apps (approved by Albert, 20:48).
 
-**Now, 30 December, 17:20 Paramaribo time** (screenshots; Binance at 16:24, Robinhood from the evening of the 29th):
+**Now, 30 December, 17:32 Paramaribo time** (screenshots; Binance at 16:24, Robinhood from the evening of the 29th):
 
 | App | In place | Cash | Still to do |
 |---|---|---|---|
 | Robinhood | SOL 0.41604686 (about 25) | 14.16 USDC | nothing |
 | Binance | ALGO 257.11580648 (about 30) | 15.20 USDC | nothing |
-| Lemon | IONQ 79.29, ANT 79.01 (both 16:48); JKS 12.03, FSLR 12.02 (17:20) | 28.29 USDt (read by Albert, 17:28) | sell OKLO (decided 17:30, no receipt yet; about 6.30 net expected). DUK, NXT, ENPH and ALB are sold |
+| Lemon | IONQ 79.29, ANT 79.01 (both 16:48); JKS 12.03, FSLR 12.02 (17:20) | 34.63 USDt (read by Albert, 17:32) | nothing. DUK, NXT, ENPH, ALB and OKLO are sold; some receipts are still to come |
 
 The steps as they were planned and done:
 
@@ -90,7 +90,7 @@ The steps as they were planned and done:
    - For OKLO and PSQL, try a plain full sale first. Whether a sale under 5 USD is allowed is not confirmed. If it is blocked, buy just enough to pass the minimum, then sell everything; that costs 0.34 per stock in fees.
    - ~~Try Convert for DOT before topping it up.~~ **Done, the first clean-up move (30 Dec, ~01:05 UTC, EVT-0029/0030):** 5.88 DOT to 26.75795755 ALGO with Binance Convert, fee 0. ALGO is now 194.84922631 (about 22.02). Loss about 3.00, accepted. A 24 Oct limit sell (DOT/USDC 1.15) had locked the DOT and was cancelled first.
    - **ALGO done in one go:** 7.30 USDC bought 62.26658017 ALGO (EVT-0041), which brings it to about 30. The second buy planned for 19 January is no longer needed.
-3. **Lemon, sell: DONE 30 December, except the last step.** SOL, the six other quantum stocks (RGTI, QBTS, QNT, XNDU, INFQ, QUBT) and about 20 of ANT are sold. **Last step:** DUK, NXT, ENPH and ALB are sold (30 December, by 17:28). OKLO is being sold (decision 18); no receipt yet.
+3. **Lemon, sell: DONE 30 December, except the last step.** SOL, the six other quantum stocks (RGTI, QBTS, QNT, XNDU, INFQ, QUBT) and about 20 of ANT are sold. **Last step:** DUK, NXT, ENPH and ALB are sold (30 December, by 17:28). OKLO is sold too (by 17:32, decision 18); receipt to come.
 4. **Lemon, invest.** **The solar pair is done** (30 December, receipts): 1.783590963 JKS at 6.73, 12.06 USDt debited (17:18); 0.020347761 FSLR at 145.96, 2.98 USDt debited (17:19). These prices are the start of the comparison. **IONQ done:** Albert bought it up to 79.29 in one go on 30 December, instead of two halves on 5 and 19 January. Both dates are cancelled.
 
 Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be opened to confirm it. App preview screens have the final word.
