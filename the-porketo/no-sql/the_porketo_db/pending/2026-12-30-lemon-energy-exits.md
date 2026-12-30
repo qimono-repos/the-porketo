@@ -27,3 +27,15 @@ For every row: `assetClass` stock, `venue` "Lemon Cash", `quoteAsset` USDT, `har
 Lemon now holds only the January plan: ANT, IONQ, FSLR, JKS.
 
 Then 9.00 USDt was withdrawn to local currency: booked as EVT-0049 (WITHDRAW). Lemon USDt 25.63.
+
+## Share counts confirmed (Lemon activity list, 17:37 Paramaribo time)
+
+| Asset | Units sold |
+|---|---|
+| OKLO | 0.332321418 |
+| ALB | 0.054480003 |
+| ENPH | 0.233612 |
+| NXT | 0.075354721 |
+| DUK | 0.074470086 (booked: EVT-0048, fixed by CORRECTION EVT-0051) |
+
+Prices, fees and nets still need each receipt.

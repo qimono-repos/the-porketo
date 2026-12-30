@@ -24,3 +24,7 @@ IonQ debit minus the sum of the six net amounts must equal 52.78 − 18.84 = 33.
 
 Not part of this batch: the "Venta ANT 0.01299" of 28 December is before the opening
 balances of 29 December, so it is already inside EVT-0001.
+
+## Confirmed on the Lemon activity list (17:37 Paramaribo time)
+
+BUY IONQ 2.196483516; SELL QUBT 0.329949238; SELL XNDU 2. The list also confirms FSLR 0.020347761 (EVT-0047) and JKS 1.783590963 (EVT-0046). The other quantum lines were below the screen; their counts above came from earlier screens.
