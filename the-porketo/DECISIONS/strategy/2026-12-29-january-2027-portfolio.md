@@ -76,7 +76,7 @@ Each app holds its own players, with no transfers between apps (approved by Albe
 |---|---|---|---|
 | Robinhood | SOL 0.41604686 (about 25) | 14.16 USDC | nothing |
 | Binance | ALGO 257.11580648 (about 30) | 15.20 USDC | nothing |
-| Lemon | IONQ 79.29, ANT 79.01 (both 16:48); JKS 12.03, FSLR 12.02 (17:20) | about 13.28 USDt, calculated after the Duke sale | DUK sold at 17:26 for 9.48 net. Sell NXT, ENPH and ALB (not confirmed yet); decide on OKLO. Values at 17:20: OKLO 6.33, NXT 5.71, ENPH 4.99 and ALB 4.35 |
+| Lemon | IONQ 79.29, ANT 79.01 (both 16:48); JKS 12.03, FSLR 12.02 (17:20) | 28.29 USDt (read by Albert, 17:28) | decide on OKLO (6.33 at 17:20). DUK, NXT, ENPH and ALB are sold |
 
 The steps as they were planned and done:
 
@@ -89,7 +89,7 @@ The steps as they were planned and done:
    - For OKLO and PSQL, try a plain full sale first. Whether a sale under 5 USD is allowed is not confirmed. If it is blocked, buy just enough to pass the minimum, then sell everything; that costs 0.34 per stock in fees.
    - ~~Try Convert for DOT before topping it up.~~ **Done, the first clean-up move (30 Dec, ~01:05 UTC, EVT-0029/0030):** 5.88 DOT to 26.75795755 ALGO with Binance Convert, fee 0. ALGO is now 194.84922631 (about 22.02). Loss about 3.00, accepted. A 24 Oct limit sell (DOT/USDC 1.15) had locked the DOT and was cancelled first.
    - **ALGO done in one go:** 7.30 USDC bought 62.26658017 ALGO (EVT-0041), which brings it to about 30. The second buy planned for 19 January is no longer needed.
-3. **Lemon, sell: DONE 30 December, except the last step.** SOL, the six other quantum stocks (RGTI, QBTS, QNT, XNDU, INFQ, QUBT) and about 20 of ANT are sold. **Last step:** sell DUK, NXT, ENPH and ALB. OKLO waits for Albert; Claude suggests selling it.
+3. **Lemon, sell: DONE 30 December, except the last step.** SOL, the six other quantum stocks (RGTI, QBTS, QNT, XNDU, INFQ, QUBT) and about 20 of ANT are sold. **Last step:** DUK, NXT, ENPH and ALB are sold (30 December, by 17:28). OKLO waits for Albert; Claude suggests selling it.
 4. **Lemon, invest.** **The solar pair is done** (30 December, receipts): 1.783590963 JKS at 6.73, 12.06 USDt debited (17:18); 0.020347761 FSLR at 145.96, 2.98 USDt debited (17:19). These prices are the start of the comparison. **IONQ done:** Albert bought it up to 79.29 in one go on 30 December, instead of two halves on 5 and 19 January. Both dates are cancelled.
 
 Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be opened to confirm it. App preview screens have the final word.
