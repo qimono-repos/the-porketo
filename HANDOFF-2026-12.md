@@ -96,7 +96,7 @@ Lemon does not show how many units of each stock are held.
    - **ANT cut done 30 Dec 16:34-16:36 Paramaribo time (EVT-0042 to EVT-0044):** 0.07882 ANT at 151.68 paid out in local currency by mistake, then converted to 11.35 USDt (the detour cost about 0.55); 0.06 ANT at 151.54, net 9.04 USDt. ANT now 79.38, anchor now 80. Lemon USDt 21.12.
    - **SOL sold 30 Dec by 16:40 Paramaribo time (EVT-0045):** all 0.54404182 SOL for 31.66 USDt net (fee not captured). Lemon holds no SOL. Lemon USDt 52.78.
 
-**5. Lemon, last step: the diversity pick.** Albert is choosing between DUK and FSLR (Claude recommends DUK at 15; section 5b of the decision page). Until then, sell none of FSLR, DUK, OKLO, NXT, ENPH and ALB. Afterwards, bring the chosen one to its target and sell the rest.
+**5. Lemon, last step: the diversity pick.** Albert is choosing between CVX, DUK and FSLR (Claude recommends CVX at 15, then DUK; section 5b of the decision page). Until then, sell none of FSLR, DUK, OKLO, NXT, ENPH and ALB. Afterwards, bring the chosen one to its target and sell the rest.
 
 **6. Lemon: IonQ, first half, on 5 January:** about 38. IonQ joins the S&P MidCap 400 before the open on 4 January, and rose about 8% on 29 December on that news. Waiting avoids buying in that rush.
 

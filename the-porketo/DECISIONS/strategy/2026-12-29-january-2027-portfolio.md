@@ -210,20 +210,40 @@ Different ideas, but they tend to move together.
 
 ### Which holding is the diversity pick? Open, 30 December
 
-Albert asked whether First Solar is really the best one to keep. **Claude recommends Duke Energy (DUK) at 15; the runner-up is keeping DUK and FSLR as they are. Albert has not chosen yet; until then the approved target is still FSLR 15.**
+Albert asked whether First Solar is really the best one to keep. Claude first recommended Duke Energy (DUK). Albert then asked to include every asset held in 2026. **After that wider search, Claude recommends Chevron (CVX) at 15, with DUK as the runner-up. Albert has not chosen yet; until then the approved target is still FSLR 15.**
 
 Daily closes to 29 December 2026 (Yahoo Finance; crypto at about 16:00 New York). The "worst days" are the 24 worst of 240 for IONQ, SOL and ALGO, weighted 80, 25 and 30. ANT is left out: it has only about 26 daily moves.
 
 | | Correlation with the three | Average on the worst days | Rose on | Daily swing | 20-day windows with a harvest | Average harvested |
 |---|---|---|---|---|---|---|
+| CVX | -0.21 | +0.3% | 13 of 24 | 1.6% | 80% | 0.78 |
 | DUK | -0.24 | +0.6% | 20 of 24 | 1.1% | 55% | 0.33 |
+| BLK | 0.31 | -0.7% | 9 of 24 | 1.8% | 68% | 0.56 |
+| IBM | 0.24 | -1.2% | 8 of 24 | 3.3% | 77% | 1.15 |
+| Gold (PAXG) | 0.36 | -1.7% | 6 of 24 | 1.8% | 49% | 0.49 |
 | FSLR | 0.30 | -2.3% | 8 of 24 | 3.4% | 70% | 1.09 |
 | ALB | 0.32 | -2.0% | 5 of 24 | 3.3% | 65% | 0.90 |
 | ENPH | 0.35 | -2.6% | 5 of 24 | 5.2% | 66% | 1.81 |
 | NXT | 0.36 | -3.2% | 6 of 24 | 4.4% | 80% | 1.43 |
+| Korea (FLKR) | 0.51 | -3.6% | 3 of 24 | 4.0% | 84% | 1.54 |
 | OKLO | 0.72 | -7.1% | 1 of 24 | 5.7% | 68% | 1.12 |
 
-The harvest columns assume 15 USD, exactly half of the gain, a smallest harvest of 1/6 USD and no fees; the 231 windows overlap. With a smallest harvest of 1 USD, DUK never harvested. At 15 USD, DUK softens a bad day by about 0.10 only: the cash is the real cushion.
+The harvest columns assume 15 USD, exactly half of the gain, a smallest harvest of 1/6 USD and no fees; the 231 windows overlap. CVX rose about 40% in 2026, which flatters it; with the trend removed, its figures are 73% and 0.54 (DUK 51% and 0.28). At 15 USD, CVX adds about 0.05 and DUK about 0.09 on a bad day: the cash is the real cushion.
+
+**What the book says about the past ones** (sheet history, September to October; November and December are not recorded):
+
+| | Record |
+|---|---|
+| CVX (Lemon) | Bought 9.95 at 213.83 on 9 September. Harvested 0.20 on 20 October (receipt) and 1.00 on 31 October (marked done, fill never confirmed). No longer held on 29 December; the sale is not in the book. Price on 30 December: 213.34. |
+| DUK | Lots on Lemon and Binance, no harvest recorded, but above anchor in October. The Binance lot was to be sold on 24 October and moved to DUKB. The book shows neither the fill nor a DUKB buy, and Binance returned no DUKB spot price. Only the Lemon lot remained on 29 December. |
+| BLK | Sold whole on 16 October for a small gain. Not a harvest. |
+| IBM (IBMB) | Five harvests, 1.65. Technology, so not a diversity pick. |
+| Korea (FLKR) | One harvest, 0.13. The price is now well below every buy. |
+| Gold (PAXG) | Approved on 24 October to replace MDB; no buy is recorded. It fell about 24% over the 240 days. |
+
+**Lemon:** CVX was bought and sold there in autumn, so it was offered then; check that it still is. Lemon's page gives [1 USD as the minimum for stocks](https://lemon.me/en/blog/inversiones-acciones) (12 June 2026), but receipts show sales of 0.20 (CVX) and 0.13 (FLKR). So 1 USD seems to apply to buys only.
+
+**CVX in January:** it follows oil. Brent was near 89 USD on 29 December, with [tension in the Gulf holding it up and an expected 2027 surplus weighing on it](https://www.fxleaders.com/news/2026/12/29/oil-price-forecast-brent-holds-trendline-after-a-48-year-as-2027-glut-shrinks/). Results are [expected in late January](https://www.cmelitegroup.com/knowledge-hub/chevron-earnings-date/), not confirmed.
 
 ## 6. Research behind the picks
 
