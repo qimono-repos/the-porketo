@@ -83,6 +83,7 @@ Lemon does not show how many units of each stock are held.
    2. Leave the SOL there. Nothing is sent to another app.
    3. Swap the 10 USDT on Ethereum into USDC on Solana. Albert decided on 29 December to stop parking it and accepts losing some fee. The USDT is still held until Albert reports this swap. It crosses networks (0.73% plus about 0.12%); the bridge fee is not covered and not known yet, and a first-time approval may ask for ETH, which the wallet does not hold. If it asks for ETH, stop and look for another route.
    4. Swap PUMP into USDC on Solana. That makes about 14 free to invest in SOL.
+      - **PUMP done 29 Dec 22:47 Córdoba (EVT-0037/0038):** 1264.192064 PUMP to 4.268579 USDC (Solana) via Jupiter, swap fees 0.04, network fee covered; matches the quote. Only the 10 USDT (step 3) is left.
 
 **2. Binance: sell everything except ALGO.** Stock orders cost 0.17, and the minimum investment is 5.
    1. Sell all of IONQ and all of XNDU.
@@ -129,7 +130,7 @@ At each slot:
 ## 6. Recording a trade
 
 - Since November the trade book is **MongoDB Atlas**: database `the_porketo_db`, collection `trades`. Some older pages still call a Google Sheet "the book". That sheet is now the archive.
-- EVT-0001 to EVT-0028 are the opening balances of 29 December. **EVT-0029 and EVT-0030 are the DOT to ALGO convert of 30 December. EVT-0031 and EVT-0032 are the ZEC to SOL swap. EVT-0033 and EVT-0034 are the CARDS to SOL swap. EVT-0035 and EVT-0036 are the HYPE to SOL swap. The next event is EVT-0037.** Check the last number in the database before using it.
+- EVT-0001 to EVT-0028 are the opening balances of 29 December. **EVT-0029 and EVT-0030 are the DOT to ALGO convert of 30 December. EVT-0031 and EVT-0032 are the ZEC to SOL swap. EVT-0033 and EVT-0034 are the CARDS to SOL swap. EVT-0035 and EVT-0036 are the HYPE to SOL swap. EVT-0037 and EVT-0038 are the PUMP to USDC swap. The next event is EVT-0039.** Check the last number in the database before using it.
 - The collection `sheet_history` holds 212 older trades. They do not count towards today's positions.
 - Book only from a receipt, with its exact figures and no rounding. Never book from a plan. Correct a mistake with a new `CORRECTION` event; never edit an old one.
 - **No access to MongoDB?** Write each trade in this form and ask Albert to save it for later booking:
