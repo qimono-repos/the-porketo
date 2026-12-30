@@ -3,7 +3,7 @@
 **Status:** in force from 2026-12-29. Items marked *lean* or *open* are not final.
 **Decided by:** Albert (operator), in writing and on a voice call, 2026-12-29 between 19:33 and 20:48 Paramaribo time (GMT-3). Voice transcripts may contain mishearings.
 **Written by:** Claude, so that any person or model can continue from here.
-**Trades done so far:** none reported. Everything below is a plan until a receipt says otherwise.
+**Trades done so far (30 December):** everything except the diversity pick on Lemon. See "Now" in section 4. The trade book holds the receipts; some of the last trades are still waiting for theirs.
 **Supersedes, for January:** November's cadence of 6 slots a day at 1.50 USDC. January runs 2 slots a day at 0.75 USD (section 5a).
 **Unit:** from 1 January 2027, 1 unit = 0.25 USD = π/4, so a slot is 3 units (decision 13). Where a dated note below says "1 unit of 0.75", it uses the unit of 2026.
 
@@ -69,17 +69,27 @@ Selling everything in the "Goes" column on Lemon and Binance turns about 41 USD 
 
 Each app holds its own players, with no transfers between apps (approved by Albert, 20:48).
 
+**Now, 30 December, 16:48 Paramaribo time** (screenshots; Binance at 16:24, Robinhood from the evening of the 29th):
+
+| App | In place | Cash | Still to do |
+|---|---|---|---|
+| Robinhood | SOL 0.41604686 (about 25) | 14.16 USDC | nothing |
+| Binance | ALGO 257.11580648 (about 30) | 15.20 USDC | nothing |
+| Lemon | IONQ 79.29, ANT 79.01 | not seen since the last trades | the diversity pick (up to 15), then sell the rest of DUK 9.54, FSLR 9.04, OKLO 6.32, NXT 5.67, ENPH 4.99 and ALB 4.36 |
+
+The steps as they were planned and done:
+
 1. **Robinhood: DONE 29 Dec 22:20-22:51 Paramaribo time** (EVT-0031 to EVT-0040). ZEC, CARDS and HYPE became 0.41604686 SOL (24.79); PUMP and the 10 USDT became 14.164229 USDC on Solana. Fees paid 0.34, network fees covered. Was: **Robinhood, as soon as possible.** It covers the network fee on swaps. The end date of 31 December, seen in an October copy, is [no longer on its page](https://robinhood.com/us/en/support/articles/covered-network-fees-robinhood-wallet/), but the cover can stop without notice.
    - Swap ZEC, CARDS and HYPE into SOL and leave it there (24.68 before fees).
    - Swap the 10 USDT on Ethereum into USDC on Solana. The USDT is still held until Albert reports this swap. It crosses networks (0.73% plus about 0.12%); the bridge fee is not covered and not known yet, and a first-time approval may ask for ETH, which the wallet does not hold. If it asks for ETH, stop and look for another route.
    - Swap PUMP (4.32) into USDC on Solana. With the USDT, that makes about 14 free to invest.
-2. **Binance.** Stock fee [0.17 per order, minimum investment 5](https://www.binance.com/en/fee/stocks), so 5.17 in all.
+2. **Binance: DONE 30 December.** All its stocks are sold. Stock fee [0.17 per order, minimum investment 5](https://www.binance.com/en/fee/stocks), so 5.17 in all.
    - Sell all of IONQ (0.30497795) and all of XNDU (two whole shares).
    - For OKLO and PSQL, try a plain full sale first. Whether a sale under 5 USD is allowed is not confirmed. If it is blocked, buy just enough to pass the minimum, then sell everything; that costs 0.34 per stock in fees.
    - ~~Try Convert for DOT before topping it up.~~ **Done, the first clean-up move (30 Dec, ~01:05 UTC, EVT-0029/0030):** 5.88 DOT to 26.75795755 ALGO with Binance Convert, fee 0. ALGO is now 194.84922631 (about 22.02). Loss about 3.00, accepted. A 24 Oct limit sell (DOT/USDC 1.15) had locked the DOT and was cancelled first.
-   - Invest 5.50 in ALGO now and 5.50 about 19 January, to reach 30. The DOT convert added about 3.05, so the first part is now about 2.45.
-3. **Lemon, sell.** SOL (32.19); RGTI, QBTS, QNT, XNDU, INFQ and QUBT (42.20); and about 20 of ANT, down to 80. **Last step (Albert, 30 December):** FSLR, DUK, OKLO, NXT, ENPH and ALB wait until Albert has chosen the diversity pick (see 5b).
-4. **Lemon, invest.** The diversity pick up to 15, once chosen. IONQ in two halves of about 38, on 5 January and about 19 January. IonQ joins the S&P MidCap 400 before the open on 4 January and rose about 8% on 29 December on that news.
+   - **ALGO done in one go:** 7.30 USDC bought 62.26658017 ALGO (EVT-0041), which brings it to about 30. The second buy planned for 19 January is no longer needed.
+3. **Lemon, sell: DONE 30 December, except the last step.** SOL, the six other quantum stocks (RGTI, QBTS, QNT, XNDU, INFQ, QUBT) and about 20 of ANT are sold. **Last step (Albert, 30 December):** FSLR, DUK, OKLO, NXT, ENPH and ALB wait until Albert has chosen the diversity pick (see 5b).
+4. **Lemon, invest.** The diversity pick up to 15, once chosen. **IONQ done:** Albert bought it up to 79.29 in one go on 30 December, instead of two halves on 5 and 19 January. Both dates are cancelled.
 
 Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be opened to confirm it. App preview screens have the final word.
 
@@ -110,7 +120,9 @@ Checked against the opening balances, with fees of 0.17 per Binance stock order 
 
 ![Pie chart of the approved split: Anthropic 80, IonQ 80, Solana 25, Algorand 30, First Solar 15, cash about 74](2026-12-29-january-2027-split-pie.png)
 
-| Asset | Now | Target | First step | Second buy, about 19 January |
+*The plan of 29 December, kept for the record. IonQ and Algorand were bought in one go on 30 December, so there are no buys left for 5 or 19 January.*
+
+| Asset | On 29 December | Target | First step | Second buy, about 19 January (cancelled) |
 |---|---|---|---|---|
 | Anthropic | 100 | 80 | harvest about 20 | none |
 | IonQ | 14 (4 Lemon, 10 Binance) | 80, all on Lemon | sell the Binance part; invest 38 on Lemon on 5 January | 38 |
