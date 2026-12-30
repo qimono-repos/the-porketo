@@ -61,7 +61,7 @@ Selling everything in the "Goes" column on Lemon and Binance turns about 41 USD 
 
 Each app holds its own players, with no transfers between apps (approved by Albert, 20:48).
 
-1. **Robinhood, as soon as possible.** It covers the network fee on swaps. The end date of 31 December, seen in an October copy, is [no longer on its page](https://robinhood.com/us/en/support/articles/covered-network-fees-robinhood-wallet/), but the cover can stop without notice.
+1. **Robinhood: DONE 29 Dec 22:20-22:51 Córdoba** (EVT-0031 to EVT-0040). ZEC, CARDS and HYPE became 0.41604686 SOL (24.79); PUMP and the 10 USDT became 14.164229 USDC on Solana. Fees paid 0.34, network fees covered. Was: **Robinhood, as soon as possible.** It covers the network fee on swaps. The end date of 31 December, seen in an October copy, is [no longer on its page](https://robinhood.com/us/en/support/articles/covered-network-fees-robinhood-wallet/), but the cover can stop without notice.
    - Swap ZEC, CARDS and HYPE into SOL and leave it there (24.68 before fees).
    - Swap the 10 USDT on Ethereum into USDC on Solana. The USDT is still held until Albert reports this swap. It crosses networks (0.73% plus about 0.12%); the bridge fee is not covered and not known yet, and a first-time approval may ask for ETH, which the wallet does not hold. If it asks for ETH, stop and look for another route.
    - Swap PUMP (4.32) into USDC on Solana. With the USDT, that makes about 14 free to invest.
