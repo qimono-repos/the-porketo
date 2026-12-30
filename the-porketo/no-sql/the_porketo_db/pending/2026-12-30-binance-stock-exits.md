@@ -1,7 +1,6 @@
-# Pending: Binance stock exits of 30 December 2026 (NOT yet in `trades`)
+# Binance stock exits of 30 December 2026 (BOOKED: EVT-0052 to EVT-0059)
 
-Status: **draft, waiting for Binance's order history** (fill prices and per-order fees).
-Nothing here is inserted. Ids are provisional: at insert time use the next free id
+Status: **BOOKED 30 Dec 20:45 UTC as EVT-0052 to EVT-0059** from Binance's order history (screenshots 17:40 Paramaribo time). Kept as the working record. The text below is the earlier draft. Ids are provisional: at insert time use the next free id
 and keep this order. EVT-0041 is already used by the ALGO buy that these sales paid for (16:24); `executedAt` keeps the real order.
 
 Source: Albert's screenshots, phone clock 15:55 to 16:10 local (UTC-3), so about
@@ -55,3 +54,23 @@ The IBM sell (0.019501633) is larger than the buy alone, so it also cleared the 
 Check (calculated, not on screen): USDC 22.84 − 5.53 + 5.5286 = 22.8386, against 22.50 read after the IBM round trip. The gap of about 0.34 matches two minimum stock fees of 0.17.
 
 Still needed (scroll further down): PSQL buy, OKLO buy and sell, XNDU sell, IONQ sell. Book the group only when all rows are known.
+
+## Order history, part 2, and booking
+
+Earlier orders (30 Dec, Paramaribo time, all filled): 15:54:24 IONQ market sell 0.304977958 at 34.164; 15:54:55 XNDU limit sell 2 at 3.121; 15:56:57 OKLO limit buy 0.27 at 19.198; 15:58:03 OKLO limit sell 0.408550884 at 19.192; 15:59:56 PSQL limit buy 1.05 at 5.10. Below them is a QBTS sale of 23 Dec, before the opening balances: no entry.
+
+Fee 0.17 USDC per order, **calculated** (Binance's minimum; not printed on these screens). With it every balance on screen matches:
+
+| Event | Order | Net USDC | USDC after (calc) | Screen | Realized vs anchor |
+|---|---|---|---|---|---|
+| EVT-0052 | SELL IONQ | +10.2493 | 10.2493 | | -0.35 (anchor 10.599) |
+| EVT-0053 | SELL XNDU | +6.0720 | 16.3213 | 16.32 | -0.35 (anchor 6.426) |
+| EVT-0054 | BUY OKLO | -5.3535 | 10.9678 | 10.97 | |
+| EVT-0055 | SELL OKLO | +7.6709 | 18.6387 | 18.64 | -2.85 (anchor 5.17 + 5.3535) |
+| EVT-0056 | BUY PSQL | -5.5250 | 13.1137 | | |
+| EVT-0057 | SELL PSQL | +9.7269 | 22.8406 | 22.84 | -1.04 (anchor 5.2438 + 5.525) |
+| EVT-0058 | BUY IBM | -5.7000 | 17.1406 | | |
+| EVT-0059 | SELL IBM | +5.3586 | 22.4992 | 22.50 | -0.34 (dust clean-up) |
+| EVT-0041 | BUY ALGO | -7.30 | 15.1992 | 15.20 | |
+
+Fees in total: 8 x 0.17 = 1.36. Realized loss on the Binance stock exits: about 4.93, accepted for concentration (decision of 29 Dec). IBM buy units are calculated (sell minus the old dust of 0.000000001).
