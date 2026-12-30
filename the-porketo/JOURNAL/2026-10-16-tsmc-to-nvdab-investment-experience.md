@@ -1,6 +1,6 @@
 # Experience: from TSMC case study to NVDAB investment
 
-**Date:** 2026-10-16, ~03:00–07:30 ART (GMT−3). **Operator:** Albert. **Agents:** ChatGPT (research), Claude (review, criteria, booking).
+**Date:** 2026-10-16, ~03:00–07:30 UTC-3 (GMT−3). **Operator:** Albert. **Agents:** ChatGPT (research), Claude (review, criteria, booking).
 **Outcome:** successful end-to-end investment mechanics, wallet verified.
 
 ## 0. The proxy chain (purpose of this exercise)

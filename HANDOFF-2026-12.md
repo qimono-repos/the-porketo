@@ -1,7 +1,7 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
 **For:** any language model (ChatGPT, Mistral, Gemini, Grok, Claude) or person continuing this work with Albert.
-**Written by:** Claude, 2026-12-29, 20:35 Córdoba time (GMT-3, same clock as Paramaribo).
+**Written by:** Claude, 2026-12-29, 20:35 Paramaribo time (GMT-3).
 **State:** the January 2027 plan is approved. **No January trade has been made yet.** If this file and a later receipt disagree, the receipt wins.
 
 This file stands on its own. The links are for detail.
@@ -75,15 +75,15 @@ Lemon does not show how many units of each stock are held.
 
 ## 4. Next moves, in order
 
-**1. Robinhood: FINISHED 29 Dec 22:51 Córdoba.** Holds SOL 0.41604686 and USDC 14.164229 (Solana), 38.89 in total (EVT-0031 to EVT-0040). Old text kept below for the record. **Robinhood, as soon as possible.** It covers the network fee on swaps of 0.50 or more. Its page no longer shows an end date (an October copy said 31 December), but the cover can stop without notice. Trust the fee shown on screen.
+**1. Robinhood: FINISHED 29 Dec 22:51 Paramaribo time.** Holds SOL 0.41604686 and USDC 14.164229 (Solana), 38.89 in total (EVT-0031 to EVT-0040). Old text kept below for the record. **Robinhood, as soon as possible.** It covers the network fee on swaps of 0.50 or more. Its page no longer shows an end date (an October copy said 31 December), but the cover can stop without notice. Trust the fee shown on screen.
    1. In the wallet, swap ZEC, CARDS and HYPE into SOL. The swap fee is about 0.85%.
-      - **ZEC done 29 Dec 22:20 Córdoba (EVT-0031/0032):** 0.0103275 ZEC to 0.14996892 SOL (8.91), other fees 0.08, network fee covered. The quote said 0.15025605 SOL; the 0.00028713 gap is unexplained. 
-      - **CARDS done 29 Dec 22:31 Córdoba (EVT-0033/0034):** 55.527806 CARDS to 0.13778632 SOL (8.21), swap fees 0.07, network fee covered; matches the quote. SOL then 0.28775524 (17.14).
-      - **HYPE done 29 Dec 22:42 Córdoba (EVT-0035/0036):** 0.11801089 HYPE to 0.12829162 SOL (7.64) via Jupiter, swap fees 0.07, network fee covered; 0.00008376 SOL below the quote (inside the 1% slippage). **SOL now 0.41604686 (24.79). Step 1 complete.**
+      - **ZEC done 29 Dec 22:20 Paramaribo time (EVT-0031/0032):** 0.0103275 ZEC to 0.14996892 SOL (8.91), other fees 0.08, network fee covered. The quote said 0.15025605 SOL; the 0.00028713 gap is unexplained. 
+      - **CARDS done 29 Dec 22:31 Paramaribo time (EVT-0033/0034):** 55.527806 CARDS to 0.13778632 SOL (8.21), swap fees 0.07, network fee covered; matches the quote. SOL then 0.28775524 (17.14).
+      - **HYPE done 29 Dec 22:42 Paramaribo time (EVT-0035/0036):** 0.11801089 HYPE to 0.12829162 SOL (7.64) via Jupiter, swap fees 0.07, network fee covered; 0.00008376 SOL below the quote (inside the 1% slippage). **SOL now 0.41604686 (24.79). Step 1 complete.**
    2. Leave the SOL there. Nothing is sent to another app.
    3. **Done 30 Dec 01:51:59 UTC (EVT-0039/0040):** 10 USDT to 9.89565 USDC on Solana via 0x API, swap fees 0.08, network fee covered, no ETH needed. USDC now 14.164229. Original step: Swap the 10 USDT on Ethereum into USDC on Solana. Albert decided on 29 December to stop parking it and accepts losing some fee. The USDT is still held until Albert reports this swap. It crosses networks (0.73% plus about 0.12%); the bridge fee is not covered and not known yet, and a first-time approval may ask for ETH, which the wallet does not hold. If it asks for ETH, stop and look for another route.
    4. Swap PUMP into USDC on Solana. That makes about 14 free to invest in SOL.
-      - **PUMP done 29 Dec 22:47 Córdoba (EVT-0037/0038):** 1264.192064 PUMP to 4.268579 USDC (Solana) via Jupiter, swap fees 0.04, network fee covered; matches the quote. Only the 10 USDT (step 3) is left.
+      - **PUMP done 29 Dec 22:47 Paramaribo time (EVT-0037/0038):** 1264.192064 PUMP to 4.268579 USDC (Solana) via Jupiter, swap fees 0.04, network fee covered; matches the quote. Only the 10 USDT (step 3) is left.
 
 **2. Binance: sell everything except ALGO.** Stock orders cost 0.17, and the minimum investment is 5.
    1. Sell all of IONQ and all of XNDU.

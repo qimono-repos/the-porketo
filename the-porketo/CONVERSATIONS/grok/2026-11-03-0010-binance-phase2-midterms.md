@@ -17,8 +17,8 @@
 - **Albert's current objective**: Short-horizon (~2-day hold) event-driven volatility opportunities around the Nov 3 US midterms. Process speed (research → discussion → decision → execution) is the recognized bottleneck; no hard sector or daily-name caps exist.
 
 - **Confirmed executed (do not re-verify)**:
-  - QBTS (D-Wave): 2 Nov 16:47 ART, 0.220733149 shares @ $10.15, 2.25 USDT debited / 0.01 fee / 2.24 net.
-  - DOC (Healthpeak): 2 Nov 16:59 ART, 0.384179627 shares @ $19.42, 7.50 USDT debited / 0.04 fee / 7.46 net.
+  - QBTS (D-Wave): 2 Nov 16:47 UTC-3, 0.220733149 shares @ $10.15, 2.25 USDT debited / 0.01 fee / 2.24 net.
+  - DOC (Healthpeak): 2 Nov 16:59 UTC-3, 0.384179627 shares @ $19.42, 7.50 USDT debited / 0.04 fee / 7.46 net.
   - Binance Convert NEAR: 2.25 USDC → 0.57376787 NEAR @ displayed rate 1 NEAR = 3.92145 USDC, fee 0 NEAR.
 
 - **Deliberately deferred (not rejected, not receipt-pending)**: IONQ. Quantum exposure for the immediate Nov 2 session priority was considered covered by the QBTS buy under time constraints. No fundamental rejection; no one-quantum-company-per-day rule.

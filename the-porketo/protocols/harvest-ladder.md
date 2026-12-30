@@ -89,7 +89,7 @@ D1:  =INT(C1)+LOOKUP(ROUND(12*MOD(C1,1),6),{0,2,3,4,6,8,9,10})/12
 
 Not in force since 1 January 2027. Albert liked the experience and may bring this structure back later. In this part a unit is 0.75.
 
-Adopted: 2026-10-21 (ART). It replaced odd-amount harvests.
+Adopted: 2026-10-21 (UTC-3). It replaced odd-amount harvests.
 
 ### Ladder (USDT)
 

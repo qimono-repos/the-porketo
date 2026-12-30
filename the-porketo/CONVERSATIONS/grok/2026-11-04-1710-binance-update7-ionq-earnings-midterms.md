@@ -44,8 +44,8 @@
 
 **Decisions / Executions:**
 - **Executed (confirmed):** 
-  - QBTS (2 Nov 16:47 ART, ~0.221 shares @ $10.15, 2.25 USDT net ~2.24)
-  - DOC (2 Nov 16:59 ART, ~0.384 shares @ $19.42, 7.50 USDT)
+  - QBTS (2 Nov 16:47 UTC-3, ~0.221 shares @ $10.15, 2.25 USDT net ~2.24)
+  - DOC (2 Nov 16:59 UTC-3, ~0.384 shares @ $19.42, 7.50 USDT)
   - NEAR Convert (2.25 USDC → ~0.574 NEAR @ ~3.92, fee 0)
   - **IONQ** (4 Nov ~13:37 UTC, 0.074920898 shares @ $29.90, 2.25 USDT debit, fee 0.01)
   - **SNDK** and **META** (4 Nov, 9.75 USDT each = 19.50 total; exact details per ChatGPT receipts)

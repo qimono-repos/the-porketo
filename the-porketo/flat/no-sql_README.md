@@ -15,14 +15,14 @@ mongoimport --uri "$MONGODB_URI" --db porketo --collection stock_trades \
 
 - `_id` is the sheet's Event ID, so re-importing the same event is rejected as a duplicate instead of silently creating a second copy.
 - Money, prices and units are `{"$numberDecimal": "..."}` (Decimal128), so values like `0.10` don't pick up floating-point error.
-- `executedAt` is a `{"$date": ...}` in UTC, converted from ART (UTC−3).
+- `executedAt` is a `{"$date": ...}` in UTC, converted from UTC-3 (UTC−3).
 
 ## Field mapping
 
 | Sheet column | JSON field | Notes |
 |---|---|---|
 | Event ID | `_id`, `eventId` | |
-| Executed At (ART) | `executedAt`, `executedAtRaw` | `executedAtRaw` keeps the original text. |
+| Executed At (UTC-3) | `executedAt`, `executedAtRaw` | `executedAtRaw` keeps the original text. |
 | Ticker | `ticker` | |
 | Action | `action` | |
 | Converted Amount ($) | `convertedAmount` | |
@@ -40,7 +40,7 @@ Added fields, derived only from the row itself:
 - `eventType`: `migration` (MIG), `trade` (TRD) or `bookkeeping` (BOOK), from the ID prefix.
 - `book`: always `stocks`, to keep this collection distinguishable from a future crypto trades collection.
 - `executedAtPrecision`: `minute` when the sheet has a time, `day` when it has only a date (BOOK-0001 "post-session"), `unknown` when blank (MIG rows). `executedAt` is `null` unless the precision is `minute`.
-- `executedDate`: the ART calendar date when known.
+- `executedDate`: the UTC-3 calendar date when known.
 - `brokerTransactionId`: extracted from the Notes when a transaction ID is written there; otherwise `null`.
 - `source`: workbook, sheet and original row number, for tracing a document back to the sheet.
 

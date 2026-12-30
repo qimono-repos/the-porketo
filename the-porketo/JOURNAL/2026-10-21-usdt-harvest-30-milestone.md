@@ -1,6 +1,6 @@
 # Milestone: 30 USDT in the harvest wallet
 
-**Date:** 2026-10-21, 13:08 ART
+**Date:** 2026-10-21, 13:08 UTC-3
 **Project:** the-porketo (Qimono trading experiment)
 
 ## The number

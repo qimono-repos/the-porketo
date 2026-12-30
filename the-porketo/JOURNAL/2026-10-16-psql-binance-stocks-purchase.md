@@ -1,6 +1,6 @@
 # 2026-10-16 — PSQL (Pioneer Acquisition Corp. II) Binance Stocks purchase
 
-**When:** Fri 16 Oct 2026, 12:12:14 ART (GMT−3; Binance Order History display)  
+**When:** Fri 16 Oct 2026, 12:12:14 UTC-3 (GMT−3; Binance Order History display)  
 **Who:** Operator + ChatGPT (allocation math and journal); Claude will handle the Google Sheet  
 **Status:** Executed; the broker receipt is the execution source of truth.
 
@@ -15,7 +15,7 @@ Add a small PSQL position through Binance Stocks because the interface supports 
 - Instrument: PSQL — Pioneer Acquisition Corp. II Class A Ordinary Shares
 - Binance instrument page shown during order: https://www.binance.com/en/stocks/EQ_BBCQ
 - Side / type: Buy / Limit
-- Order timestamp: 2026-10-16 12:12:14 (Binance display; interpreted as ART, GMT−3)
+- Order timestamp: 2026-10-16 12:12:14 (Binance display; interpreted as UTC-3, GMT−3)
 - Limit price: 5.85 USDC
 - Filled quantity: **0.868 PSQL**
 - Displayed execution price: **5.84 USDC per share**

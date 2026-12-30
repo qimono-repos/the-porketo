@@ -1,7 +1,7 @@
 # January 2027 portfolio: from 22 assets to five
 
 **Status:** in force from 2026-12-29. Items marked *lean* or *open* are not final.
-**Decided by:** Albert (operator), in writing and on a voice call, 2026-12-29 between 19:33 and 20:48 Córdoba time (GMT-3). Voice transcripts may contain mishearings.
+**Decided by:** Albert (operator), in writing and on a voice call, 2026-12-29 between 19:33 and 20:48 Paramaribo time (GMT-3). Voice transcripts may contain mishearings.
 **Written by:** Claude, so that any person or model can continue from here.
 **Trades done so far:** none reported. Everything below is a plan until a receipt says otherwise.
 **Supersedes, for January:** November's cadence of 6 slots a day at 1.50 USDC. January runs 2 slots a day at 0.75 USD (section 5a).
@@ -44,14 +44,14 @@ The gaming coin was settled as Ronin later the same evening, then moved to the b
 
 ### Claude's advice against Ronin, recorded beside the lean
 
-- 24-hour volume on CoinGecko, 2026-12-29 about 19:42 Córdoba: RON about 0.34 M USD, IMX about 4.1 M, AXS about 15.2 M. Readings taken minutes apart differ slightly.
+- 24-hour volume on CoinGecko, 2026-12-29 about 19:42 Paramaribo time: RON about 0.34 M USD, IMX about 4.1 M, AXS about 15.2 M. Readings taken minutes apart differ slightly.
 - Price change over 7 days (CoinMarketCap, same time): RON -12.0%, IMX +0.7%. Over 30 days: RON -20.9%, IMX -24.2%.
 - Thin trading means a wider gap between buy and sell prices, which eats small harvests.
-- On Binance alone, the pair showed 103,084 RONIN traded in 24 hours, roughly 2,750 USD at 0.0267 ([Cryptometer](https://www.cryptometer.io/data/binance/ronin/usdt), 2026-12-29 20:08 Córdoba). The page labels it "$103.08K" too, so the unit is unclear. Check the order book in the app.
+- On Binance alone, the pair showed 103,084 RONIN traded in 24 hours, roughly 2,750 USD at 0.0267 ([Cryptometer](https://www.cryptometer.io/data/binance/ronin/usdt), 2026-12-29 20:08 Paramaribo time). The page labels it "$103.08K" too, so the unit is unclear. Check the order book in the app.
 - Prices on that page move in steps of 0.0001, which is about 0.37% of the price. If that is the pair's real step, it is the smallest possible gap between buying and selling.
 - The quantum comparison of RON, IMX and GALA came from search headlines only. Since then one article was read: Optimism targets 2027 for the network and 2029 for wallets, still needs governance approval, and [does not name Ronin](https://crypto.news/optimism-post-quantum-upgrade-2027-wallet-migration-2029/). So Ronin's quantum date is an inference, not a Ronin commitment.
 
-## 3. Opening position, 2026-12-29 19:34 to 19:36 Córdoba
+## 3. Opening position, 2026-12-29 19:34 to 19:36 Paramaribo time
 
 Source: Albert's screenshots. Stored in MongoDB `the_porketo_db.trades` as EVT-0001 to EVT-0028. Total about 305 USD. Profit or loss in brackets, where the app shows it.
 
@@ -69,7 +69,7 @@ Selling everything in the "Goes" column on Lemon and Binance turns about 41 USD 
 
 Each app holds its own players, with no transfers between apps (approved by Albert, 20:48).
 
-1. **Robinhood: DONE 29 Dec 22:20-22:51 Córdoba** (EVT-0031 to EVT-0040). ZEC, CARDS and HYPE became 0.41604686 SOL (24.79); PUMP and the 10 USDT became 14.164229 USDC on Solana. Fees paid 0.34, network fees covered. Was: **Robinhood, as soon as possible.** It covers the network fee on swaps. The end date of 31 December, seen in an October copy, is [no longer on its page](https://robinhood.com/us/en/support/articles/covered-network-fees-robinhood-wallet/), but the cover can stop without notice.
+1. **Robinhood: DONE 29 Dec 22:20-22:51 Paramaribo time** (EVT-0031 to EVT-0040). ZEC, CARDS and HYPE became 0.41604686 SOL (24.79); PUMP and the 10 USDT became 14.164229 USDC on Solana. Fees paid 0.34, network fees covered. Was: **Robinhood, as soon as possible.** It covers the network fee on swaps. The end date of 31 December, seen in an October copy, is [no longer on its page](https://robinhood.com/us/en/support/articles/covered-network-fees-robinhood-wallet/), but the cover can stop without notice.
    - Swap ZEC, CARDS and HYPE into SOL and leave it there (24.68 before fees).
    - Swap the 10 USDT on Ethereum into USDC on Solana. The USDT is still held until Albert reports this swap. It crosses networks (0.73% plus about 0.12%); the bridge fee is not covered and not known yet, and a first-time approval may ask for ETH, which the wallet does not hold. If it asks for ETH, stop and look for another route.
    - Swap PUMP (4.32) into USDC on Solana. With the USDT, that makes about 14 free to invest.
@@ -90,13 +90,13 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 
 ## 5a. The split, approved by Albert at 20:26, and how it was reached
 
-**Update, 2026-12-29 20:11 Córdoba (Albert, by voice):** Anthropic stays at 100. Ronin is the gaming coin, as the smallest position but above 10 USD. He questioned Algorand at 25, and the other amounts are still under discussion. The table below is the first proposal.
+**Update, 2026-12-29 20:11 Paramaribo time (Albert, by voice):** Anthropic stays at 100. Ronin is the gaming coin, as the smallest position but above 10 USD. He questioned Algorand at 25, and the other amounts are still under discussion. The table below is the first proposal.
 
-**Update, 20:13 Córdoba (Albert, by voice):** IonQ should be second strongest, at 100 USD if possible, for an even race between the AI proxy (Anthropic) and the quantum proxy (IonQ). Each one stands for its whole theme. This also settles what "proxy protocol" means.
+**Update, 20:13 Paramaribo time (Albert, by voice):** IonQ should be second strongest, at 100 USD if possible, for an even race between the AI proxy (Anthropic) and the quantum proxy (IonQ). Each one stands for its whole theme. This also settles what "proxy protocol" means.
 
-**Update, 20:15 Córdoba (Albert, by voice):** he likes buying in two halves and wants it applied to other assets too. First Solar and Ronin are the two smallest, each above 10 USD. Solana is not fixed at 32.
+**Update, 20:15 Paramaribo time (Albert, by voice):** he likes buying in two halves and wants it applied to other assets too. First Solar and Ronin are the two smallest, each above 10 USD. Solana is not fixed at 32.
 
-**Update, 20:18 Córdoba (Albert, by voice):** Anthropic and IonQ at 80 each instead of 100, to keep more money to reinvest during the rest of January, not only 8.
+**Update, 20:18 Paramaribo time (Albert, by voice):** Anthropic and IonQ at 80 each instead of 100, to keep more money to reinvest during the rest of January, not only 8.
 
 **Current split and layout, approved by Albert at 20:48:** about 303 USD in total.
 
@@ -158,7 +158,7 @@ Harvests refill the pot. In the new unit this pace is 3 units a slot, 6 a day an
 | Binance Stocks | 0.17 per order | 5 |
 | Lemon | 0.5% on old receipts | Albert is checking |
 
-No official page was found that confirms either app's terms for Argentina.
+No official page was found that confirms either app's terms for Albert's country.
 
 **Rule clash, settled on 30 December (decision 16):** Albert's Anthropic examples take half of the excess (3.00 on 6, 4.50 on 9), where the old ladder gave 2.25 and 3.75. The new rule gives Albert's numbers.
 

@@ -2,7 +2,7 @@
 
 The restart of the book after the November pause. Read off Albert's dashboard
 screenshots of Lemon Cash, Binance and Robinhood, taken 2026-12-29 19:34–19:36
-Córdoba time (UTC−3). Nothing is estimated: a figure the apps don't show is `null`
+Paramaribo time (UTC−3). Nothing is estimated: a figure the apps don't show is `null`
 with its status set to `unknown`.
 
 | Venue | Positions | Value (USD, as displayed) |

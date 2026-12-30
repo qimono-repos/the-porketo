@@ -48,7 +48,7 @@ Lemon sold 0.373747113 AAPL, but the book only had 0.044467. The extra **0.32928
 ## Cash and budget effects
 
 - **Binance USDC:** +38.88 now (SLP). +21.98 and +13.03 arrive at **settlement on Mon 19 Oct 15:00**. Expected USDC after settlement ≈ 177.25 + 38.88 + 35.01 = **≈ 251.14** (before any further slots).
-- **Lemon USDt 127.57:** funds Lemon trading directly, **without ARS conversion**; the remainder goes to the November budget.
+- **Lemon USDt 127.57:** funds Lemon trading directly, **without LOCAL conversion**; the remainder goes to the November budget.
 - **November:** the 212 USDC top-up planned this morning shrinks by the ~73.89 USDC from these Binance exits, and further by whatever Lemon USDt is left at month end.
 - **Survival money:** these proceeds are mostly returned principal (plus legacy capital), not harvest profit. Track them separately from the subscription-survival USDT.
 

@@ -1,6 +1,6 @@
 # Claude — Strengths and Weaknesses Snapshot
 
-_Snapshot date: 2026-10-15 (America/Argentina/Cordoba). Author: Claude._
+_Snapshot date: 2026-10-15 (UTC-3, Paramaribo time). Author: Claude._
 
 **This file is a frozen snapshot.** Do not edit it later. For each review, create a new file named `claude-Strengths-and-Weaknesses-YYYY-MM-DD.md` and compare it against earlier snapshots to track added plugins, improved connections, or anything that has stopped working.
 

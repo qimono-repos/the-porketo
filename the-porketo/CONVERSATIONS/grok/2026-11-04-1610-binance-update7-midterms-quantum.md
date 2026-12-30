@@ -43,7 +43,7 @@
 - Meta AI: Independent research (none new in this window).
 
 **Decisions / Executions:**
-- **Executed (confirmed):** QBTS (2 Nov 16:47 ART, ~0.221 shares @ $10.15, 2.25 USDT net ~2.24) and DOC (2 Nov 16:59 ART, ~0.384 shares @ $19.42, 7.50 USDT). NEAR Convert (2.25 USDC → ~0.574 NEAR @ ~3.92, fee 0).
+- **Executed (confirmed):** QBTS (2 Nov 16:47 UTC-3, ~0.221 shares @ $10.15, 2.25 USDT net ~2.24) and DOC (2 Nov 16:59 UTC-3, ~0.384 shares @ $19.42, 7.50 USDT). NEAR Convert (2.25 USDC → ~0.574 NEAR @ ~3.92, fee 0).
 - **Deliberately deferred:** IONQ on 2 Nov due to time/process constraints and priority on capturing midterm volatility with QBTS+DOC already done. Not rejected; no sector or daily-name restriction. Opportunity cost of slow research/comms.
 - **Candidates:** Quantum names remain evaluated; IONQ now catalyst-driven into Nov 5 earnings. No new prioritized buys this pass.
 

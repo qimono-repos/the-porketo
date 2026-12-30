@@ -34,7 +34,7 @@ columns. `trades` keeps those columns and merges the two books with `assetClass`
 | Sheet column (Trades-October / Crypto Trades) | Field | Type |
 |---|---|---|
 | Event ID | `_id` | string `EVT-0001`, `EVT-0002`, … (one sequence for everything) |
-| Executed At (Halifax/Paramaribo / ART) | `executedAt` (UTC date) + `executedAtLocal` (text as on receipt) + `executedAtPrecision` | date / string / `second`·`minute`·`approx`·`day` |
+| Executed At (Halifax/Paramaribo / UTC-3) | `executedAt` (UTC date) + `executedAtLocal` (text as on receipt) + `executedAtPrecision` | date / string / `second`·`minute`·`approx`·`day` |
 | — (new) | `assetClass` | `stock` · `crypto` · `cash` |
 | Asset | `asset` | string, ticker as held (TSLAB, MU, BTC, USDC) |
 | — (was "Proxy For" in Notes) | `underlying` | string or null (TSLAB → TSLA) |

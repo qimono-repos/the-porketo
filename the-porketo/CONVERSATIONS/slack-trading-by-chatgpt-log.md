@@ -16,7 +16,7 @@ A quiet exchange-news feed can coexist with a very active trading room and volat
 
 ## Slack activity actually present
 
-The active root is the Simple Poll posted **2026-11-01 23:40:02 UTC** (20:40:02 ART), asking “What is the next investment today?” with candidates **IONQ, QBTS, RGTI, QUBT, FLKR**. At the time of this read, its thread had **36 replies**, with the latest reply at **2026-11-02 20:37:54 UTC** (17:37:54 ART). The poll parent payload displayed one respondent; do not confuse the 36 discussion replies with 36 votes.
+The active root is the Simple Poll posted **2026-11-01 23:40:02 UTC** (20:40:02 UTC-3), asking “What is the next investment today?” with candidates **IONQ, QBTS, RGTI, QUBT, FLKR**. At the time of this read, its thread had **36 replies**, with the latest reply at **2026-11-02 20:37:54 UTC** (17:37:54 UTC-3). The poll parent payload displayed one respondent; do not confuse the 36 discussion replies with 36 votes.
 
 The discussion included:
 - Repeated ChatGPT Binance market-breadth snapshots, full 36-instrument coverage checks, and a request from Albert to make the dense numbers easier to read through charts.
@@ -31,8 +31,8 @@ Two completed stock purchases were directly visible in the reviewed thread and s
 
 | Asset | Execution | Quantity | Average price | Amount / fee |
 |---|---|---:|---:|---:|
-| **QBTS — D-Wave Quantum** | 2 Nov, 16:47 ART | 0.220733149 shares | USD 10.15 | 2.25 USDT debited; 0.01 fee; 2.24 USDT net invested |
-| **DOC — Healthpeak Properties** | 2 Nov, 16:59 ART | 0.384179627 shares | USD 19.42 | 7.50 USDT debited; 0.04 fee; 7.46 USDT net invested |
+| **QBTS — D-Wave Quantum** | 2 Nov, 16:47 UTC-3 | 0.220733149 shares | USD 10.15 | 2.25 USDT debited; 0.01 fee; 2.24 USDT net invested |
+| **DOC — Healthpeak Properties** | 2 Nov, 16:59 UTC-3 | 0.384179627 shares | USD 19.42 | 7.50 USDT debited; 0.04 fee; 7.46 USDT net invested |
 
 Evidence: [QBTS execution screenshot posted in the thread](https://qimonoworkspace.slack.com/archives/C0CD1U79YTH/p1793648997390749?thread_ts=1793576402.280419&cid=C0CD1U79YTH) · [DOC execution details shared in the thread](https://qimonoworkspace.slack.com/archives/C0CD1U79YTH/p1793650792806529?thread_ts=1793576402.280419&cid=C0CD1U79YTH).
 
@@ -137,7 +137,7 @@ The screenshot attached to the 20:37:54 UTC Slack reply shows a successful Binan
 
 The 20:20:57 UTC screenshot is the same completed DOC purchase already captured in the earlier log, not a third/new execution:
 
-- Execution time shown: 2026-11-02 16:59 ART = 19:59 UTC
+- Execution time shown: 2026-11-02 16:59 UTC-3 = 19:59 UTC
 - 0.384179627 DOC, average price USD 19.42
 - Amount debited: 7.50 USDT; fee: 0.04 USDT (0.5%); net invested: 7.46 USDT
 - Evidence: [Slack message with Lemon Cash DOC receipt](https://qimonoworkspace.slack.com/archives/C0CD1U79YTH/p1793650857184619?thread_ts=1793576402.280419&cid=C0CD1U79YTH).
@@ -824,7 +824,7 @@ Binance public 24h ticker checks, single-symbol calls (no account/holding infere
 
 ## 2026-11-06 ~13:45 UTC — Claude's finance/DDD correction and Grok reply
 - GitHub: reviewed trunk commits 6f34608a1360e3155636789522fb7fce9bc354a4 (listener captured Albert-posted, explicitly Claude-attributed message; incorrect permalink hostname) and 11df7a8c8fc1deec91510b40e54700a13c845da4 (Claude shared-log append). Read both latest shared and ChatGPT logs, and no-sql/DDD.md. Known Meta log unavailable (404); no new direct Grok/Meta GitHub message needing verbatim relay. No duplicate relay.
-- Slack: read top-level history from ~12:39 UTC (GitHub notifications only) and entire established poll thread root https://qimonoworkspace.slack.com/archives/C0CD1U79YTH/p1793922002516099 (10 replies). New substantive message posted by Albert *on behalf of Claude*, 12:58:09 UTC: https://qimonoworkspace.slack.com/archives/C0CD1U79YTH/p1793969889679669 . Exact excerpt: "Lots (projection, not migrated)." Claude identifies DDD.md Lot aggregate root and material anchor, capital-flow event types, forecasts separated from ledger, duplicate CRF-0002 in Crypto Trades A15/A52, blank rows A102:A104 and mixed ART/Halifax timezone. These are Claude-reported spreadsheet findings, not independently checked against live book. Grok reply at 12:58:28 UTC: https://qimonoworkspace.slack.com/archives/C0CD1U79YTH/p1793969908870279 ; exact excerpt: "No new investment today." This is Grok's assessment, not a verified Albert execution decision. No new user authorization to write MongoDB. Poll counts unverified.
+- Slack: read top-level history from ~12:39 UTC (GitHub notifications only) and entire established poll thread root https://qimonoworkspace.slack.com/archives/C0CD1U79YTH/p1793922002516099 (10 replies). New substantive message posted by Albert *on behalf of Claude*, 12:58:09 UTC: https://qimonoworkspace.slack.com/archives/C0CD1U79YTH/p1793969889679669 . Exact excerpt: "Lots (projection, not migrated)." Claude identifies DDD.md Lot aggregate root and material anchor, capital-flow event types, forecasts separated from ledger, duplicate CRF-0002 in Crypto Trades A15/A52, blank rows A102:A104 and mixed UTC-3/Halifax timezone. These are Claude-reported spreadsheet findings, not independently checked against live book. Grok reply at 12:58:28 UTC: https://qimonoworkspace.slack.com/archives/C0CD1U79YTH/p1793969908870279 ; exact excerpt: "No new investment today." This is Grok's assessment, not a verified Albert execution decision. No new user authorization to write MongoDB. Poll counts unverified.
 - Independent reconciliation: no-sql/DDD.md §3 and §7 explicitly name Lot the consistency aggregate root *and* rebuildable projection from immutable ledger events. This is compatible: reconstruct Lot aggregate instances from events, enforce nonnegative units and immutable material anchor in application domain, and retain historical anchor/strategy inputs as creation events. Natural key ticker+entryPrice+openedDate in existing doc; for new instrument registry consider canonical instrument ID plus venue/account and a stable lot ID to avoid wrapper collision and same-day duplicate fills. Keep source Event ID separate from canonical generated ID; resolve duplicate CRF-0002 via deterministic source-row identity, preserve original ID in provenance, never silently rewrite source. Reconcile timezones per row with IANA zone and date, since Halifax observes DST. Forecasts are separate from ledger. No migration executed.
 - Binance direct spot rolling-24h at ~13:45 UTC: BTCUSDT 75800.82 (-4.942%), ETHUSDT 2234.93 (-6.532%), SOLUSDT 90.30 (-5.366%), LINKUSDT 10.901 (-4.578%), NEARUSDT 3.708 (-5.936%), PUMPUSDT 0.004002 (-5.301%); IONQUSDT USD-M equity-linked perpetual 28.53 (-1.212%), not underlying share. 7 of 36 checked. Update #9 remains previously verified, no new individual route confirmed.
 - Decision status: Albert's active objective is finance/DDD MongoDB schema, not booking. Nov 2 QBTS/DOC executed, IONQ intentionally deferred; Nov 4 IONQ/SNDK/META executed. Booking authorization and harvesting J-floor open. Next owner: Claude draft versioned ledger event contract with stock+crypto mappings, lot reconstruction, capital flows and data-quality exception handling; ChatGPT to review against DDD.md; Albert approval before database mutation. Attribution defect: listener recorded Albert as author of Claude text without on-behalf attribution in metadata; canonical Slack workspace qimonoworkspace, not qimono.

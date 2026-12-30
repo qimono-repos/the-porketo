@@ -4,7 +4,7 @@
   "sourceTab": "Trades",
   "sourceRow": 2,
   "eventId": "MIG-0001",
-  "executedAtText": "2026-09-07 16:00 ART (pre-sprint opening; time approximate)",
+  "executedAtText": "2026-09-07 16:00 UTC-3 (pre-sprint opening; time approximate)",
   "asset": "AAPL",
   "action": "BUY",
   "amount": {
@@ -36,7 +36,7 @@
   "sourceTab": "Trades",
   "sourceRow": 3,
   "eventId": "MIG-0002",
-  "executedAtText": "2026-09-07 16:05 ART (pre-sprint opening; time approximate)",
+  "executedAtText": "2026-09-07 16:05 UTC-3 (pre-sprint opening; time approximate)",
   "asset": "IONQ",
   "action": "BUY",
   "amount": {
@@ -68,7 +68,7 @@
   "sourceTab": "Trades",
   "sourceRow": 4,
   "eventId": "MIG-0003",
-  "executedAtText": "2026-09-07 16:10 ART (pre-sprint opening; time approximate)",
+  "executedAtText": "2026-09-07 16:10 UTC-3 (pre-sprint opening; time approximate)",
   "asset": "ORCL",
   "action": "BUY",
   "amount": {
@@ -100,7 +100,7 @@
   "sourceTab": "Trades",
   "sourceRow": 5,
   "eventId": "MIG-0004",
-  "executedAtText": "2026-09-07 16:15 ART (pre-sprint opening; time approximate)",
+  "executedAtText": "2026-09-07 16:15 UTC-3 (pre-sprint opening; time approximate)",
   "asset": "AVGO",
   "action": "BUY",
   "amount": {
@@ -132,7 +132,7 @@
   "sourceTab": "Trades",
   "sourceRow": 6,
   "eventId": "MIG-0005",
-  "executedAtText": "2026-09-07 16:20 ART (pre-sprint opening; time approximate)",
+  "executedAtText": "2026-09-07 16:20 UTC-3 (pre-sprint opening; time approximate)",
   "asset": "QBTS",
   "action": "BUY",
   "amount": {
@@ -164,7 +164,7 @@
   "sourceTab": "Trades",
   "sourceRow": 7,
   "eventId": "MIG-0006",
-  "executedAtText": "2026-09-07 16:25 ART (pre-sprint opening; time approximate)",
+  "executedAtText": "2026-09-07 16:25 UTC-3 (pre-sprint opening; time approximate)",
   "asset": "FLKR",
   "action": "BUY",
   "amount": {
@@ -196,7 +196,7 @@
   "sourceTab": "Trades",
   "sourceRow": 8,
   "eventId": "TRD-0007",
-  "executedAtText": "2026-09-08 16:52 ART (logged immediately after fill)",
+  "executedAtText": "2026-09-08 16:52 UTC-3 (logged immediately after fill)",
   "asset": "QBTS",
   "action": "SELL",
   "amount": {
@@ -229,7 +229,7 @@
   "sourceTab": "Trades",
   "sourceRow": 9,
   "eventId": "TRD-0008",
-  "executedAtText": "2026-09-08 16:59 ART",
+  "executedAtText": "2026-09-08 16:59 UTC-3",
   "asset": "NVDA",
   "action": "BUY",
   "amount": {
@@ -261,7 +261,7 @@
   "sourceTab": "Trades",
   "sourceRow": 10,
   "eventId": "TRD-0009",
-  "executedAtText": "2026-09-09 16:35 ART",
+  "executedAtText": "2026-09-09 16:35 UTC-3",
   "asset": "ORCL",
   "action": "SELL",
   "amount": {
@@ -279,7 +279,7 @@
   },
   "reason": "HARVEST — trim excess above $15 material anchor",
   "relatedEvent": "MIG-0003",
-  "notes": "App screenshot confirmed completed ORCL sale on 2026-09-09 at 16:35 ART: sold 0.00328 ORCL at $162.61; converted amount 0.53 USDT; app displayed 0.5% commission as 0.00 USDT and amount received 0.53 USDT. Internal books intentionally reserve 1% friction = $0.0053. Broker transaction ID: 90308c2e-1df1-4774-9744-bc1fe8a16966.",
+  "notes": "App screenshot confirmed completed ORCL sale on 2026-09-09 at 16:35 UTC-3: sold 0.00328 ORCL at $162.61; converted amount 0.53 USDT; app displayed 0.5% commission as 0.00 USDT and amount received 0.53 USDT. Internal books intentionally reserve 1% friction = $0.0053. Broker transaction ID: 90308c2e-1df1-4774-9744-bc1fe8a16966.",
   "cashFlow": {
    "$numberDecimal": "0.52"
   },
@@ -294,7 +294,7 @@
   "sourceTab": "Trades",
   "sourceRow": 11,
   "eventId": "TRD-0010",
-  "executedAtText": "2026-09-09 16:38 ART",
+  "executedAtText": "2026-09-09 16:38 UTC-3",
   "asset": "AVGO",
   "action": "SELL",
   "amount": {
@@ -312,7 +312,7 @@
   },
   "reason": "HARVEST — trim excess above $10 material anchor",
   "relatedEvent": "MIG-0004",
-  "notes": "App screenshot confirmed completed AVGO sale on 2026-09-09 at 16:38 ART: sold 0.00057 AVGO at $363.97; converted amount 0.21 USDT; app displayed 0.5% commission as 0.00 USDT and amount received 0.21 USDT. Internal books intentionally reserve 1% friction = $0.0021. Broker transaction ID: 2b0a1492-67e3-4078-829a-8e53503d467b.",
+  "notes": "App screenshot confirmed completed AVGO sale on 2026-09-09 at 16:38 UTC-3: sold 0.00057 AVGO at $363.97; converted amount 0.21 USDT; app displayed 0.5% commission as 0.00 USDT and amount received 0.21 USDT. Internal books intentionally reserve 1% friction = $0.0021. Broker transaction ID: 2b0a1492-67e3-4078-829a-8e53503d467b.",
   "cashFlow": {
    "$numberDecimal": "0.21"
   },
@@ -327,7 +327,7 @@
   "sourceTab": "Trades",
   "sourceRow": 12,
   "eventId": "TRD-0011",
-  "executedAtText": "2026-09-09 16:46 ART",
+  "executedAtText": "2026-09-09 16:46 UTC-3",
   "asset": "CVX",
   "action": "BUY",
   "amount": {
@@ -344,7 +344,7 @@
    "$numberDecimal": "0.05"
   },
   "reason": "NEW POSITION — Chevron energy/oil exposure",
-  "notes": "App screenshot confirmed completed CVX buy on 2026-09-09 at 16:46 ART: debited 10.00 USDT; commission 0.5% = 0.05 USDT; converted/materialized amount 9.95 USDT; broker price 213.83; received 0.046531856 CVX. Broker transaction ID: 997cf81b-0747-43a2-8e88-76c0ccd0c38f.",
+  "notes": "App screenshot confirmed completed CVX buy on 2026-09-09 at 16:46 UTC-3: debited 10.00 USDT; commission 0.5% = 0.05 USDT; converted/materialized amount 9.95 USDT; broker price 213.83; received 0.046531856 CVX. Broker transaction ID: 997cf81b-0747-43a2-8e88-76c0ccd0c38f.",
   "cashFlow": {
    "$numberDecimal": "-10.00"
   },
@@ -359,7 +359,7 @@
   "sourceTab": "Trades",
   "sourceRow": 13,
   "eventId": "TRD-0012",
-  "executedAtText": "2026-09-09 16:47 ART",
+  "executedAtText": "2026-09-09 16:47 UTC-3",
   "asset": "FLKR",
   "action": "BUY",
   "amount": {
@@ -377,7 +377,7 @@
   },
   "reason": "ADD — increase Korea ETF position",
   "relatedEvent": "MIG-0006",
-  "notes": "App screenshot confirmed completed FLKR top-up on 2026-09-09 at 16:47 ART: debited 5.00 USDT; commission 0.5% displayed as 0.03 USDT; converted/materialized amount 4.97 USDT; broker price 62.91; received 0.07900426 FLKR. Broker transaction ID: 6b3894a0-0787-4ac2-90b3-15bfb987a8d7.",
+  "notes": "App screenshot confirmed completed FLKR top-up on 2026-09-09 at 16:47 UTC-3: debited 5.00 USDT; commission 0.5% displayed as 0.03 USDT; converted/materialized amount 4.97 USDT; broker price 62.91; received 0.07900426 FLKR. Broker transaction ID: 6b3894a0-0787-4ac2-90b3-15bfb987a8d7.",
   "cashFlow": {
    "$numberDecimal": "-5.00"
   },
@@ -392,7 +392,7 @@
   "sourceTab": "Trades",
   "sourceRow": 14,
   "eventId": "TRD-0013",
-  "executedAtText": "2026-09-09 16:59 ART",
+  "executedAtText": "2026-09-09 16:59 UTC-3",
   "asset": "IONQ",
   "action": "BUY",
   "amount": {
@@ -410,7 +410,7 @@
   },
   "reason": "ADD — IONQ Lot 2 at lower price / Superion 256 thesis",
   "relatedEvent": "MIG-0002",
-  "notes": "App screenshot confirmed completed IONQ buy on 2026-09-09 at 16:59 ART: debited 10.00 USDT; commission 0.5% = 0.05 USDT; converted/materialized amount 9.95 USDT; broker price 38.14; received 0.260894645 IONQ. Strategy tracks this as IONQ Lot 2 with its own $9.95 material anchor.",
+  "notes": "App screenshot confirmed completed IONQ buy on 2026-09-09 at 16:59 UTC-3: debited 10.00 USDT; commission 0.5% = 0.05 USDT; converted/materialized amount 9.95 USDT; broker price 38.14; received 0.260894645 IONQ. Strategy tracks this as IONQ Lot 2 with its own $9.95 material anchor.",
   "cashFlow": {
    "$numberDecimal": "-10.00"
   },
@@ -425,7 +425,7 @@
   "sourceTab": "Trades",
   "sourceRow": 15,
   "eventId": "TRD-0014",
-  "executedAtText": "2026-09-10 15:19 ART",
+  "executedAtText": "2026-09-10 15:19 UTC-3",
   "asset": "OKLO",
   "action": "BUY",
   "amount": {
@@ -442,7 +442,7 @@
    "$numberDecimal": "0.05"
   },
   "reason": "NEW POSITION — advanced nuclear / AI data-center power thesis",
-  "notes": "App screenshot confirmed completed OKLO buy on 2026-09-10 at 15:19 ART: debited 10.00 USDT; commission 0.5% = 0.05 USDT; converted/materialized amount 9.95 USDT; broker price displayed 40.26; received 0.247168124 OKLO. Broker transaction ID: 8ba8369e-489a-4406-b2b4-d5e46fa28df3.",
+  "notes": "App screenshot confirmed completed OKLO buy on 2026-09-10 at 15:19 UTC-3: debited 10.00 USDT; commission 0.5% = 0.05 USDT; converted/materialized amount 9.95 USDT; broker price displayed 40.26; received 0.247168124 OKLO. Broker transaction ID: 8ba8369e-489a-4406-b2b4-d5e46fa28df3.",
   "cashFlow": {
    "$numberDecimal": "-10.00"
   },
@@ -457,7 +457,7 @@
   "sourceTab": "Trades",
   "sourceRow": 16,
   "eventId": "TRD-0015",
-  "executedAtText": "2026-09-10 16:23 ART",
+  "executedAtText": "2026-09-10 16:23 UTC-3",
   "asset": "HOOD",
   "action": "BUY",
   "amount": {
@@ -474,7 +474,7 @@
    "$numberDecimal": "0.03"
   },
   "reason": "NEW POSITION — Robinhood platform / retail brokerage + crypto ecosystem thesis",
-  "notes": "App screenshot confirmed completed HOOD buy on 2026-09-10 at 16:23 ART: debited 5.00 USDT; commission 0.5% displayed as 0.03 USDT; converted/materialized amount 4.97 USDT; broker price 114.41; received 0.043439499 HOOD. Broker transaction ID: 8807d447-6579-432f-a987-eedb62a29aac.",
+  "notes": "App screenshot confirmed completed HOOD buy on 2026-09-10 at 16:23 UTC-3: debited 5.00 USDT; commission 0.5% displayed as 0.03 USDT; converted/materialized amount 4.97 USDT; broker price 114.41; received 0.043439499 HOOD. Broker transaction ID: 8807d447-6579-432f-a987-eedb62a29aac.",
   "cashFlow": {
    "$numberDecimal": "-5.00"
   },
@@ -489,7 +489,7 @@
   "sourceTab": "Trades",
   "sourceRow": 17,
   "eventId": "TRD-0016",
-  "executedAtText": "2026-09-10 16:39 ART",
+  "executedAtText": "2026-09-10 16:39 UTC-3",
   "asset": "AAPL",
   "action": "SELL",
   "amount": {
@@ -507,7 +507,7 @@
   },
   "reason": "HARVEST — trim excess above $15 material anchor",
   "relatedEvent": "MIG-0001",
-  "notes": "App screenshot confirmed completed AAPL sale on 2026-09-10 at 16:39 ART: sold 0.000312 AAPL at $325.73; converted amount 0.10 USDT; app displayed 0.5% commission as 0.00 USDT and amount received 0.10 USDT. Internal books intentionally reserve 1% friction = $0.0010 to match the existing harvest convention. Broker transaction ID: 05e6daf9-f3fd-433f-b854-984b07a755b8.",
+  "notes": "App screenshot confirmed completed AAPL sale on 2026-09-10 at 16:39 UTC-3: sold 0.000312 AAPL at $325.73; converted amount 0.10 USDT; app displayed 0.5% commission as 0.00 USDT and amount received 0.10 USDT. Internal books intentionally reserve 1% friction = $0.0010 to match the existing harvest convention. Broker transaction ID: 05e6daf9-f3fd-433f-b854-984b07a755b8.",
   "cashFlow": {
    "$numberDecimal": "0.10"
   },
@@ -522,7 +522,7 @@
   "sourceTab": "Trades",
   "sourceRow": 18,
   "eventId": "TRD-0017",
-  "executedAtText": "2026-09-10 16:50 ART",
+  "executedAtText": "2026-09-10 16:50 UTC-3",
   "asset": "NVDA",
   "action": "BUY",
   "amount": {
@@ -540,7 +540,7 @@
   },
   "reason": "ADD — NVDA Lot 2 / AI infrastructure thesis, add on weakness",
   "relatedEvent": "TRD-0008",
-  "notes": "App screenshot confirmed completed NVDA buy on 2026-09-10 at 16:50 ART: debited 5.00 USDT; commission 0.5% displayed as 0.03 USDT; converted/materialized amount 4.97 USDT; broker price 218.57; received 0.022738918 NVDA. Broker transaction ID: 186d24af-d4e0-462f-b22f-cbaa7a3b684c. Strategy tracks this as NVDA Lot 2 with its own $4.97 material anchor.",
+  "notes": "App screenshot confirmed completed NVDA buy on 2026-09-10 at 16:50 UTC-3: debited 5.00 USDT; commission 0.5% displayed as 0.03 USDT; converted/materialized amount 4.97 USDT; broker price 218.57; received 0.022738918 NVDA. Broker transaction ID: 186d24af-d4e0-462f-b22f-cbaa7a3b684c. Strategy tracks this as NVDA Lot 2 with its own $4.97 material anchor.",
   "cashFlow": {
    "$numberDecimal": "-5.00"
   },
@@ -555,7 +555,7 @@
   "sourceTab": "Trades",
   "sourceRow": 19,
   "eventId": "TRD-0018",
-  "executedAtText": "2026-09-10 16:58 ART",
+  "executedAtText": "2026-09-10 16:58 UTC-3",
   "asset": "FLKR",
   "action": "BUY",
   "amount": {
@@ -573,7 +573,7 @@
   },
   "reason": "ADD — FLKR Lot 2 / South Korea diversification, add on weakness",
   "relatedEvent": "TRD-0012",
-  "notes": "App screenshot confirmed completed FLKR buy on 2026-09-10 at 16:58 ART: debited 5.00 USDT; commission 0.5% displayed as 0.03 USDT; converted/materialized amount 4.97 USDT; broker price 60.33; received 0.082382973 FLKR. Broker transaction ID: 24d82909-8488-4d88-8c7b-bfd0212eca7c. Strategy tracks this as FLKR Lot 2 with its own $4.97 material anchor.",
+  "notes": "App screenshot confirmed completed FLKR buy on 2026-09-10 at 16:58 UTC-3: debited 5.00 USDT; commission 0.5% displayed as 0.03 USDT; converted/materialized amount 4.97 USDT; broker price 60.33; received 0.082382973 FLKR. Broker transaction ID: 24d82909-8488-4d88-8c7b-bfd0212eca7c. Strategy tracks this as FLKR Lot 2 with its own $4.97 material anchor.",
   "cashFlow": {
    "$numberDecimal": "-5.00"
   },
@@ -588,7 +588,7 @@
   "sourceTab": "Trades",
   "sourceRow": 20,
   "eventId": "TRD-0019",
-  "executedAtText": "2026-09-11 16:26 ART",
+  "executedAtText": "2026-09-11 16:26 UTC-3",
   "asset": "AAPL",
   "action": "SELL",
   "amount": {
@@ -606,7 +606,7 @@
   },
   "reason": "HARVEST — trim excess above $15 material anchor",
   "relatedEvent": "MIG-0001",
-  "notes": "App screenshot confirmed completed AAPL sale on 2026-09-11 at 16:26 ART: sold 0.0012175 AAPL at $332.64; converted amount 0.40 USDT; app displayed 0.5% commission as 0.00 USDT and amount received 0.40 USDT. Internal books intentionally reserve 1% friction = $0.0040 to match the established harvest convention. Broker transaction ID: 7e50577a-0c8c-4acc-b45b-6a7629524cf1.",
+  "notes": "App screenshot confirmed completed AAPL sale on 2026-09-11 at 16:26 UTC-3: sold 0.0012175 AAPL at $332.64; converted amount 0.40 USDT; app displayed 0.5% commission as 0.00 USDT and amount received 0.40 USDT. Internal books intentionally reserve 1% friction = $0.0040 to match the established harvest convention. Broker transaction ID: 7e50577a-0c8c-4acc-b45b-6a7629524cf1.",
   "cashFlow": {
    "$numberDecimal": "0.40"
   },
@@ -621,7 +621,7 @@
   "sourceTab": "Trades",
   "sourceRow": 21,
   "eventId": "TRD-0020",
-  "executedAtText": "2026-09-11 16:45 ART",
+  "executedAtText": "2026-09-11 16:45 UTC-3",
   "asset": "FLKR",
   "action": "SELL",
   "amount": {
@@ -639,7 +639,7 @@
   },
   "reason": "HARVEST — FLKR Lot 2 / preserve $4.97 material anchor",
   "relatedEvent": "TRD-0018",
-  "notes": "Completed FLKR sale 2026-09-11 16:45 ART: 0.00209847 shares at displayed $62.18; converted and received 0.13 USDT; 0.5% commission displayed 0.00 USDT. Internal conservative friction assumption: 1% of displayed converted proceeds = $0.0013; book net cash $0.1287. Units times displayed price = $0.1304828646; retain broker displayed cash rather than infer unreported precision. Transaction ID: a22bafcb-3771-4898-a046-185ebc324575. Assigned to FLKR Lot 2, original buy TRD-0018.",
+  "notes": "Completed FLKR sale 2026-09-11 16:45 UTC-3: 0.00209847 shares at displayed $62.18; converted and received 0.13 USDT; 0.5% commission displayed 0.00 USDT. Internal conservative friction assumption: 1% of displayed converted proceeds = $0.0013; book net cash $0.1287. Units times displayed price = $0.1304828646; retain broker displayed cash rather than infer unreported precision. Transaction ID: a22bafcb-3771-4898-a046-185ebc324575. Assigned to FLKR Lot 2, original buy TRD-0018.",
   "cashFlow": {
    "$numberDecimal": "0.13"
   },
@@ -654,7 +654,7 @@
   "sourceTab": "Trades",
   "sourceRow": 22,
   "eventId": "TRD-0021",
-  "executedAtText": "2026-09-11 16:50 ART",
+  "executedAtText": "2026-09-11 16:50 UTC-3",
   "asset": "ORCL",
   "action": "BUY",
   "amount": {
@@ -672,7 +672,7 @@
   },
   "reason": "ADD — ORCL Lot 2 / planned $5 existing-position reinvestment",
   "relatedEvent": "MIG-0003",
-  "notes": "Completed ORCL BUY 2026-09-11 16:50 ART. Debited 5.00 USDT; displayed 0.5% commission 0.03 USDT; converted/materialized 4.97 USDT; execution price $150.53; received 0.033017113 shares. Transaction ID: 4c90d431-9110-4a6b-878b-65b3f188b16b. Actual displayed fee booked, no extra assumed sell-friction charged on this buy. Separate ORCL Lot 2, $4.97 material anchor. Recorded after session from supplied receipt; no change to manual market snapshot.",
+  "notes": "Completed ORCL BUY 2026-09-11 16:50 UTC-3. Debited 5.00 USDT; displayed 0.5% commission 0.03 USDT; converted/materialized 4.97 USDT; execution price $150.53; received 0.033017113 shares. Transaction ID: 4c90d431-9110-4a6b-878b-65b3f188b16b. Actual displayed fee booked, no extra assumed sell-friction charged on this buy. Separate ORCL Lot 2, $4.97 material anchor. Recorded after session from supplied receipt; no change to manual market snapshot.",
   "cashFlow": {
    "$numberDecimal": "-5.00"
   },
@@ -720,7 +720,7 @@
   "sourceTab": "Trades",
   "sourceRow": 24,
   "eventId": "TRD-0022",
-  "executedAtText": "2026-09-14 11:15 ART",
+  "executedAtText": "2026-09-14 11:15 UTC-3",
   "asset": "BLK",
   "action": "BUY",
   "amount": {
@@ -737,7 +737,7 @@
    "$numberDecimal": "0.01"
   },
   "reason": "DIVERSIFY - BLK / asset management & financial infrastructure",
-  "notes": "Completed BLK BUY 2026-09-14 11:15 ART. Debited 2.50 USDT; displayed 0.5% commission 0.01 USDT; converted/materialized 2.49 USDT; execution price $1,075.77; received 0.002314616 BLK. Transaction ID: e336cfe9-8f31-45fe-b418-0575b3100166. First BlackRock position in the experiment; financial/asset-management diversification. Receipt screenshot is execution truth.",
+  "notes": "Completed BLK BUY 2026-09-14 11:15 UTC-3. Debited 2.50 USDT; displayed 0.5% commission 0.01 USDT; converted/materialized 2.49 USDT; execution price $1,075.77; received 0.002314616 BLK. Transaction ID: e336cfe9-8f31-45fe-b418-0575b3100166. First BlackRock position in the experiment; financial/asset-management diversification. Receipt screenshot is execution truth.",
   "cashFlow": {
    "$numberDecimal": "-2.50"
   },
@@ -752,7 +752,7 @@
   "sourceTab": "Trades",
   "sourceRow": 25,
   "eventId": "TRD-0023",
-  "executedAtText": "2026-09-14 11:16 ART",
+  "executedAtText": "2026-09-14 11:16 UTC-3",
   "asset": "DUK",
   "action": "BUY",
   "amount": {
@@ -769,7 +769,7 @@
    "$numberDecimal": "0.01"
   },
   "reason": "DIVERSIFY - DUK / regulated utility, grid & electricity demand",
-  "notes": "Completed DUK BUY 2026-09-14 11:16 ART. Debited 2.50 USDT; displayed 0.5% commission 0.01 USDT; converted/materialized 2.49 USDT; execution price $118.97; received 0.020929294 DUK. Transaction ID: 206030b7-6e4f-4251-bb3c-0705b61d6a76. First Duke Energy position in the experiment; regulated utility / grid / electricity-demand diversification. Receipt screenshot is execution truth. PROVENANCE FLAG: note text describes a USDT debit and a Binance-style transaction ID, but recalled as a CEDEAR broker buy via Lemon Cash. Settlement rail needs reconciling before migration; Platform recorded as Lemon Cash per recollection.",
+  "notes": "Completed DUK BUY 2026-09-14 11:16 UTC-3. Debited 2.50 USDT; displayed 0.5% commission 0.01 USDT; converted/materialized 2.49 USDT; execution price $118.97; received 0.020929294 DUK. Transaction ID: 206030b7-6e4f-4251-bb3c-0705b61d6a76. First Duke Energy position in the experiment; regulated utility / grid / electricity-demand diversification. Receipt screenshot is execution truth. PROVENANCE FLAG: note text describes a USDT debit and a Binance-style transaction ID, but recalled as a CEDEAR broker buy via Lemon Cash. Settlement rail needs reconciling before migration; Platform recorded as Lemon Cash per recollection.",
   "cashFlow": {
    "$numberDecimal": "-2.50"
   },
@@ -784,7 +784,7 @@
   "sourceTab": "Trades",
   "sourceRow": 26,
   "eventId": "TRD-0034",
-  "executedAtText": "2026-10-14 11:31 ART",
+  "executedAtText": "2026-10-14 11:31 UTC-3",
   "asset": "AAPL",
   "action": "SELL",
   "amount": {
@@ -802,7 +802,7 @@
   },
   "reason": "HARVEST — trim excess above $15 material anchor",
   "relatedEvent": "MIG-0001",
-  "notes": "App screenshot confirmed completed AAPL sale 2026-10-14 11:31 ART: sold 0.00059 AAPL at U$ 345.99; converted 0.20 USDt; 0.5% commission displayed 0.00 USDt; received 0.20 USDt. Transaction ID: cfe5879f-5041-43a8-9488-50d5d61521bf. Booked 2026-10-16 from receipt.",
+  "notes": "App screenshot confirmed completed AAPL sale 2026-10-14 11:31 UTC-3: sold 0.00059 AAPL at U$ 345.99; converted 0.20 USDt; 0.5% commission displayed 0.00 USDt; received 0.20 USDt. Transaction ID: cfe5879f-5041-43a8-9488-50d5d61521bf. Booked 2026-10-16 from receipt.",
   "cashFlow": {
    "$numberDecimal": "0.20"
   },
@@ -817,7 +817,7 @@
   "sourceTab": "Trades",
   "sourceRow": 27,
   "eventId": "TRD-0036",
-  "executedAtText": "2026-10-14 11:43 ART",
+  "executedAtText": "2026-10-14 11:43 UTC-3",
   "asset": "BLK",
   "action": "BUY",
   "amount": {
@@ -835,7 +835,7 @@
   },
   "reason": "ADD — BLK Lot 2",
   "relatedEvent": "TRD-0022",
-  "notes": "App screenshot confirmed completed BLK buy 2026-10-14 11:43 ART, PAID IN ARS: debited ARS 3,659.00; commission 0.5% ARS 18.30; rate U$1 = ARS 1,630.34; converted ARS 3,640.70 (= U$ 2.233093); price U$ 1,080.03; received 0.002064753 BLK. USD figures derived at the displayed rate: debited ≈ 2.244317, fee ≈ 0.011225. Transaction ID: bc9ffc4d-05de-485c-9854-c3b400cbbf68. FUNDING FLAG: paid from ARS, not the USDT pot — if this is fresh capital, add a matching FUND row (+2.244317) so stock deployable cash isn't reduced. Separate lot, material anchor 2.233093.",
+  "notes": "App screenshot confirmed completed BLK buy 2026-10-14 11:43 UTC-3, PAID IN LOCAL: debited LOCAL 3,659.00; commission 0.5% LOCAL 18.30; rate U$1 = LOCAL 1,630.34; converted LOCAL 3,640.70 (= U$ 2.233093); price U$ 1,080.03; received 0.002064753 BLK. USD figures derived at the displayed rate: debited ≈ 2.244317, fee ≈ 0.011225. Transaction ID: bc9ffc4d-05de-485c-9854-c3b400cbbf68. FUNDING FLAG: paid from LOCAL, not the USDT pot — if this is fresh capital, add a matching FUND row (+2.244317) so stock deployable cash isn't reduced. Separate lot, material anchor 2.233093.",
   "cashFlow": {
    "$numberDecimal": "-2.24"
   },
@@ -850,7 +850,7 @@
   "sourceTab": "Trades",
   "sourceRow": 28,
   "eventId": "TRD-0038",
-  "executedAtText": "2026-10-15 12:28 ART",
+  "executedAtText": "2026-10-15 12:28 UTC-3",
   "asset": "FLKR",
   "action": "BUY",
   "amount": {
@@ -868,7 +868,7 @@
   },
   "reason": "ADD — FLKR Lot 3, Korea dip (Kospi rout)",
   "relatedEvent": "TRD-0018",
-  "notes": "App screenshot confirmed completed FLKR buy 2026-10-15 12:28 ART, PAID IN ARS: debited ARS 2,451.00; commission 0.5% ARS 12.26; rate U$1 = ARS 1,635.23; converted ARS 2,438.74 (= U$ 1.491376); price U$ 51.08; received 0.029169929 FLKR. USD figures derived at the displayed rate: debited ≈ 1.498882, fee ≈ 0.007497. Transaction ID: b0d21e64-6dc3-4a6d-b071-765117550e41. FUNDING FLAG: paid from ARS — same open question as TRD-0036. Separate lot, material anchor 1.491376.",
+  "notes": "App screenshot confirmed completed FLKR buy 2026-10-15 12:28 UTC-3, PAID IN LOCAL: debited LOCAL 2,451.00; commission 0.5% LOCAL 12.26; rate U$1 = LOCAL 1,635.23; converted LOCAL 2,438.74 (= U$ 1.491376); price U$ 51.08; received 0.029169929 FLKR. USD figures derived at the displayed rate: debited ≈ 1.498882, fee ≈ 0.007497. Transaction ID: b0d21e64-6dc3-4a6d-b071-765117550e41. FUNDING FLAG: paid from LOCAL — same open question as TRD-0036. Separate lot, material anchor 1.491376.",
   "cashFlow": {
    "$numberDecimal": "-1.50"
   },
@@ -883,7 +883,7 @@
   "sourceTab": "Trades",
   "sourceRow": 29,
   "eventId": "STF-0006",
-  "executedAtText": "2026-10-14 11:43 ART",
+  "executedAtText": "2026-10-14 11:43 UTC-3",
   "asset": "CASH",
   "action": "FUND",
   "amount": {
@@ -899,9 +899,9 @@
   "fee": {
    "$numberDecimal": "0.00"
   },
-  "reason": "FUNDING — ARS converted to fund a Lemon Cash buy",
+  "reason": "FUNDING — LOCAL converted to fund a Lemon Cash buy",
   "relatedEvent": "TRD-0036",
-  "notes": "Lemon Cash wallet holds no USDC; buys are funded by converting ARS (operator rule 2026-10-16), sells settle into USDT. This row brings in the ARS used for the BLK buy TRD-0036: ARS 3,659.00 at U$1 = ARS 1,630.34 = U$ 2.244317, so the buy doesn't drain the stock USDT/USDC pot. Lemon totals are not expected to tie to USDC.",
+  "notes": "Lemon Cash wallet holds no USDC; buys are funded by converting LOCAL (operator rule 2026-10-16), sells settle into USDT. This row brings in the LOCAL used for the BLK buy TRD-0036: LOCAL 3,659.00 at U$1 = LOCAL 1,630.34 = U$ 2.244317, so the buy doesn't drain the stock USDT/USDC pot. Lemon totals are not expected to tie to USDC.",
   "cashFlow": {
    "$numberDecimal": "2.24"
   },
@@ -916,7 +916,7 @@
   "sourceTab": "Trades",
   "sourceRow": 30,
   "eventId": "STF-0007",
-  "executedAtText": "2026-10-15 12:28 ART",
+  "executedAtText": "2026-10-15 12:28 UTC-3",
   "asset": "CASH",
   "action": "FUND",
   "amount": {
@@ -932,9 +932,9 @@
   "fee": {
    "$numberDecimal": "0.00"
   },
-  "reason": "FUNDING — ARS converted to fund a Lemon Cash buy",
+  "reason": "FUNDING — LOCAL converted to fund a Lemon Cash buy",
   "relatedEvent": "TRD-0038",
-  "notes": "Same rule as STF-0006. ARS used for the FLKR buy TRD-0038: ARS 2,451.00 at U$1 = ARS 1,635.23 = U$ 1.498882.",
+  "notes": "Same rule as STF-0006. LOCAL used for the FLKR buy TRD-0038: LOCAL 2,451.00 at U$1 = LOCAL 1,635.23 = U$ 1.498882.",
   "cashFlow": {
    "$numberDecimal": "1.50"
   },
@@ -949,7 +949,7 @@
   "sourceTab": "Trades",
   "sourceRow": 31,
   "eventId": "TRD-0039",
-  "executedAtText": "2026-10-16 10:03 ART",
+  "executedAtText": "2026-10-16 10:03 UTC-3",
   "asset": "RGTI",
   "action": "BUY",
   "amount": {
@@ -966,7 +966,7 @@
    "$numberDecimal": "0.01"
   },
   "reason": "NEW — Rigetti, pure quantum narrative (local CEDEAR)",
-  "notes": "Receipt (per Grok journal 2026-10-16-rgti-cedear-investment.md): bought 0.181601544 RGTI at avg U$ 12.17; PAID IN ARS: debited ARS 3,623.51, commission 0.5% ARS 18.12, rate U$1 = ARS 1,635.63, converted ARS 3,605.39 (= U$ 2.204282). Debited ≈ 2.215360, fee ≈ 0.011078. Transaction ID 991d6750-2275-4d48-ac1f-e3c1fd9626bc. Row completed by Claude 2026-10-16 (cols L–P were missing). Funded by STF-0008. FORECAST: 12.1, range 11.7–12.6, target 2026-10-16 16:00 Halifax, PENDING. ID NOTE: TRD-0039 shares its number with STT-0039 (IBMB); left as booked.",
+  "notes": "Receipt (per Grok journal 2026-10-16-rgti-cedear-investment.md): bought 0.181601544 RGTI at avg U$ 12.17; PAID IN LOCAL: debited LOCAL 3,623.51, commission 0.5% LOCAL 18.12, rate U$1 = LOCAL 1,635.63, converted LOCAL 3,605.39 (= U$ 2.204282). Debited ≈ 2.215360, fee ≈ 0.011078. Transaction ID 991d6750-2275-4d48-ac1f-e3c1fd9626bc. Row completed by Claude 2026-10-16 (cols L–P were missing). Funded by STF-0008. FORECAST: 12.1, range 11.7–12.6, target 2026-10-16 16:00 Halifax, PENDING. ID NOTE: TRD-0039 shares its number with STT-0039 (IBMB); left as booked.",
   "cashFlow": {
    "$numberDecimal": "-2.22"
   },
@@ -981,7 +981,7 @@
   "sourceTab": "Trades",
   "sourceRow": 32,
   "eventId": "TRD-0047",
-  "executedAtText": "2026-10-16 11:12 ART",
+  "executedAtText": "2026-10-16 11:12 UTC-3",
   "asset": "INFQ",
   "action": "BUY",
   "amount": {
@@ -998,7 +998,7 @@
    "$numberDecimal": "0.01"
   },
   "reason": "NEW — Infleqtion, pure quantum narrative (neutral atom), local CEDEAR",
-  "notes": "App screenshot confirmed completed INFQ buy 2026-10-16 11:12 ART, PAID IN ARS: debited ARS 3,623.51; commission 0.5% ARS 18.12; rate U$1 = ARS 1,635.64; converted ARS 3,605.39 (= U$ 2.204269); price U$ 9.11; received 0.242643829 INFQ. Debited ≈ 2.215347, fee ≈ 0.011078. Transaction ID d1a2b45d-77c1-46a4-a5b6-3a3315b1595b. Funded by STF-0009. Separate lot, material anchor 2.204269. FORECAST: 9.10, range 8.80–9.40, target 2026-10-16 16:00 Halifax, PENDING.",
+  "notes": "App screenshot confirmed completed INFQ buy 2026-10-16 11:12 UTC-3, PAID IN LOCAL: debited LOCAL 3,623.51; commission 0.5% LOCAL 18.12; rate U$1 = LOCAL 1,635.64; converted LOCAL 3,605.39 (= U$ 2.204269); price U$ 9.11; received 0.242643829 INFQ. Debited ≈ 2.215347, fee ≈ 0.011078. Transaction ID d1a2b45d-77c1-46a4-a5b6-3a3315b1595b. Funded by STF-0009. Separate lot, material anchor 2.204269. FORECAST: 9.10, range 8.80–9.40, target 2026-10-16 16:00 Halifax, PENDING.",
   "cashFlow": {
    "$numberDecimal": "-2.22"
   },
@@ -1013,7 +1013,7 @@
   "sourceTab": "Trades",
   "sourceRow": 33,
   "eventId": "STF-0008",
-  "executedAtText": "2026-10-16 10:03 ART",
+  "executedAtText": "2026-10-16 10:03 UTC-3",
   "asset": "CASH",
   "action": "FUND",
   "amount": {
@@ -1029,9 +1029,9 @@
   "fee": {
    "$numberDecimal": "0.00"
   },
-  "reason": "FUNDING — ARS converted to fund a Lemon Cash buy",
+  "reason": "FUNDING — LOCAL converted to fund a Lemon Cash buy",
   "relatedEvent": "TRD-0039",
-  "notes": "Lemon rule (operator 2026-10-16): Lemon buys are funded by converting ARS, sells settle into USDT. ARS 3,623.51 at U$1 = ARS 1,635.63 = U$ 2.215360 for the RGTI buy.",
+  "notes": "Lemon rule (operator 2026-10-16): Lemon buys are funded by converting LOCAL, sells settle into USDT. LOCAL 3,623.51 at U$1 = LOCAL 1,635.63 = U$ 2.215360 for the RGTI buy.",
   "cashFlow": {
    "$numberDecimal": "2.22"
   },
@@ -1046,7 +1046,7 @@
   "sourceTab": "Trades",
   "sourceRow": 34,
   "eventId": "STF-0009",
-  "executedAtText": "2026-10-16 11:12 ART",
+  "executedAtText": "2026-10-16 11:12 UTC-3",
   "asset": "CASH",
   "action": "FUND",
   "amount": {
@@ -1062,9 +1062,9 @@
   "fee": {
    "$numberDecimal": "0.00"
   },
-  "reason": "FUNDING — ARS converted to fund a Lemon Cash buy",
+  "reason": "FUNDING — LOCAL converted to fund a Lemon Cash buy",
   "relatedEvent": "TRD-0047",
-  "notes": "Same rule as STF-0008. ARS 3,623.51 at U$1 = ARS 1,635.64 = U$ 2.215347 for the INFQ buy.",
+  "notes": "Same rule as STF-0008. LOCAL 3,623.51 at U$1 = LOCAL 1,635.64 = U$ 2.215347 for the INFQ buy.",
   "cashFlow": {
    "$numberDecimal": "2.22"
   },
@@ -1079,7 +1079,7 @@
   "sourceTab": "Trades",
   "sourceRow": 35,
   "eventId": "TRD-0048",
-  "executedAtText": "2026-10-16 11:09 ART",
+  "executedAtText": "2026-10-16 11:09 UTC-3",
   "asset": "QUBT",
   "action": "BUY",
   "amount": {
@@ -1096,7 +1096,7 @@
    "$numberDecimal": "0.01"
   },
   "reason": "NEW — Quantum Computing Inc, pure quantum (photonic), local CEDEAR",
-  "notes": "Receipt (per Grok journal 2026-10-16-qubt-infq-cedear-quantum-expansion.md): bought 0.329949238 QUBT at U$ 6.70; PAID IN ARS: debited ARS 3,623.51, commission 0.5% ARS 18.12, rate U$1 = ARS 1,635.60, converted ARS 3,605.39 (= U$ 2.204323). Debited ≈ 2.215401, fee ≈ 0.011078. Transaction ID b5586dd0-49d6-47b7-a13f-e51ea413cba5. Funded by STF-0010. Separate lot, material anchor 2.204323. FORECAST: 6.65, range 6.40–7.00, target 2026-10-16 16:00 Halifax, PENDING.",
+  "notes": "Receipt (per Grok journal 2026-10-16-qubt-infq-cedear-quantum-expansion.md): bought 0.329949238 QUBT at U$ 6.70; PAID IN LOCAL: debited LOCAL 3,623.51, commission 0.5% LOCAL 18.12, rate U$1 = LOCAL 1,635.60, converted LOCAL 3,605.39 (= U$ 2.204323). Debited ≈ 2.215401, fee ≈ 0.011078. Transaction ID b5586dd0-49d6-47b7-a13f-e51ea413cba5. Funded by STF-0010. Separate lot, material anchor 2.204323. FORECAST: 6.65, range 6.40–7.00, target 2026-10-16 16:00 Halifax, PENDING.",
   "cashFlow": {
    "$numberDecimal": "-2.22"
   },
@@ -1111,7 +1111,7 @@
   "sourceTab": "Trades",
   "sourceRow": 36,
   "eventId": "STF-0010",
-  "executedAtText": "2026-10-16 11:09 ART",
+  "executedAtText": "2026-10-16 11:09 UTC-3",
   "asset": "CASH",
   "action": "FUND",
   "amount": {
@@ -1127,9 +1127,9 @@
   "fee": {
    "$numberDecimal": "0.00"
   },
-  "reason": "FUNDING — ARS converted to fund a Lemon Cash buy",
+  "reason": "FUNDING — LOCAL converted to fund a Lemon Cash buy",
   "relatedEvent": "TRD-0048",
-  "notes": "Lemon rule: ARS 3,623.51 at U$1 = ARS 1,635.60 = U$ 2.215401 for the QUBT buy.",
+  "notes": "Lemon rule: LOCAL 3,623.51 at U$1 = LOCAL 1,635.60 = U$ 2.215401 for the QUBT buy.",
   "cashFlow": {
    "$numberDecimal": "2.22"
   },
@@ -1144,7 +1144,7 @@
   "sourceTab": "Trades",
   "sourceRow": 37,
   "eventId": "STR-0012",
-  "executedAtText": "2026-10-16 14:38 ART (legacy recon before sale)",
+  "executedAtText": "2026-10-16 14:38 UTC-3 (legacy recon before sale)",
   "asset": "AAPL",
   "action": "BUY",
   "amount": {
@@ -1176,7 +1176,7 @@
   "sourceTab": "Trades",
   "sourceRow": 38,
   "eventId": "TRD-0053",
-  "executedAtText": "2026-10-16 14:38 ART",
+  "executedAtText": "2026-10-16 14:38 UTC-3",
   "asset": "AAPL",
   "action": "SELL",
   "amount": {
@@ -1194,7 +1194,7 @@
   },
   "reason": "FULL EXIT — dilution decision (not a harvest)",
   "relatedEvent": "MIG-0001 + STR-0012",
-  "notes": "App screenshot: Venta de Apple, 0.373747113 AAPL at U$ 342.64; converted 128.01 USDt; commission 0.5% = 0.64 USDt; received 127.37 USDt; Completo; Transaction ID 1c806b34-7d9b-4727-a02b-57f00c594c88. Lemon settles in USDt (no USDC). Lemon USDt wallet now U$ 127.57 = 127.37 + 0.20 from the earlier AAPL harvest TRD-0034 — ties out. Experiment lot (0.044467 sh, cost 14.32) exits at ~15.16 net → a gain; legacy part is new capital. Plan: Lemon USDt funds Lemon trading without ARS conversion; remainder goes to the November budget. RE-ENTRY: AAPL is a priority candidate next month.",
+  "notes": "App screenshot: Venta de Apple, 0.373747113 AAPL at U$ 342.64; converted 128.01 USDt; commission 0.5% = 0.64 USDt; received 127.37 USDt; Completo; Transaction ID 1c806b34-7d9b-4727-a02b-57f00c594c88. Lemon settles in USDt (no USDC). Lemon USDt wallet now U$ 127.57 = 127.37 + 0.20 from the earlier AAPL harvest TRD-0034 — ties out. Experiment lot (0.044467 sh, cost 14.32) exits at ~15.16 net → a gain; legacy part is new capital. Plan: Lemon USDt funds Lemon trading without LOCAL conversion; remainder goes to the November budget. RE-ENTRY: AAPL is a priority candidate next month.",
   "cashFlow": {
    "$numberDecimal": "127.37"
   },
@@ -1209,7 +1209,7 @@
   "sourceTab": "Trades",
   "sourceRow": 39,
   "eventId": "TRD-0054",
-  "executedAtText": "2026-10-16 14:50 ART",
+  "executedAtText": "2026-10-16 14:50 UTC-3",
   "asset": "BLK",
   "action": "SELL",
   "amount": {
@@ -1242,7 +1242,7 @@
   "sourceTab": "Trades",
   "sourceRow": 40,
   "eventId": "TRD-0055",
-  "executedAtText": "2026-10-19 14:21 ART",
+  "executedAtText": "2026-10-19 14:21 UTC-3",
   "asset": "IONQ",
   "action": "BUY",
   "amount": {
@@ -1260,7 +1260,7 @@
   },
   "reason": "INVESTMENT, Tier A (8 units) — catch-up batch 2026-10-19 (quantum basket; ~27% below Binance IONQ cost)",
   "relatedEvent": "STT-0033",
-  "notes": "App screenshot: Compra de IonQ, Inc. (IONQ), 19 octubre 2026 14:21 hs, Completo. PAID IN USDt (Lemon USDt pot from the 16 Oct AAPL/BLK exits, no ARS conversion): debited 6.00 USDt; commission 0.5% = 0.03; converted 5.97; price U$ 30.96; received 0.192841914 IONQ. Transaction ID eae9275e-4bf0-4f86-8132-ca7a9ece1f3a. Lemon USDt 132.50 → 126.50 expected. New lot, material anchor 5.97 (6.00 counts against checkpoint budget). Separate from Binance IONQ (STT-0033). FORECAST: 31.2, range 29–33, target 2026-10-20 16:00 Halifax, PENDING.",
+  "notes": "App screenshot: Compra de IonQ, Inc. (IONQ), 19 octubre 2026 14:21 hs, Completo. PAID IN USDt (Lemon USDt pot from the 16 Oct AAPL/BLK exits, no LOCAL conversion): debited 6.00 USDt; commission 0.5% = 0.03; converted 5.97; price U$ 30.96; received 0.192841914 IONQ. Transaction ID eae9275e-4bf0-4f86-8132-ca7a9ece1f3a. Lemon USDt 132.50 → 126.50 expected. New lot, material anchor 5.97 (6.00 counts against checkpoint budget). Separate from Binance IONQ (STT-0033). FORECAST: 31.2, range 29–33, target 2026-10-20 16:00 Halifax, PENDING.",
   "cashFlow": {
    "$numberDecimal": "-6.00"
   },
@@ -1276,7 +1276,7 @@
   "sourceTab": "Trades",
   "sourceRow": 41,
   "eventId": "TRD-0061",
-  "executedAtText": "2026-10-21 11:47 ART",
+  "executedAtText": "2026-10-21 11:47 UTC-3",
   "asset": "INFQ",
   "action": "BUY",
   "amount": {
@@ -1294,7 +1294,7 @@
   },
   "reason": "ADD — INFQ Lot 2, operator conviction buy (fear of missing Infleqtion near its 52-week low); round ~U$10",
   "relatedEvent": "TRD-0047",
-  "notes": "App screenshot: Compra de Infleqtion Inc (INFQ), 21 octubre 2026 11:47 hs, Completo. PAID IN ARS: debited ARS 16,600.00; commission 0.5% ARS 83.00; rate U$1 = ARS 1,650.13; converted ARS 16,517.00 (= U$ 10.009514); price U$ 9.02; received 1.110002217 INFQ. Debited ≈ 10.059813, fee ≈ 0.050299. Transaction ID 987da3b3-285e-4827-86a5-be590b9b4c66. Funded by STF-0011. Separate lot, material anchor 10.009514. Units × displayed price = 10.0122 vs converted 10.0095 — displayed price is rounded (implied ≈ 9.0175); receipt amounts kept as truth. Counts against checkpoint budget: clears the backlog (~1.85) plus CP61–CP62 (21 Oct 16:00, 22:00) and prepays ~3.71 (≈1.6 slots) of 22 Oct. FORECAST: 9.05, range 8.70–9.40, target 2026-10-21 16:00 Halifax, PENDING. ‖ CORRECTION 2026-10-24 (Claude, documented): the slot claim above is WRONG. Backlog before this buy was 16.08 (0.33 after CP53 + CP54–CP60 × 2.25), not ~1.85; Binance USDC 233.89385027 (unchanged since CRF-NOV-0001) proves no other buys. This 10.06 covers CP54–CP57 and ≈0.73 of CP58; 6.02 still owed after CP60. Logged in Slots tab row for slot 60.",
+  "notes": "App screenshot: Compra de Infleqtion Inc (INFQ), 21 octubre 2026 11:47 hs, Completo. PAID IN LOCAL: debited LOCAL 16,600.00; commission 0.5% LOCAL 83.00; rate U$1 = LOCAL 1,650.13; converted LOCAL 16,517.00 (= U$ 10.009514); price U$ 9.02; received 1.110002217 INFQ. Debited ≈ 10.059813, fee ≈ 0.050299. Transaction ID 987da3b3-285e-4827-86a5-be590b9b4c66. Funded by STF-0011. Separate lot, material anchor 10.009514. Units × displayed price = 10.0122 vs converted 10.0095 — displayed price is rounded (implied ≈ 9.0175); receipt amounts kept as truth. Counts against checkpoint budget: clears the backlog (~1.85) plus CP61–CP62 (21 Oct 16:00, 22:00) and prepays ~3.71 (≈1.6 slots) of 22 Oct. FORECAST: 9.05, range 8.70–9.40, target 2026-10-21 16:00 Halifax, PENDING. ‖ CORRECTION 2026-10-24 (Claude, documented): the slot claim above is WRONG. Backlog before this buy was 16.08 (0.33 after CP53 + CP54–CP60 × 2.25), not ~1.85; Binance USDC 233.89385027 (unchanged since CRF-NOV-0001) proves no other buys. This 10.06 covers CP54–CP57 and ≈0.73 of CP58; 6.02 still owed after CP60. Logged in Slots tab row for slot 60.",
   "cashFlow": {
    "$numberDecimal": "-10.06"
   },
@@ -1310,7 +1310,7 @@
   "sourceTab": "Trades",
   "sourceRow": 42,
   "eventId": "STF-0011",
-  "executedAtText": "2026-10-21 11:47 ART",
+  "executedAtText": "2026-10-21 11:47 UTC-3",
   "asset": "CASH",
   "action": "FUND",
   "amount": {
@@ -1326,9 +1326,9 @@
   "fee": {
    "$numberDecimal": "0.00"
   },
-  "reason": "FUNDING — ARS converted to fund a Lemon Cash buy",
+  "reason": "FUNDING — LOCAL converted to fund a Lemon Cash buy",
   "relatedEvent": "TRD-0061",
-  "notes": "Lemon rule: ARS 16,600.00 at U$1 = ARS 1,650.13 = U$ 10.059813 for the INFQ Lot 2 buy.",
+  "notes": "Lemon rule: LOCAL 16,600.00 at U$1 = LOCAL 1,650.13 = U$ 10.059813 for the INFQ Lot 2 buy.",
   "cashFlow": {
    "$numberDecimal": "10.06"
   },
@@ -1343,7 +1343,7 @@
   "sourceTab": "Trades",
   "sourceRow": 43,
   "eventId": "TRD-0062",
-  "executedAtText": "2026-10-24 14:27 ART (SCHEDULED, fills at Monday 26 Oct open)",
+  "executedAtText": "2026-10-24 14:27 UTC-3 (SCHEDULED, fills at Monday 26 Oct open)",
   "asset": "OKLO",
   "action": "BUY",
   "amount": {
@@ -1377,7 +1377,7 @@
   "sourceTab": "Trades",
   "sourceRow": 44,
   "eventId": "TRD-0069",
-  "executedAtText": "2026-10-30 15:09 ART",
+  "executedAtText": "2026-10-30 15:09 UTC-3",
   "asset": "FLKR",
   "action": "BUY",
   "amount": {
@@ -1395,7 +1395,7 @@
   },
   "reason": "INVESTMENT — slot 96, Korea-open pick from the #trading poll (FLKR picked by Grok and ChatGPT as the only Korea-equity ETF; diversifies away from the quantum names)",
   "relatedEvent": "TRD-0047",
-  "notes": "Booked 2026-10-30 by Claude from the Lemon receipt posted in Slack #trading (15:20 Halifax). App screenshot: Compra de Franklin FTSE South Korea ETF (FLKR), 30 octubre 2026 15:09 hs, Completa, Mercado. PAID IN USDt (Lemon pot, no ARS conversion): debited 6.00 USDt; commission 0.5% = 0.03; invested 5.97; precio promedio U$ 50.02; received 0.119361804 FLKR. Transaction ID c9fb8d27-eb3d-594e-a52c-6466781e1070. All-in cost ≈ 50.267/sh. Lemon position screen after the buy: U$ 19.42, −U$ 2.82 (−12.68%). New lot, material anchor 5.97 (6.00 counts against checkpoint budget = 8 units of 0.75). Same slot as STT-0068 (IONQ, Binance).",
+  "notes": "Booked 2026-10-30 by Claude from the Lemon receipt posted in Slack #trading (15:20 Halifax). App screenshot: Compra de Franklin FTSE South Korea ETF (FLKR), 30 octubre 2026 15:09 hs, Completa, Mercado. PAID IN USDt (Lemon pot, no LOCAL conversion): debited 6.00 USDt; commission 0.5% = 0.03; invested 5.97; precio promedio U$ 50.02; received 0.119361804 FLKR. Transaction ID c9fb8d27-eb3d-594e-a52c-6466781e1070. All-in cost ≈ 50.267/sh. Lemon position screen after the buy: U$ 19.42, −U$ 2.82 (−12.68%). New lot, material anchor 5.97 (6.00 counts against checkpoint budget = 8 units of 0.75). Same slot as STT-0068 (IONQ, Binance).",
   "cashFlow": {
    "$numberDecimal": "-6.00"
   },
@@ -1411,7 +1411,7 @@
   "sourceTab": "Trades",
   "sourceRow": 45,
   "eventId": "TRD-0070",
-  "executedAtText": "2026-10-30 16:46 ART",
+  "executedAtText": "2026-10-30 16:46 UTC-3",
   "asset": "ALB",
   "action": "BUY",
   "amount": {
@@ -1428,7 +1428,7 @@
    "$numberDecimal": "0.12"
   },
   "reason": "INVESTMENT — slot 97, last stock move before US close; plan leg DOT out → ALB in (DECISIONS/strategy/2026-10-24-exits-mdb-dot-entries-paxg-alb.md), new player per that plan",
-  "notes": "Booked 2026-10-30 by Claude from the Lemon receipt posted in Slack #trading (16:49 Halifax). App screenshot: Compra de Albemarle Corporation (ALB), 30 octubre 2026 16:46 hs, Completa, Mercado. PAID IN USDt (Lemon pot, no ARS conversion): debited 24.00 USDt; commission 0.5% = 0.12; invested 23.88; precio promedio U$ 90.37; received 0.264480003 ALB. Transaction ID d766f826-2767-5724-a57a-181afbb7ed93. All-in cost ≈ 90.745/sh. Lemon position screen after the buy: U$ 23.85, −U$ 0.05 (−0.23%). New lot, material anchor 23.88 (24.00 counts against checkpoint budget = 32 units of 0.75). ALB Q3 earnings Wed 4 Nov after close. Positions tab has no ALB row yet.",
+  "notes": "Booked 2026-10-30 by Claude from the Lemon receipt posted in Slack #trading (16:49 Halifax). App screenshot: Compra de Albemarle Corporation (ALB), 30 octubre 2026 16:46 hs, Completa, Mercado. PAID IN USDt (Lemon pot, no LOCAL conversion): debited 24.00 USDt; commission 0.5% = 0.12; invested 23.88; precio promedio U$ 90.37; received 0.264480003 ALB. Transaction ID d766f826-2767-5724-a57a-181afbb7ed93. All-in cost ≈ 90.745/sh. Lemon position screen after the buy: U$ 23.85, −U$ 0.05 (−0.23%). New lot, material anchor 23.88 (24.00 counts against checkpoint budget = 32 units of 0.75). ALB Q3 earnings Wed 4 Nov after close. Positions tab has no ALB row yet.",
   "cashFlow": {
    "$numberDecimal": "-24.00"
   },
@@ -3171,7 +3171,7 @@
   "sourceTab": "Trades-October",
   "sourceRow": 45,
   "eventId": "STT-0060",
-  "executedAtText": "2026-10-20 12:36 ART",
+  "executedAtText": "2026-10-20 12:36 UTC-3",
   "asset": "CVX",
   "action": "SELL",
   "quoteAsset": "USDT",
@@ -3689,7 +3689,7 @@
   "sourceTab": "Trades-October",
   "sourceRow": 58,
   "eventId": "STT-0073",
-  "executedAtText": "2026-10-31 21:07 ART scheduled; activates Mon 2026-11-02 06:00 pre-market, expires Mon 22:00 (Lemon)",
+  "executedAtText": "2026-10-31 21:07 UTC-3 scheduled; activates Mon 2026-11-02 06:00 pre-market, expires Mon 22:00 (Lemon)",
   "asset": "CVX",
   "action": "SELL",
   "quoteAsset": "USDT",
@@ -3729,7 +3729,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 2,
   "eventId": "CRF-0001",
-  "executedAtText": "2026-09-09 17:33 ART",
+  "executedAtText": "2026-09-09 17:33 UTC-3",
   "asset": "USDC",
   "action": "FUND",
   "quoteAsset": "BNB",
@@ -3764,7 +3764,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 3,
   "eventId": "CRT-0001",
-  "executedAtText": "2026-09-09 17:36 ART",
+  "executedAtText": "2026-09-09 17:36 UTC-3",
   "asset": "ETH",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -3800,7 +3800,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 4,
   "eventId": "CRT-0002",
-  "executedAtText": "2026-09-09 17:47 ART",
+  "executedAtText": "2026-09-09 17:47 UTC-3",
   "asset": "LINK",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -3836,7 +3836,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 5,
   "eventId": "CRT-0003",
-  "executedAtText": "2026-09-09 18:12:03 ART",
+  "executedAtText": "2026-09-09 18:12:03 UTC-3",
   "asset": "AAVE",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -3873,7 +3873,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 6,
   "eventId": "CRT-0004",
-  "executedAtText": "2026-09-09 18:12:32 ART",
+  "executedAtText": "2026-09-09 18:12:32 UTC-3",
   "asset": "AAVE",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -3910,7 +3910,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 7,
   "eventId": "CRT-0005",
-  "executedAtText": "2026-09-09 19:53 ART",
+  "executedAtText": "2026-09-09 19:53 UTC-3",
   "asset": "IMX",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -3942,7 +3942,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 8,
   "eventId": "CFX-0001",
-  "executedAtText": "2026-09-09 20:22 ART",
+  "executedAtText": "2026-09-09 20:22 UTC-3",
   "asset": "USDT",
   "action": "FX",
   "quoteAsset": "USDC",
@@ -3979,7 +3979,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 9,
   "eventId": "CRT-0006",
-  "executedAtText": "2026-09-09 20:24:14 ART",
+  "executedAtText": "2026-09-09 20:24:14 UTC-3",
   "asset": "RONIN",
   "action": "BUY",
   "quoteAsset": "USDT",
@@ -4016,7 +4016,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 10,
   "eventId": "CRT-0007",
-  "executedAtText": "2026-09-10 18:11:31 ART",
+  "executedAtText": "2026-09-10 18:11:31 UTC-3",
   "asset": "TAO",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4052,7 +4052,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 11,
   "eventId": "CRT-0008",
-  "executedAtText": "2026-09-10 18:47:11 ART",
+  "executedAtText": "2026-09-10 18:47:11 UTC-3",
   "asset": "PUMP",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4088,7 +4088,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 12,
   "eventId": "CRT-0009",
-  "executedAtText": "2026-09-10 19:32:07 ART",
+  "executedAtText": "2026-09-10 19:32:07 UTC-3",
   "asset": "ZEC",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4124,7 +4124,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 13,
   "eventId": "CRT-0010",
-  "executedAtText": "2026-09-13 18:36:28 ART",
+  "executedAtText": "2026-09-13 18:36:28 UTC-3",
   "asset": "BTC",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4160,7 +4160,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 14,
   "eventId": "CRT-0011",
-  "executedAtText": "2026-09-13 18:47:06 ART",
+  "executedAtText": "2026-09-13 18:47:06 UTC-3",
   "asset": "SOL",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4196,7 +4196,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 15,
   "eventId": "CRF-0002",
-  "executedAtText": "2026-09-13 19:18 ART",
+  "executedAtText": "2026-09-13 19:18 UTC-3",
   "asset": "USDC",
   "action": "FUND",
   "quoteAsset": "BNB",
@@ -4232,7 +4232,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 16,
   "eventId": "CRT-0012",
-  "executedAtText": "2026-09-13 19:45:09 ART",
+  "executedAtText": "2026-09-13 19:45:09 UTC-3",
   "asset": "TAO",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4250,7 +4250,7 @@
    "$numberDecimal": "0"
   },
   "method": "Binance Convert",
-  "notes": "Binance Convert history: Successful. Converted 2 USDC to 0.00860441 TAO at displayed rate 1 TAO = 232.439 USDC on 2026-09-13 19:45:09 ART. Transaction fee shown as 0 TAO. No transaction ID visible in the web history.",
+  "notes": "Binance Convert history: Successful. Converted 2 USDC to 0.00860441 TAO at displayed rate 1 TAO = 232.439 USDC on 2026-09-13 19:45:09 UTC-3. Transaction fee shown as 0 TAO. No transaction ID visible in the web history.",
   "cashFlow": {
    "$numberDecimal": "-2"
   },
@@ -4268,7 +4268,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 17,
   "eventId": "CRT-0013",
-  "executedAtText": "2026-09-13 20:10 ART",
+  "executedAtText": "2026-09-13 20:10 UTC-3",
   "asset": "LINK",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4304,7 +4304,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 18,
   "eventId": "CRT-0014",
-  "executedAtText": "2026-09-13 ~20:30 ART",
+  "executedAtText": "2026-09-13 ~20:30 UTC-3",
   "asset": "IMX",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4322,7 +4322,7 @@
    "$numberDecimal": "0"
   },
   "method": "Binance Convert",
-  "notes": "Successful Binance Convert. 2 USDC to 16.36706721 IMX at displayed rate 1 IMX = 0.122197 USDC. Fee shown as 0 IMX. Exact Binance timestamp was not visible on the receipt; execution time recorded approximately from the live 20:30 ART checkpoint.",
+  "notes": "Successful Binance Convert. 2 USDC to 16.36706721 IMX at displayed rate 1 IMX = 0.122197 USDC. Fee shown as 0 IMX. Exact Binance timestamp was not visible on the receipt; execution time recorded approximately from the live 20:30 UTC-3 checkpoint.",
   "cashFlow": {
    "$numberDecimal": "-2"
   },
@@ -4340,7 +4340,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 19,
   "eventId": "CRT-0015",
-  "executedAtText": "2026-09-13 21:07 ART",
+  "executedAtText": "2026-09-13 21:07 UTC-3",
   "asset": "SUI",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4358,7 +4358,7 @@
    "$numberDecimal": "0"
   },
   "method": "Binance Convert",
-  "notes": "Successful Binance Convert. First SUI buy in the experiment: 2 USDC to 2.83114124 SUI at displayed rate 1 SUI = 0.706429 USDC. Fee shown as 0 SUI. User supplied exact timestamp 21:07 GMT-3 / ART. No transaction ID visible on the completion receipt.",
+  "notes": "Successful Binance Convert. First SUI buy in the experiment: 2 USDC to 2.83114124 SUI at displayed rate 1 SUI = 0.706429 USDC. Fee shown as 0 SUI. User supplied exact timestamp 21:07 GMT-3 / UTC-3. No transaction ID visible on the completion receipt.",
   "cashFlow": {
    "$numberDecimal": "-2"
   },
@@ -4376,7 +4376,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 20,
   "eventId": "CRT-0016",
-  "executedAtText": "2026-09-13 21:37:33 ART",
+  "executedAtText": "2026-09-13 21:37:33 UTC-3",
   "asset": "NEAR",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4394,7 +4394,7 @@
    "$numberDecimal": "0"
   },
   "method": "Binance Convert",
-  "notes": "Successful Binance Convert. First NEAR buy in the experiment: 2 USDC to 0.86227179 NEAR at displayed rate 1 NEAR = 2.31945 USDC. Fee shown as 0 NEAR. Timestamp taken from the user's live confirmation at 21:37:33 GMT-3 / ART. No transaction ID visible on the completion receipt.",
+  "notes": "Successful Binance Convert. First NEAR buy in the experiment: 2 USDC to 0.86227179 NEAR at displayed rate 1 NEAR = 2.31945 USDC. Fee shown as 0 NEAR. Timestamp taken from the user's live confirmation at 21:37:33 GMT-3 / UTC-3. No transaction ID visible on the completion receipt.",
   "cashFlow": {
    "$numberDecimal": "-2"
   },
@@ -4412,7 +4412,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 21,
   "eventId": "CRT-0017",
-  "executedAtText": "2026-09-13 22:00 ART",
+  "executedAtText": "2026-09-13 22:00 UTC-3",
   "asset": "TAO",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4430,7 +4430,7 @@
    "$numberDecimal": "0"
   },
   "method": "Binance Convert",
-  "notes": "Successful Binance Convert. TAO reinvestment: 2 USDC to 0.00857908 TAO at displayed rate 1 TAO = 233.125 USDC. Fee shown as 0 TAO. Receipt treated as effective 22:00 ART per the live checkpoint. No transaction ID visible on the completion receipt.",
+  "notes": "Successful Binance Convert. TAO reinvestment: 2 USDC to 0.00857908 TAO at displayed rate 1 TAO = 233.125 USDC. Fee shown as 0 TAO. Receipt treated as effective 22:00 UTC-3 per the live checkpoint. No transaction ID visible on the completion receipt.",
   "cashFlow": {
    "$numberDecimal": "-2"
   },
@@ -4448,7 +4448,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 22,
   "eventId": "CRT-0018",
-  "executedAtText": "2026-09-13 ~22:36 ART",
+  "executedAtText": "2026-09-13 ~22:36 UTC-3",
   "asset": "SUI",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4466,7 +4466,7 @@
    "$numberDecimal": "0"
   },
   "method": "Binance Convert",
-  "notes": "Successful Binance Convert. SUI reinvestment: 2 USDC to 2.83435046 SUI at displayed rate 1 SUI = 0.705629 USDC. Fee shown as 0 SUI. Exact receipt timestamp was not displayed; booked approximately from the live confirmation during the 22:30 ART checkpoint and the immediately following Binance panel around 22:36.",
+  "notes": "Successful Binance Convert. SUI reinvestment: 2 USDC to 2.83435046 SUI at displayed rate 1 SUI = 0.705629 USDC. Fee shown as 0 SUI. Exact receipt timestamp was not displayed; booked approximately from the live confirmation during the 22:30 UTC-3 checkpoint and the immediately following Binance panel around 22:36.",
   "cashFlow": {
    "$numberDecimal": "-2"
   },
@@ -4484,7 +4484,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 23,
   "eventId": "CRT-0019",
-  "executedAtText": "2026-09-13 ~23:00 ART",
+  "executedAtText": "2026-09-13 ~23:00 UTC-3",
   "asset": "BTC",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4502,7 +4502,7 @@
    "$numberDecimal": "0"
   },
   "method": "Binance Convert",
-  "notes": "Successful Binance Convert. BTC reinvestment: 2 USDC to 0.0000258 BTC at displayed rate 1 BTC = 77,510.6 USDC. Fee shown as 0 BTC. Exact receipt timestamp was not displayed; booked approximately from the live 23:00 ART checkpoint.",
+  "notes": "Successful Binance Convert. BTC reinvestment: 2 USDC to 0.0000258 BTC at displayed rate 1 BTC = 77,510.6 USDC. Fee shown as 0 BTC. Exact receipt timestamp was not displayed; booked approximately from the live 23:00 UTC-3 checkpoint.",
   "cashFlow": {
    "$numberDecimal": "-2"
   },
@@ -4520,7 +4520,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 24,
   "eventId": "CRT-0020",
-  "executedAtText": "2026-09-13 23:42 ART",
+  "executedAtText": "2026-09-13 23:42 UTC-3",
   "asset": "ZEC",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4538,7 +4538,7 @@
    "$numberDecimal": "0"
   },
   "method": "Binance Convert",
-  "notes": "Successful Binance Convert. ZEC reinvestment: 2 USDC to 0.00181509 ZEC at displayed rate 1 ZEC = 1,101.87 USDC. Fee shown as 0 ZEC. Timestamp booked from the live confirmation at approximately 23:42 ART. Preview had refreshed from 1,098.81 to the final executed 1,101.87 rate.",
+  "notes": "Successful Binance Convert. ZEC reinvestment: 2 USDC to 0.00181509 ZEC at displayed rate 1 ZEC = 1,101.87 USDC. Fee shown as 0 ZEC. Timestamp booked from the live confirmation at approximately 23:42 UTC-3. Preview had refreshed from 1,098.81 to the final executed 1,101.87 rate.",
   "cashFlow": {
    "$numberDecimal": "-2"
   },
@@ -4556,7 +4556,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 25,
   "eventId": "CRT-0021",
-  "executedAtText": "2026-09-14 · 00:00 checkpoint ART",
+  "executedAtText": "2026-09-14 · 00:00 checkpoint UTC-3",
   "asset": "ETH",
   "action": "SELL",
   "quoteAsset": "USDC",
@@ -4593,7 +4593,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 26,
   "eventId": "CRT-0022",
-  "executedAtText": "2026-09-14 · 00:00 checkpoint ART",
+  "executedAtText": "2026-09-14 · 00:00 checkpoint UTC-3",
   "asset": "SLP",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4629,7 +4629,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 27,
   "eventId": "CRT-0023",
-  "executedAtText": "2026-09-14 · 02:00 checkpoint ART",
+  "executedAtText": "2026-09-14 · 02:00 checkpoint UTC-3",
   "asset": "GALA",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4665,7 +4665,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 28,
   "eventId": "CRT-0024",
-  "executedAtText": "2026-09-14 · 08:00 checkpoint ART",
+  "executedAtText": "2026-09-14 · 08:00 checkpoint UTC-3",
   "asset": "RONIN",
   "action": "SELL",
   "quoteAsset": "USDC",
@@ -4702,7 +4702,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 29,
   "eventId": "CRT-0025",
-  "executedAtText": "2026-09-14 08:15 ART",
+  "executedAtText": "2026-09-14 08:15 UTC-3",
   "asset": "ILV",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4720,7 +4720,7 @@
    "$numberDecimal": "0"
   },
   "method": "Binance Convert",
-  "notes": "Successful Binance Convert during the 08:00 checkpoint. First ILV buy in the experiment: 0.50 USDC → 0.14263682 ILV at displayed rate 1 ILV = 3.50541 USDC; displayed fee 0 ILV. Illuvium is the application/game layer complement to existing Immutable (IMX) infrastructure exposure. Timestamp taken from the live confirmation at approximately 08:15 ART.",
+  "notes": "Successful Binance Convert during the 08:00 checkpoint. First ILV buy in the experiment: 0.50 USDC → 0.14263682 ILV at displayed rate 1 ILV = 3.50541 USDC; displayed fee 0 ILV. Illuvium is the application/game layer complement to existing Immutable (IMX) infrastructure exposure. Timestamp taken from the live confirmation at approximately 08:15 UTC-3.",
   "cashFlow": {
    "$numberDecimal": "-0.5"
   },
@@ -4738,7 +4738,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 30,
   "eventId": "CRF-0003",
-  "executedAtText": "2026-09-14 10:16:57 ART",
+  "executedAtText": "2026-09-14 10:16:57 UTC-3",
   "asset": "USDC",
   "action": "FUND",
   "quoteAsset": "USDC",
@@ -4774,7 +4774,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 31,
   "eventId": "CRT-0026",
-  "executedAtText": "2026-09-14 · 10:15 checkpoint ART",
+  "executedAtText": "2026-09-14 · 10:15 checkpoint UTC-3",
   "asset": "RONIN",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4810,7 +4810,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 32,
   "eventId": "CRP-0001",
-  "executedAtText": "2026-09-14 · end-of-day reconciliation ART",
+  "executedAtText": "2026-09-14 · end-of-day reconciliation UTC-3",
   "asset": "CASH",
   "action": "PENALTY",
   "quoteAsset": "USDC",
@@ -4846,7 +4846,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 33,
   "eventId": "CRT-0027",
-  "executedAtText": "2026-09-16 05:43 ART",
+  "executedAtText": "2026-09-16 05:43 UTC-3",
   "asset": "BTC",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4882,7 +4882,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 34,
   "eventId": "CRT-0028",
-  "executedAtText": "2026-09-16 05:44 ART",
+  "executedAtText": "2026-09-16 05:44 UTC-3",
   "asset": "SOL",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -4918,7 +4918,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 35,
   "eventId": "CRT-0029",
-  "executedAtText": "2026-09-16 08:01 ART",
+  "executedAtText": "2026-09-16 08:01 UTC-3",
   "asset": "RONIN",
   "action": "SELL",
   "quoteAsset": "USDC",
@@ -4955,7 +4955,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 36,
   "eventId": "CRT-0030",
-  "executedAtText": "2026-09-18 ~05:30 ART",
+  "executedAtText": "2026-09-18 ~05:30 UTC-3",
   "asset": "BTC",
   "action": "SELL",
   "quoteAsset": "USDC",
@@ -4974,7 +4974,7 @@
   },
   "method": "Binance Instant",
   "relatedEvent": "CRT-0010 / BTC @ 77359.70",
-  "notes": "BTC harvest executed during 2026-09-18 network-crisis checkpoint. Receipt shows Successful 0.00000085 BTC → 0.065364 USDC; displayed rate 1 USDC = 0.0000129027 BTC; transaction fees 0 USDC; Payment Method: Spot Wallet + Funding wallet. Exact Binance timestamp is not visible in the receipt, so booked at ~05:30 ART from live confirmation. BTC quantity is displayed to 8 decimals, so cash received is authoritative for wallet flow. Material anchor for BTC @ 77359.70 remains immutable.",
+  "notes": "BTC harvest executed during 2026-09-18 network-crisis checkpoint. Receipt shows Successful 0.00000085 BTC → 0.065364 USDC; displayed rate 1 USDC = 0.0000129027 BTC; transaction fees 0 USDC; Payment Method: Spot Wallet + Funding wallet. Exact Binance timestamp is not visible in the receipt, so booked at ~05:30 UTC-3 from live confirmation. BTC quantity is displayed to 8 decimals, so cash received is authoritative for wallet flow. Material anchor for BTC @ 77359.70 remains immutable.",
   "cashFlow": {
    "$numberDecimal": "0.065364"
   },
@@ -4992,7 +4992,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 37,
   "eventId": "CRT-0031",
-  "executedAtText": "2026-09-18 ~05:30 ART",
+  "executedAtText": "2026-09-18 ~05:30 UTC-3",
   "asset": "BTC",
   "action": "SELL",
   "quoteAsset": "USDC",
@@ -5011,7 +5011,7 @@
   },
   "method": "Binance Instant",
   "relatedEvent": "CRT-0027 / BTC @ 75973.70",
-  "notes": "BTC harvest executed during 2026-09-18 network-crisis checkpoint. Receipt shows Successful 0.00000164 BTC → 0.12688856 USDC; displayed rate 1 USDC = 0.0000128975 BTC; transaction fees 0 USDC; Payment Method: Spot Wallet + Funding wallet. Exact Binance timestamp is not visible in the receipt, so booked at ~05:30 ART from live confirmation. BTC quantity is displayed to 8 decimals, so cash received is authoritative for wallet flow. Material anchor for BTC @ 75973.70 remains immutable.",
+  "notes": "BTC harvest executed during 2026-09-18 network-crisis checkpoint. Receipt shows Successful 0.00000164 BTC → 0.12688856 USDC; displayed rate 1 USDC = 0.0000128975 BTC; transaction fees 0 USDC; Payment Method: Spot Wallet + Funding wallet. Exact Binance timestamp is not visible in the receipt, so booked at ~05:30 UTC-3 from live confirmation. BTC quantity is displayed to 8 decimals, so cash received is authoritative for wallet flow. Material anchor for BTC @ 75973.70 remains immutable.",
   "cashFlow": {
    "$numberDecimal": "0.12688856"
   },
@@ -5029,7 +5029,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 38,
   "eventId": "CRT-0032",
-  "executedAtText": "2026-09-19 ~06:20 ART",
+  "executedAtText": "2026-09-19 ~06:20 UTC-3",
   "asset": "ZEC",
   "action": "SELL",
   "quoteAsset": "USDC",
@@ -5066,7 +5066,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 39,
   "eventId": "CRT-0033",
-  "executedAtText": "2026-09-19 ~06:20 ART",
+  "executedAtText": "2026-09-19 ~06:20 UTC-3",
   "asset": "NEAR",
   "action": "CORRECTION",
   "quoteAsset": "USDC",
@@ -5103,7 +5103,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 40,
   "eventId": "CORR-0034",
-  "executedAtText": "2026-09-19 06:50:00 ART",
+  "executedAtText": "2026-09-19 06:50:00 UTC-3",
   "asset": "SOL",
   "action": "CORRECTION",
   "quoteAsset": "USDC",
@@ -5121,7 +5121,7 @@
    "$numberDecimal": "0"
   },
   "method": "Binance Instant",
-  "notes": "Historical bookkeeping restoration after row overwrite. Values recovered from Binance Convert History receipt: SOL→USDC Instant on Spot, 0.008875 SOL → 0.98930592 USDC at 1 SOL = 111.471 USDC; settlement 2026-09-19 06:50:09 ART; status Successful; displayed fee 0.",
+  "notes": "Historical bookkeeping restoration after row overwrite. Values recovered from Binance Convert History receipt: SOL→USDC Instant on Spot, 0.008875 SOL → 0.98930592 USDC at 1 SOL = 111.471 USDC; settlement 2026-09-19 06:50:09 UTC-3; status Successful; displayed fee 0.",
   "venue": "Binance",
   "usdcWalletFlow": {
    "$numberDecimal": "0.98930592"
@@ -5136,7 +5136,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 41,
   "eventId": "CRT-0035",
-  "executedAtText": "2026-09-19 ~06:20 ART",
+  "executedAtText": "2026-09-19 ~06:20 UTC-3",
   "asset": "ZEC",
   "action": "SELL",
   "quoteAsset": "USDC",
@@ -5173,7 +5173,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 42,
   "eventId": "CRT-0036",
-  "executedAtText": "2026-09-19 ~06:20 ART",
+  "executedAtText": "2026-09-19 ~06:20 UTC-3",
   "asset": "LINK",
   "action": "SELL",
   "quoteAsset": "USDC",
@@ -5210,7 +5210,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 43,
   "eventId": "CRT-0037",
-  "executedAtText": "2026-09-21 02:27 ART",
+  "executedAtText": "2026-09-21 02:27 UTC-3",
   "asset": "TAO",
   "action": "SELL",
   "quoteAsset": "USDC",
@@ -5247,7 +5247,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 44,
   "eventId": "CRT-0038",
-  "executedAtText": "2026-09-21 02:30 ART",
+  "executedAtText": "2026-09-21 02:30 UTC-3",
   "asset": "SOL",
   "action": "SELL",
   "quoteAsset": "USDC",
@@ -5284,7 +5284,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 45,
   "eventId": "CRT-0039",
-  "executedAtText": "2026-10-03 23:12:17 ART",
+  "executedAtText": "2026-10-03 23:12:17 UTC-3",
   "asset": "ILV",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -5320,7 +5320,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 46,
   "eventId": "CRT-0040",
-  "executedAtText": "2026-10-03 23:13:39 ART",
+  "executedAtText": "2026-10-03 23:13:39 UTC-3",
   "asset": "SLP",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -5356,7 +5356,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 47,
   "eventId": "CRT-0041",
-  "executedAtText": "2026-10-03 23:15:03 ART",
+  "executedAtText": "2026-10-03 23:15:03 UTC-3",
   "asset": "GALA",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -5392,7 +5392,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 48,
   "eventId": "CRT-0042",
-  "executedAtText": "2026-10-03 23:16:02 ART",
+  "executedAtText": "2026-10-03 23:16:02 UTC-3",
   "asset": "NEAR",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -5428,7 +5428,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 49,
   "eventId": "CRT-0043",
-  "executedAtText": "2026-10-03 23:17:06 ART",
+  "executedAtText": "2026-10-03 23:17:06 UTC-3",
   "asset": "SUI",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -5464,7 +5464,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 50,
   "eventId": "CRT-0044",
-  "executedAtText": "2026-10-03 23:19:05 ART",
+  "executedAtText": "2026-10-03 23:19:05 UTC-3",
   "asset": "PUMP",
   "action": "BUY",
   "quoteAsset": "USDC",
@@ -5500,7 +5500,7 @@
   "sourceTab": "Crypto Trades",
   "sourceRow": 51,
   "eventId": "CRF-0004",
-  "executedAtText": "2026-10-04 ART",
+  "executedAtText": "2026-10-04 UTC-3",
   "asset": "USDC",
   "action": "FUND",
   "quoteAsset": "USDC",
@@ -7638,7 +7638,7 @@
    "$numberDecimal": "0"
   },
   "method": "Binance Convert",
-  "notes": "INVESTMENT, slot 97 (Binance-incident dip, 'crypto opportunity' leg of the 18 USD split). Booked 2026-10-30 by Claude from the receipt in Slack #trading (thread 1793393444): Successful, 6 USDC → 0.5314172 LINK at 1 LINK = 11.2906 USDC; fee 0 LINK; Spot + Funding wallet. 8 units of 0.75. Weekly low 10.322 on the operator's chart / 10.259 Binance 1m wick (29 Oct 21:22 ART, per ChatGPT). LINK withdrawals still suspended on Binance at booking time (custody, not price). New lot LINK @ 11.2906, anchor 6.00.",
+  "notes": "INVESTMENT, slot 97 (Binance-incident dip, 'crypto opportunity' leg of the 18 USD split). Booked 2026-10-30 by Claude from the receipt in Slack #trading (thread 1793393444): Successful, 6 USDC → 0.5314172 LINK at 1 LINK = 11.2906 USDC; fee 0 LINK; Spot + Funding wallet. 8 units of 0.75. Weekly low 10.322 on the operator's chart / 10.259 Binance 1m wick (29 Oct 21:22 UTC-3, per ChatGPT). LINK withdrawals still suspended on Binance at booking time (custody, not price). New lot LINK @ 11.2906, anchor 6.00.",
   "cashFlow": {
    "$numberDecimal": "-6"
   },

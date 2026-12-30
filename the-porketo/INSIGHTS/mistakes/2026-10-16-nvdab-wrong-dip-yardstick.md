@@ -1,6 +1,6 @@
 # Mistake: NVDAB dip measured against the lot anchor
 
-**Date:** 2026-10-16, ~07:00 ART. **Agent:** Claude. **Impact:** recommendation only; nothing booked wrong.
+**Date:** 2026-10-16, ~07:00 UTC-3. **Agent:** Claude. **Impact:** recommendation only; nothing booked wrong.
 
 ## What happened
 Asked whether to put a slot into NVDAB, Claude measured the dip against the lot's buy price (anchor 224.587) and called it ~3%, recommending skip. The operator's live Binance view showed 217.653 vs a 9 Oct swing high of 235.059: a ~7.4% dip. Recommendation revised to Tier C, one unit.

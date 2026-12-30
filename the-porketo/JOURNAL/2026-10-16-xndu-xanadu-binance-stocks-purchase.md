@@ -1,6 +1,6 @@
 # 2026-10-16 — XNDU (Xanadu) Binance Stocks purchase
 
-**When:** Fri 16 Oct 2026, 11:56:22 ART (GMT−3; Binance order-history timestamp)  
+**When:** Fri 16 Oct 2026, 11:56:22 UTC-3 (GMT−3; Binance order-history timestamp)  
 **Who:** Operator + ChatGPT (research, decision support, journal); Claude will update the Google Sheet  
 **Status:** Executed; book update delegated to Claude. This journal records the broker receipt and decision rationale, not a substitute for the canonical trade log.
 
@@ -24,7 +24,7 @@ Source: operator-provided Binance Stocks Order History screenshot, dated 2026-10
 - Instrument: XNDU — Xanadu Quantum Technologies Limited Class B Subordinate Voting Shares
 - Binance instrument path: https://www.binance.com/en/stocks/EQ_XNDU
 - Side / type: Buy / Limit
-- Order created / updated: 2026-10-16 11:56:22 (Binance display; interpreted as ART, GMT−3)
+- Order created / updated: 2026-10-16 11:56:22 (Binance display; interpreted as UTC-3, GMT−3)
 - Order limit price: 3.14 USDC
 - Filled quantity: **2 XNDU**
 - Displayed fill price: **3.12 USDC per share**

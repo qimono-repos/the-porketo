@@ -1,6 +1,6 @@
 # 2026-10-16 — QUBT and INFQ CEDEAR buys (quantum narrative expansion)
 
-**When:** Fri 16 Oct 2026, ~11:09–11:12 ART
+**When:** Fri 16 Oct 2026, ~11:09–11:12 UTC-3
 **Who:** Operator (Albert)
 **Agents:** Grok (research + journal); Claude Code will handle the book update on the latest Google Drive file.
 
@@ -24,9 +24,9 @@ Together with the existing holdings they now cover trapped-ion (IonQ, Quantinuum
 
 - Bought **0.329949238 QUBT**
 - Price per share: **U$ 6.70**
-- Monto debitado: 3.623,51 ARS (comisión 0.5% = 18,12 ARS)
-- Cotización: U$ 1 = 1.635,60 ARS
-- Monto convertido: 3.605,39 ARS
+- Monto debitado: 3.623,51 LOCAL (comisión 0.5% = 18,12 LOCAL)
+- Cotización: U$ 1 = 1.635,60 LOCAL
+- Monto convertido: 3.605,39 LOCAL
 - Time: 16 octubre 2026 – 11:09 hs
 - Transaction ID: b5586dd0-49d6-47b7-a13f-e51ea413cba5
 - Status: Completa

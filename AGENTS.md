@@ -31,3 +31,11 @@ Work is tracked in Linear, team QIM, initiative BORSO (policy P13).
    into a folder (`git filter-repo --to-subdirectory-filter`).
 4. **Wiki:** group knowledge goes in the root `wiki/`; member knowledge goes in
    the member's `wiki/`.
+5. **Be discreet, not secret** (Albert, 2026-12-30). The repository is public.
+   Write "local currency", never the currency's name or code, unless there is
+   no other way to say it. For the time zone write "Paramaribo time" or
+   "UTC-3", never the city or country Albert is in. The same goes for commit
+   messages and the trade book (use `LOCAL` as an asset or quote code). Crop
+   or leave out screenshots that show the currency or the place. This is
+   discretion, not secrecy: nothing is hidden from the book, only the names
+   are left out. Old git history is left as it is.

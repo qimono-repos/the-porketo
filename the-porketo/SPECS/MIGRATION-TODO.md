@@ -8,7 +8,7 @@ no load until every item is resolved or explicitly carried as a documented open 
   USDC BNB top-up (row 15) keeps CRF-0002. All 43 Event IDs now unique.
 - [x] **2. Incomplete `CORR-0034` (SOL correction, row 40).** Resolved 2026-10-04 —
   recovered from the Binance Convert receipt: 0.008875 SOL → 0.98930592 USDC at
-  1 SOL = 111.471 USDC, 2026-09-19 06:50 ART, fee 0. Kept as a CORRECTION; Related
+  1 SOL = 111.471 USDC, 2026-09-19 06:50 UTC-3, fee 0. Kept as a CORRECTION; Related
   Event still to be linked to the source SOL lot.
 - [ ] **3. TSLAB / SPCXB dual-book.** Decided: they are **stocks**
   (`:event/book :book/stocks`) though cash settled in Binance USDC. Still to do:

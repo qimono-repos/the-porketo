@@ -1,6 +1,6 @@
 # 2026-10-16 — Binance quantum-stock chase closed: HQ not added
 
-**When:** Fri 16 Oct 2026, approx. 12:15 ART (GMT−3)  
+**When:** Fri 16 Oct 2026, approx. 12:15 UTC-3 (GMT−3)  
 **Status:** Research/order-sizing review only; **no HQ order was submitted**.
 
 ## Decision

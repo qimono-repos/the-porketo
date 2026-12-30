@@ -19,7 +19,7 @@ So the history lives in `the_porketo_db.sheet_history`, never in `trades`, and e
 - `_id` is `<tab>:<original event id>`, for example `Crypto Trades:CRT-0001`. The Sheet ids are kept as they were
   (MIG, TRD, STT, STF, STR, CRF, CRT, CRR, CFX, CORR...). `CRF-0002` appears twice in Crypto Trades; the second is `#2`.
 - `sourceTab` and `sourceRow` point back to the Sheet row.
-- Money and units are Decimal128. Times stay as the Sheet text (`executedAtText`), because the Sheet mixes ART, Halifax
+- Money and units are Decimal128. Times stay as the Sheet text (`executedAtText`), because the Sheet mixes UTC-3, Halifax
   and Paramaribo and some rows only say "exact time: Convert history". No time was guessed.
 - `sheet-history.json` is the full set, notes and forecasts included. Atlas got a slimmer copy through the connector
   (no notes, no forecast columns, long text cut to 32 characters). Run `import.mongosh.js` to replace it with the full one.

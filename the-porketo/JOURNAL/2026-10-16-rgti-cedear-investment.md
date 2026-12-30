@@ -1,6 +1,6 @@
 # 2026-10-16 — RGTI (Rigetti) CEDEAR investment
 
-**When:** Fri 16 Oct 2026, 10:03 ART
+**When:** Fri 16 Oct 2026, 10:03 UTC-3
 **Who:** Operator (Albert)
 **Agents:** Grok (research + booking)
 
@@ -31,7 +31,7 @@ This continues the same operating pattern used for the QNTB trade earlier in the
 
 - Bought **0.181601544 RGTI**
 - Average price: **U$ 12.17**
-- Monto debitado: $ 3.623,51 ARS (comisión 0.5% = $ 18,12)
+- Monto debitado: $ 3.623,51 LOCAL (comisión 0.5% = $ 18,12)
 - Cotización: U$ 1 = $ 1.635,63
 - Monto invertido: $ 3.605,39
 - Transaction ID: 991d6750-2275-4d48-ac1f-e3c1fd9626bc

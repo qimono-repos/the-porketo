@@ -2,7 +2,7 @@
 
 **Screens from 30 December 2026.** Binance changes its app often. If your screen looks different, trust the screen and correct this page.
 
-Everything here comes from one real session by Albert, 15:42 to 16:24 Córdoba time (GMT-3). Three screens were not captured: the preview of a Market Buy, the last confirmation of a Convert, and the confirmation of a Cancel. The prices are from that day, so do not reuse them.
+Everything here comes from one real session by Albert, 15:42 to 16:24 Paramaribo time (GMT-3). Three screens were not captured: the preview of a Market Buy, the last confirmation of a Convert, and the confirmation of a Cancel. The prices are from that day, so do not reuse them.
 
 | I want to | Go to |
 |---|---|
@@ -47,7 +47,7 @@ The USDC came out of **Funding** and the ALGO went into **Spot**. That is normal
 | 8 | **Open Orders**: the orders still waiting |
 | 9 | **Cancel**, for one waiting order |
 
-The market must be open: look for **Mkt Open** under the name. On this date, regular hours were 11:30 to 18:00 in Córdoba and Paramaribo.
+The market must be open: look for **Mkt Open** under the name. On this date, regular hours were 11:30 to 18:00 in Paramaribo time.
 
 ### Limit or Market
 
