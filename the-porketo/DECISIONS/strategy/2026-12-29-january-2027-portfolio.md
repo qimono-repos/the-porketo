@@ -75,7 +75,7 @@ Each app holds its own players, with no transfers between apps (approved by Albe
 |---|---|---|---|
 | Robinhood | SOL 0.41604686 (about 25) | 14.16 USDC | nothing |
 | Binance | ALGO 257.11580648 (about 30) | 15.20 USDC | nothing |
-| Lemon | IONQ 79.29, ANT 79.01 | not seen since the last trades | the diversity pick (up to 15), then sell the rest of DUK 9.54, FSLR 9.04, OKLO 6.32, NXT 5.67, ENPH 4.99 and ALB 4.36 |
+| Lemon | IONQ 79.29, ANT 79.01 | not seen since the last trades | the solar pair FSLR and JKS (chosen by Albert; amounts open, up to 15 in total), then sell the rest of DUK 9.54, FSLR 9.04, OKLO 6.32, NXT 5.67, ENPH 4.99 and ALB 4.36 |
 
 The steps as they were planned and done:
 
@@ -221,6 +221,19 @@ Different ideas, but they tend to move together.
 - In the [October review](../../PORTFOLIO/reviews/2026-10-24-harvest-drought-diagnosis.md), only the defensive group (energy, utility, IBM) moved against AI. None of the five belongs to it. The cash reserve is the only cushion.
 
 ### Which holding is the diversity pick? Open, 30 December
+
+**Update, 30 December, 17:10 (Paramaribo time). Albert chose a solar pair: First Solar (FSLR) and Jinko (JKS).** Chevron and Duke are out, because Albert does not want fossil fuels. **Still open:** the amounts, and whether OKLO is sold. Claude suggests keeping FSLR at about 9 and buying about 6 of JKS (15 in total), and selling OKLO. Nothing is bought yet. The comparison below is the record of how we got here.
+
+What Claude checked about JKS (Jinko Holdings, formerly JinkoSolar; daily closes to 29 December, Yahoo; same test as the table below):
+
+| | Year | Correlation | Worst-day average | Rose on | Windows with a harvest, 15 USD | Average harvested, 15 USD | Average harvested, 7.50 USD |
+|---|---|---|---|---|---|---|---|
+| FSLR | -37% | 0.30 | -2.3% | 8/24 | 70% | 1.09 | 0.50 |
+| JKS | -75% | 0.30 | -2.4% | 5/24 | 62% | 0.80 | 0.36 |
+
+- **Not a hedge:** FSLR and JKS have a correlation of 0.52, and moved in opposite directions on 72 of 240 days. The pair is solar from two countries, not protection for the rest.
+- **Lemon lists JKS** at 6.79 USD (30 December, 17:10). That is the normal New York share (6.72 at the check), not a fraction.
+- **Third quarter of 2026:** net loss about 25.4 million USD, gross margin 12.3%. Debt is 45.15 billion yuan against 15.56 billion in cash ([results](https://www.stocktitan.net/sec-filings/JKS/6-k-jinko-solar-holding-co-ltd-current-report-foreign-issuer-a59f040bac00.html)).
 
 Albert asked whether First Solar is really the best one to keep. Claude first recommended Duke Energy (DUK). Albert then asked to include every asset held in 2026. **After that wider search, Claude recommends Chevron (CVX) at 15, with DUK as the runner-up. Albert has not chosen yet; until then the approved target is still FSLR 15.**
 

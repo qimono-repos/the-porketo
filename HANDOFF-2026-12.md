@@ -81,7 +81,7 @@ Lemon does not show how many units of each stock are held.
 |---|---|---|---|
 | Robinhood | SOL 0.41604686 (about 25) | 14.16 USDC | nothing |
 | Binance | ALGO 257.11580648 (about 30) | 15.20 USDC | nothing |
-| Lemon | IONQ 79.29, ANT 79.01 | not seen since the last trades | the diversity pick (up to 15), then sell the rest of DUK 9.54, FSLR 9.04, OKLO 6.32, NXT 5.67, ENPH 4.99 and ALB 4.36 |
+| Lemon | IONQ 79.29, ANT 79.01 | not seen since the last trades | the solar pair FSLR and JKS (chosen by Albert; amounts open, up to 15 in total), then sell the rest of DUK 9.54, FSLR 9.04, OKLO 6.32, NXT 5.67, ENPH 4.99 and ALB 4.36 |
 
 **Only step 5 is open.** The other steps are kept for the record.
 
@@ -106,7 +106,7 @@ Lemon does not show how many units of each stock are held.
    - **ANT cut done 30 Dec 16:34-16:36 Paramaribo time (EVT-0042 to EVT-0044):** 0.07882 ANT at 151.68 paid out in local currency by mistake, then converted to 11.35 USDt (the detour cost about 0.55); 0.06 ANT at 151.54, net 9.04 USDt. ANT now 79.38, anchor now 80. Lemon USDt 21.12.
    - **SOL sold 30 Dec by 16:40 Paramaribo time (EVT-0045):** all 0.54404182 SOL for 31.66 USDt net (fee not captured). Lemon holds no SOL. Lemon USDt 52.78.
 
-**5. Lemon, last step: the diversity pick.** Albert is choosing between CVX, DUK and FSLR (Claude recommends CVX at 15, then DUK; section 5b of the decision page). Until then, sell none of FSLR, DUK, OKLO, NXT, ENPH and ALB. Afterwards, bring the chosen one to its target and sell the rest.
+**5. Lemon, last step: the diversity pick.** On 30 December, 17:10, Albert chose a solar pair, FSLR and Jinko (JKS), and ruled out fossil fuels (so no CVX or DUK). Still open: the amounts (Claude suggests about 9 FSLR and 6 JKS) and whether OKLO is sold; see section 5b of the decision page. Until that is settled, sell none of FSLR, DUK, OKLO, NXT, ENPH and ALB. Afterwards, bring the chosen one to its target and sell the rest.
 
 **6. IonQ: done 30 December.** Albert bought it up to 79.29 in one go. The buys planned for 5 and 19 January are cancelled, for IonQ and for ALGO.
 
