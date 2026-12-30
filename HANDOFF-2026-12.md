@@ -93,6 +93,7 @@ Lemon does not show how many units of each stock are held.
 **3. Binance: invest 5.50 in ALGO** through Convert. The DOT convert already added about 3.05, so about 2.45 is left for this step.
 
 **4. Lemon: sell** SOL, RGTI, QBTS, QNT, XNDU, INFQ and QUBT. Harvest about 20 of ANT, down to 80.
+   - **ANT cut done 30 Dec 16:34-16:36 Paramaribo time (EVT-0042 to EVT-0044):** 0.07882 ANT at 151.68 paid out in local currency by mistake, then converted to 11.35 USDt (the detour cost about 0.55); 0.06 ANT at 151.54, net 9.04 USDt. ANT now 79.38, anchor now 80. Lemon USDt 21.12.
 
 **5. Lemon, last step: the diversity pick.** Albert is choosing between DUK and FSLR (Claude recommends DUK at 15; section 5b of the decision page). Until then, sell none of FSLR, DUK, OKLO, NXT, ENPH and ALB. Afterwards, bring the chosen one to its target and sell the rest.
 
@@ -132,7 +133,7 @@ At each slot:
 ## 6. Recording a trade
 
 - Since November the trade book is **MongoDB Atlas**: database `the_porketo_db`, collection `trades`. Some older pages still call a Google Sheet "the book". That sheet is now the archive.
-- EVT-0001 to EVT-0028 are the opening balances of 29 December. **EVT-0029 and EVT-0030 are the DOT to ALGO convert of 30 December. EVT-0031 and EVT-0032 are the ZEC to SOL swap. EVT-0033 and EVT-0034 are the CARDS to SOL swap. EVT-0035 and EVT-0036 are the HYPE to SOL swap. EVT-0037 and EVT-0038 are the PUMP to USDC swap. EVT-0039 and EVT-0040 are the USDT to USDC swap, which finishes Robinhood. The next event is EVT-0041.** Check the last number in the database before using it.
+- EVT-0001 to EVT-0028 are the opening balances of 29 December. **EVT-0029 and EVT-0030 are the DOT to ALGO convert of 30 December. EVT-0031 and EVT-0032 are the ZEC to SOL swap. EVT-0033 and EVT-0034 are the CARDS to SOL swap. EVT-0035 and EVT-0036 are the HYPE to SOL swap. EVT-0037 and EVT-0038 are the PUMP to USDC swap. EVT-0039 and EVT-0040 are the USDT to USDC swap, which finishes Robinhood. EVT-0041 is the Binance ALGO buy (new lot, anchor 7.30). EVT-0042 to EVT-0044 are the Lemon ANT cut. The Binance stock exits and IBM dust trades are drafted in the-porketo/no-sql/the_porketo_db/pending/ and not booked yet. The next event is EVT-0045.** Check the last number in the database before using it.
 - The collection `sheet_history` holds 212 older trades. They do not count towards today's positions.
 - Book only from a receipt, with its exact figures and no rounding. Never book from a plan. Correct a mistake with a new `CORRECTION` event; never edit an old one.
 - **No access to MongoDB?** Write each trade in this form and ask Albert to save it for later booking:
