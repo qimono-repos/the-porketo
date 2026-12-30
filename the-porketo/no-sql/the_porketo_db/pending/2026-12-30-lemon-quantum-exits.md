@@ -28,3 +28,7 @@ balances of 29 December, so it is already inside EVT-0001.
 ## Confirmed on the Lemon activity list (17:37 Paramaribo time)
 
 BUY IONQ 2.196483516; SELL QUBT 0.329949238; SELL XNDU 2. The list also confirms FSLR 0.020347761 (EVT-0047) and JKS 1.783590963 (EVT-0046). The other quantum lines were below the screen; their counts above came from earlier screens.
+
+## Decision 30 Dec 17:42 Paramaribo time
+
+Albert: no sale receipts needed, only purchases. These six sales will be booked like the energy group: confirmed units, cash only as a group total = IonQ debit - 33.94, calculated. Waiting only for the IonQ purchase receipt.

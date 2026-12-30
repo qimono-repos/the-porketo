@@ -1,5 +1,7 @@
 # Pending: Lemon NXT, ENPH and ALB exits of 30 December 2026 (NOT yet in `trades`)
 
+**BOOKED 30 Dec 20:47 UTC** (Albert: receipts only for purchases, not sales). NXT EVT-0060, ENPH EVT-0061, ALB EVT-0062: units confirmed, price and net per asset empty, cash only as the group total 15.01 (calculated from balances, field cashGroup; realized about -1.87 against anchors 16.88). OKLO EVT-0063: net 6.34 calculated from balances, realized about -5.85 against 12.19.
+
 Status: **draft, waiting for the three receipts** (units, price, gross, fee 0.5%, net USDt).
 Reported by Albert on the live call, about 17:27 Paramaribo time: all of Nextpower, Enphase
 and Albemarle sold into USDt. Lemon has no unit counts for these in the opening balances.
