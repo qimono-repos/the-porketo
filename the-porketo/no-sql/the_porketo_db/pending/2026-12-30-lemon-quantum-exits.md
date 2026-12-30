@@ -20,7 +20,7 @@ For every row: `assetClass` stock, `venue` "Lemon Cash", `quoteAsset` USDT, `har
 List order on screen is newest first, so RGTI was sold first and QUBT last.
 
 Check when booking: Dólar Digital was 52.78 USDt before these sales (after EVT-0045). The
-sum of the six net amounts must equal the new balance minus 52.78.
+IonQ debit minus the sum of the six net amounts must equal 52.78 − 18.84 = 33.94 (balance 18.84 USDt at 16:51, after the IonQ buy).
 
 Not part of this batch: the "Venta ANT 0.01299" of 28 December is before the opening
 balances of 29 December, so it is already inside EVT-0001.
