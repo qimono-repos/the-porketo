@@ -1,6 +1,6 @@
 # ALGO on Binance: two lots, two anchors (30 December 2026)
 
-**Status:** the new lot's anchor is fixed. The old lot's anchor is **proposed**, waiting for Albert.
+**Status:** DECIDED by Albert, 30 Dec 19:29 UTC: old lot 20.69, new lot 7.30, two separate harvests (gains are not added together). Albert saw 20.59 when answering; he was told the book supports 20.69 and it is used unless he objects.
 **Asked by Albert (30 Dec, after the Binance clean-up):** keep the two ALGO harvest situations apart.
 The anchor of the ALGO already held when the 2027 exercise started is unknown. The anchor of the ALGO bought today (7.30) is known.
 
@@ -8,9 +8,9 @@ The anchor of the ALGO already held when the 2027 exercise started is unknown. T
 
 | Lot | ALGO | Anchor (USD) | Source |
 |---|---|---|---|
-| Old | 194.84922631 | **20.69, proposed** | opening EVT-0017 (168.09126876 ALGO, anchor 17.64) plus the DOT swap EVT-0030 (26.75795755 ALGO, anchor 3.05) |
+| Old | 194.84922631 | **20.69, decided** | opening EVT-0017 (168.09126876 ALGO, anchor 17.64) plus the DOT swap EVT-0030 (26.75795755 ALGO, anchor 3.05) |
 | New, `ALGO@0.117238` | 62.26658017 | **7.30, known** | EVT-0041: receipt 30 Dec 16:24, 7.3 USDC at 0.117238, fee 0 |
-| Total | 257.11580648 | 27.99 if the proposal stands | Binance screen 16:24 |
+| Total | 257.11580648 | 27.99 | Binance screen 16:24 |
 
 ## Why 20.69 for the old lot, and how sure it is
 
@@ -25,5 +25,5 @@ The anchor of the ALGO already held when the 2027 exercise started is unknown. T
 
 - **New lot:** gain = 62.26658017 × price − 7.30. First harvest at a gain of 1/3 dollar (π/6 taken), so at about 0.1226 per ALGO (7.63 ÷ 62.2666).
 - **Old lot:** gain = 194.84922631 × price − 20.69. First harvest at about 0.1079 per ALGO (21.02 ÷ 194.849). It is already above that: at 0.1164 the gain is about 1.99.
-- **Open point:** rule 3 of the ladder says that when several lots of one asset have a gain, the gains are added and the formula is used once. Albert asked to keep the two situations apart. Until he decides, compute each lot separately and show the summed version beside it.
+- **Decided:** each ALGO lot is harvested on its own; this is an exception to rule 3 of the ladder (which adds the gains of lots that are up). Each lot's harvest must still clear the app's minimum on its own.
 - Binance's minimum for a Convert or sale back to USDT is not confirmed for amounts under 1 USD.
