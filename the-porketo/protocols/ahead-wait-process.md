@@ -4,7 +4,7 @@ Adopted: 2026-10-24.
 
 Sometimes we invest **more** than the slots due so far, for example to clear a Binance Stocks minimum order (~5.17 USDC) or because of a conviction buy. Then the book is **ahead**.
 
-> **From 1 January 2027: 1 unit = 0.25 USD = π/4**, and a slot is 3 units (0.75 USD). January's status comes from the formula in [`catch-up-process.md`](catch-up-process.md), not from the Sheet. Write `prepaid` in your note for the slot instead of in the `Slots` tab.
+> **From 1 January 2027: 1 unit = 0.25 USD = π/4**, and a slot is 3 units (0.75 USD). "Ahead" now means that the [balance](catch-up-process.md#the-one-number-to-keep) is below 0: units were borrowed from the next slots. A new slot adds 3; invest again when the balance allows it. The steps below name the old Google Sheet and are kept for the record.
 
 ## Rule
 

@@ -30,6 +30,8 @@
     - Still 2 slots a day and 0.75 USD a slot, now counted as **3 units**. January is 186 units, 46.50 USD.
     - Each slot is split as **3** on one asset, **2 + 1**, or **1 + 1 + 1**.
     - The angle is stored in full (80 USD is 80π). Reducing it to one turn is data loss, done only when needed.
+14. **Slots can borrow units from each other** to reach an app's minimum order (Albert, 2026-12-30, 00:24). One running [balance](../../protocols/catch-up-process.md#borrowing-between-slots) keeps count, with a calculator and the calendar.
+15. **No decimals in our own notation** (same message): (46 + 1/2)π, never 46.5π, stored as plain Unicode text. Decimals stay at the edge, for what an app asks you to type and what a receipt prints.
 
 ## 2. Leans from the first call
 
@@ -145,7 +147,7 @@ Harvests refill the pot. In the new unit this pace is 3 units a slot, 6 a day an
 
 - The reserve does not move between apps. Binance's 15 can only buy ALGO; Lemon's 45 can only buy ANT, IONQ and FSLR.
 - Robinhood's 14 can only buy SOL, about 56 units. Buy at least 2 units (0.50) at a time, or the network fee is not covered.
-- Lemon's minimum order is not confirmed. Albert is checking Lemon. It may be about 1 USD, which is 4 units. Units are saved up until they pass the minimum.
+- Lemon's minimum order is not confirmed. Albert is checking Lemon. It may be about 1 USD, which is 4 units. Slots borrow units from each other, or save them up, to pass the minimum (decision 14).
 
 **Fees checked on 29 December** (official pages; the app's preview screen has the final word):
 

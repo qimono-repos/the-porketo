@@ -1,7 +1,7 @@
 # π-Radian Monetary Unit Protocol
 
 **Status:** in force from 1 January 2027 (decided by Albert, 2026-12-30)
-**First version:** Grok with Albert, 2026-12-15. **Revised:** 2026-12-30, Claude, to keep every step exact.
+**First version:** Grok with Albert, 2026-12-15. **Revised:** 2026-12-30, Claude, to keep every step exact and to take decimals out of the notation.
 **Unit:** 1 unit = 0.25 USD = π/4 radians
 **Worked examples:** [pi-radian-monetary-unit-examples.md](pi-radian-monetary-unit-examples.md)
 
@@ -25,13 +25,30 @@ The form also matches the complex exponential used in quantum computing, `e^(iθ
 | One dollar | 4 | 1.00 | π |
 | **One day (2 slots)** | **6** | **1.50** | **3π/2** |
 | Full circle | 8 | 2.00 | 2π |
-| **January (62 slots)** | **186** | **46.50** | **93π/2** |
+| **January (62 slots)** | **186** | **46.50** | **(46 + 1/2)π** |
 | Eighty dollars | 320 | 80.00 | 80π |
+
+## The notation: plain Unicode, no decimals
+
+**The formula is the number, and the decimal is the silent enemy.** We write (46 + 1/2)π, never 46.5π.
+
+| Amount | Stored text |
+|---|---|
+| Nothing | `0` |
+| Less than a dollar | `(1/4)π`, `(3/4)π` |
+| One dollar | `π` |
+| Whole dollars | `80π` |
+| Dollars and a part | `(46 + 1/2)π` |
+
+- **The number in front of π is always the amount in USD.** That makes the text readable without a calculator.
+- Fractions are in lowest terms. In running text, 3π/4 and (3/4)π are the same number; the stored form is `(3/4)π`.
+- In formulas we use `×` and `−`. A minus in front, `−(46 + 1/2)π`, is for reports, such as a loss. Decided amounts are never negative.
+- **Decimals appear in two places only:** what an app asks you to type (0.75), and what a receipt prints. They stay at that edge. The "Dollars" columns on this page are what you type.
 
 ## Four rules
 
 1. **Store whole numbers.** An amount is a fraction: numerator and denominator. Never a float.
-2. **π stays a symbol.** Write `3*pi/4`, not 2.356194. The exactness lives in the fraction; replacing π by its decimals is what loses precision.
+2. **π stays a symbol.** Write `(3/4)π`, not 2.356194. The exactness lives in the fraction; replacing π by its decimals is what loses precision.
 3. **Never reduce the angle in storage.** 80 USD is 80π, which is 40 full turns. Reducing it to one turn is data loss. Do it only when the phase itself is needed, and never write the result over the stored amount.
 4. **Receipts stay as printed.** The app has already rounded them. The exact expression goes beside the receipt, and the gap between the two is the rounding.
 
@@ -46,6 +63,7 @@ The form also matches the complex exponential used in quantum computing, `e^(iθ
 | Dollars from angle | V = θ/π (cancel the symbol) |
 | Fee at rate f | n × f, with f as a fraction: 0.5% = 1/200 |
 | Left after the fee | n × (1 − f) |
+| Harvest | h = (c − i)/2 when c > i, otherwise 0 ([words, maths and code](harvest-ladder.md#the-harvest-formula)) |
 | Exponential form | z = e^(iVπ) = e^(inπ/4) |
 
 ## In front of the app, with a regular calculator
@@ -56,7 +74,7 @@ The form also matches the complex exponential used in quantum computing, `e^(iθ
 
 No π key is needed. To go back, divide the units by 4.
 
-Minimum orders come from the apps, not from this protocol. Robinhood covers the network fee only from 0.50 USD, so use at least 2 units there. Lemon may need about 1 USD, which is 4 units, or exactly π (not confirmed).
+Minimum orders come from the apps, not from this protocol. Robinhood covers the network fee only from 0.50 USD, so use at least 2 units there. Lemon may need about 1 USD, which is 4 units, or exactly π (not confirmed). Slots can [borrow units from each other](catch-up-process.md#borrowing-between-slots) to reach a minimum.
 
 ## Scientific calculator
 
@@ -81,51 +99,36 @@ To read a value, which is the only place rounding happens:
 ```excel
 Dollars:            =A5/B5
 Units:              =4*A5/B5
-Angle as text:      =A5&"*PI()/"&B5
+Angle as text:      ="("&A5&"/"&B5&")π"
 Angle as a number:  =A5/B5*PI()
 Phase:              =IMEXP(COMPLEX(0, A5/B5*PI()))
 ```
 
 The last line gives the phase only (see below). In other regional settings, Excel may want `;` instead of `,`.
 
-## Python
+## Python, Jupyter and Markdown reports
 
-Standard library only. Floats are refused, because `0.1` as a float is already not one tenth.
+[`SCRIPTS/pi_notation.py`](../SCRIPTS/pi_notation.py) reads and writes the notation. It uses the standard library only.
 
-```python
-from decimal import Decimal
-from fractions import Fraction
-
-UNIT = Fraction(1, 4)  # USD, from 1 January 2027
-
-def exact(x) -> Fraction:
-    """A whole number, Fraction, Decimal, or text such as "0.75" or "3/4"."""
-    if isinstance(x, bool) or not isinstance(x, (int, str, Decimal, Fraction)):
-        raise TypeError(f"not exact: {x!r}. Pass text, such as '0.75'")
-    return Fraction(x)
-
-def units(usd) -> Fraction:
-    return exact(usd) / UNIT
-
-def theta(usd) -> str:
-    """The angle as text. pi stays a symbol and the turns are kept."""
-    v = exact(usd)
-    top = {1: "pi", -1: "-pi"}.get(v.numerator, f"{v.numerator}*pi")
-    if v == 0:
-        return "0"
-    return top if v.denominator == 1 else f"{top}/{v.denominator}"
-
-def fee(usd, rate) -> Fraction:
-    return exact(usd) * exact(rate)
-
-slot = exact("0.75")
-print(units(slot))                      # 3
-print(theta(slot))                      # 3*pi/4
-print(fee(slot, "0.005"))               # 3/800
-print(theta(fee("0.25", "0.005")))      # pi/800
-print(theta(80))                        # 80*pi
-print(slot - fee(slot, "0.005"))        # 597/800
+```bash
+cd the-porketo/SCRIPTS
+uv run pi_notation.py                  # demo: a Markdown report with formulas
+uv run pi_notation.py "(46 + 1/2)π"    # one expression
+uv run test_pi_notation.py             # tests
 ```
+
+```text
+stored text  (46 + 1/2)π
+USD          46 + 1/2
+units        186
+num, den     93, 2
+LaTeX        \left(46 + \frac{1}{2}\right)\pi
+```
+
+- **One source.** The Unicode text and two whole numbers are stored. The LaTeX is made from them when a report is drawn, and never stored.
+- **Safe to read.** A small parser knows whole numbers, π, `+ − × /`, brackets and whole powers, so polynomials work too: `(π + 1)²`. Anything else is refused. It never uses `eval`.
+- **Strict.** `46.5π` is refused. So is `1/2π`, which could mean (1/2)π or 1/(2π).
+- **In a notebook:** `from IPython.display import Markdown; import pi_notation; Markdown(pi_notation.report())`.
 
 ## The exponential form
 

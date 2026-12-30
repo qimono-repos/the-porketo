@@ -1,0 +1,217 @@
+# /// script
+# requires-python = ">=3.11"
+# dependencies = []
+# ///
+"""Read and write THE-PORKETO's exact notation: (46 + 1/2)π.
+
+    uv run pi_notation.py                    # demo: a Markdown report with formulas
+    uv run pi_notation.py "(46 + 1/2)π"      # one expression
+    uv run test_pi_notation.py               # tests
+
+The stored text is plain Unicode. 1 USD = π, so the number in front of π is the
+amount in USD, and 1 unit = (1/4)π. Everything here is a fraction of whole
+numbers; decimals are refused in the notation, and floats everywhere.
+
+The text is read by the small parser below. It knows whole numbers, π,
++ − × / ( ) and whole powers, and nothing else. eval is never used, so text
+from the database cannot run code.
+
+Why Python and not Lisp (FUNDAMENTO P1): the formulas are shown in Jupyter
+notebooks. The standard library is enough.
+"""
+import re
+import sys
+from decimal import Decimal
+from fractions import Fraction
+
+UNIT = Fraction(1, 4)  # USD, from 1 January 2027
+
+# ---- numbers in
+
+def exact(x) -> Fraction:
+    """A receipt figure or whole number as a fraction: "0.7493" -> 7493/10000."""
+    if isinstance(x, bool) or not isinstance(x, (int, str, Decimal, Fraction)):
+        raise TypeError(f"not exact: {x!r}. Pass text, such as '0.75'")
+    return Fraction(x)
+
+
+def parse(text: str) -> dict[int, Fraction]:
+    """Expression -> polynomial in π, as {power: coefficient}. (3/4)π -> {1: 3/4}."""
+    if len(text) > 200:
+        raise ValueError("expression too long")
+    if re.search(r"\d\s*[.,]\s*\d", text):
+        raise ValueError(f"no decimals in the notation: {text!r}. Write 46 + 1/2, not 46.5")
+    s = text.replace("pi", "π")
+    for a, b in (("−", "-"), ("×", "*"), ("·", "*"), ("²", "^2"), ("³", "^3")):
+        s = s.replace(a, b)
+    if re.sub(r"[0-9π+\-*/^()\s]", "", s):
+        raise ValueError(f"unknown symbol in {text!r}")
+    toks = re.findall(r"[0-9]+|[π+\-*/^()]", s)
+    pos = 0
+
+    def peek():
+        return toks[pos] if pos < len(toks) else None
+
+    def take(want=None):
+        nonlocal pos
+        t = peek()
+        if t is None or (want and t != want):
+            raise ValueError(f"cannot read {text!r}")
+        pos += 1
+        return t
+
+    def add(a, b, sign=1):
+        return clean({k: a.get(k, 0) + sign * b.get(k, 0) for k in a.keys() | b.keys()})
+
+    def mul(a, b):
+        out = {}
+        for i, x in a.items():
+            for j, y in b.items():
+                out[i + j] = out.get(i + j, 0) + x * y
+        if any(k > 20 for k in out):
+            raise ValueError("power too large")
+        return clean(out)
+
+    def clean(p):
+        return {k: Fraction(v) for k, v in p.items() if v}
+
+    def expr():
+        v = term()
+        while peek() in ("+", "-"):
+            v = add(v, term(), 1) if take() == "+" else add(v, term(), -1)
+        return v
+
+    def term():
+        v = signed()
+        divided = False
+        while peek() and peek() not in ("+", "-", ")"):
+            t = peek()
+            if t in ("*", "/"):
+                take()
+                w = signed()
+                if t == "*":
+                    v = mul(v, w)
+                else:
+                    if set(w) != {0}:
+                        raise ValueError(f"can only divide by a number other than 0: {text!r}")
+                    v = mul(v, {0: 1 / w[0]})
+                divided = t == "/"
+            elif divided:  # 1/2π could mean (1/2)π or 1/(2π)
+                raise ValueError(f"ambiguous: {text!r}. Write (1/2)π, with brackets")
+            elif t.isdigit():
+                raise ValueError(f"cannot read {text!r}")
+            else:
+                v = mul(v, power())
+        return v
+
+    def signed():
+        if peek() in ("+", "-"):
+            return mul({0: Fraction(-1 if take() == "-" else 1)}, signed())
+        return power()
+
+    def power():
+        t = take()
+        if t == "(":
+            v = expr()
+            take(")")
+        elif t == "π":
+            v = {1: Fraction(1)}
+        elif t.isdigit():
+            v = clean({0: Fraction(int(t))})
+        else:
+            raise ValueError(f"cannot read {text!r}")
+        if peek() == "^":
+            take()
+            n = take()
+            if not n.isdigit() or int(n) > 20:
+                raise ValueError(f"powers must be whole numbers up to 20: {text!r}")
+            out = {0: Fraction(1)}
+            for _ in range(int(n)):
+                out = mul(out, v)
+            v = out
+        return v
+
+    value = expr()
+    if pos != len(toks):
+        raise ValueError(f"cannot read {text!r}")
+    return value
+
+
+def usd(text: str) -> Fraction:
+    """Stored angle -> exact USD. The turns are kept: 80π is 80, not 0."""
+    p = parse(text)
+    if p and set(p) != {1}:
+        raise ValueError(f"not an amount of money: {text!r}. It must be a number times π")
+    return p.get(1, Fraction(0))
+
+# ---- text out
+
+def number(v, latex=False) -> str:
+    """46 + 1/2: the whole part, then the fraction. Never a decimal."""
+    v = exact(v)
+    whole, rest = divmod(abs(v), 1)
+    frac = rf"\frac{{{rest.numerator}}}{{{rest.denominator}}}" if latex else str(rest)
+    body = " + ".join(([str(whole)] if whole or not rest else []) + ([frac] if rest else []))
+    if v >= 0:
+        return body
+    if whole and rest:
+        body = rf"\left({body}\right)" if latex else f"({body})"
+    return ("-" if latex else "−") + body
+
+
+def angle(v, latex=False) -> str:
+    """USD -> the text we store, (46 + 1/2)π, or its LaTeX."""
+    v = exact(v)
+    pi = r"\pi" if latex else "π"
+    if v == 0:
+        return "0"
+    sign = "" if v > 0 else ("-" if latex else "−")
+    v = abs(v)
+    if v == 1:
+        return sign + pi
+    if v.denominator == 1:
+        return f"{sign}{v}{pi}"
+    return sign + (rf"\left({number(v, True)}\right)\pi" if latex else f"({number(v)})π")
+
+
+def record(v) -> dict:
+    """What the trade book stores for a decided amount."""
+    v = exact(v)
+    return {"usd": {"num": v.numerator, "den": v.denominator}, "theta": angle(v)}
+
+# ---- the harvest
+
+def harvest(c, i) -> Fraction:
+    """h = (c − i)/2 when c > i, otherwise 0.
+
+    c: what the lot is worth now (quantity × price). i: its anchor, what was paid.
+    """
+    c, i = exact(c), exact(i)
+    return (c - i) / 2 if c > i else Fraction(0)
+
+
+def report() -> str:
+    rows = [("One unit", UNIT), ("Smallest harvest step", exact("0.30")), ("One slot", 3 * UNIT),
+            ("One day", 6 * UNIT), ("January, 62 slots", 186 * UNIT), ("Eighty dollars", 80 * Fraction(1)),
+            ("Fee of 1/200 on one unit", UNIT / 200)]
+    out = ["| What | Stored text | Formula | USD | Units |", "|---|---|---|---|---|"]
+    for name, v in rows:
+        text = angle(v)
+        assert usd(text) == v
+        out.append(f"| {name} | `{text}` | ${angle(v, True)}$ | {number(v)} | {number(v / UNIT)} |")
+    h = harvest(18, 15)
+    out += ["", f"Harvest: worth 18, paid 15, so $h = \\frac{{18 - 15}}{{2}} = {number(h, True)}$ USD, "
+            f"stored as `{angle(h)}`."]
+    return "\n".join(out)
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1:
+        try:
+            v = usd(" ".join(sys.argv[1:]))
+        except (ValueError, TypeError) as e:
+            sys.exit(f"Error: {e}")
+        print(f"stored text  {angle(v)}\nUSD          {number(v)}\nunits        {number(v / UNIT)}"
+              f"\nnum, den     {v.numerator}, {v.denominator}\nLaTeX        {angle(v, True)}")
+    else:
+        print(report())

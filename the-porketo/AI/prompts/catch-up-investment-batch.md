@@ -12,7 +12,7 @@ Read these before answering:
 TASK: build a catch-up investment batch.
 
 INPUT
-- Owed: <N> UNITS (1 unit = 0.25 USD). N = 3 × slots due − 4 × USD already paid into January slots, whole units only (protocols/catch-up-process.md). Do not read N from the old Google Sheet: it counts units of 0.75. N is a number of UNITS, not dollars.
+- Owed: <N> UNITS (1 unit = 0.25 USD). N = 3 × slots due − 4 × USD already paid into January slots, whole units only (protocols/catch-up-process.md). N is a number of UNITS, not dollars.
 - Eligible assets in January 2027, each only in its own app and from that app's reserve: SOL (Robinhood), ALGO (Binance Convert), ANT, IONQ and FSLR (Lemon). No others.
 - Free reserve in each app: <Robinhood> <Binance> <Lemon>. Ask me if I did not fill this in.
 - Smallest orders: Robinhood 2 units (0.50). Lemon perhaps 4 units (1 USD, not confirmed; trust the app).
@@ -26,11 +26,11 @@ RULES (do not invent amounts)
 5. An asset's total units = its tier units × the number of slots it appears in. Merge each asset into ONE order.
 6. USD to type = units × 0.25. Never type an amount that is not a multiple of 0.25.
 7. Check before answering: sum of units = N exactly, and sum of USD = N × 0.25 exactly. No app may spend more than its reserve.
-8. If an order is below the app's minimum, do not invent a bigger one. Mark it "save up" and carry its units forward.
+8. If an order is below the app's minimum, do not invent a bigger one. Say how many units it must borrow from the next slots to reach the minimum, or mark it "wait" and carry its units forward.
 
 OUTPUT (nothing else)
 The slot plan line.
-A table: # | asset | app | tier | slots | units | USD to type (or "save up")
+A table: # | asset | app | tier | slots | units | USD to type (or "wait")
 Then a total line: units = N, USD = N × 0.25
 Then one line of reasons per asset: dip from the 2-month swing high + news, with source and time.
 ```

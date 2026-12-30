@@ -89,12 +89,12 @@ Example (invented figures): a 0.75 USD decision that filled at 0.7493, with a 0.
 ```json
 "exact": {
   "usd": { "num": 3, "den": 4 },
-  "theta": "3*pi/4",
+  "theta": "(3/4)π",
   "fee": {
     "asset": "USD",
     "rate": { "num": 1, "den": 200 },
     "base": { "num": 7493, "den": 10000 },
-    "expr": "7493/10000 * 1/200",
+    "expr": "7493/10000 × 1/200",
     "amount": { "num": 7493, "den": 2000000 }
   }
 }
@@ -103,8 +103,21 @@ Example (invented figures): a 0.75 USD decision that filled at 0.7493, with a 0.
 | Field | Rule |
 |---|---|
 | `usd` | The amount decided, in USD. For a harvest, the ladder step (0.30 is 3/10). `null` when nothing was decided, as in clean-up sales and swaps. |
-| `theta` | θ = usd × π, so 4 units = π. It comes from `usd` alone and is not an independent field: never edit one without the other. π stays a symbol, and the angle is never reduced to one turn. |
+| `theta` | θ = usd × π, so 4 units = π. It comes from `usd` alone and is not an independent field: never edit one without the other. π stays a symbol, and the angle is never reduced to one turn. Allowed forms below. |
 | `fee` | Only when the app shows its rate, otherwise `null`. `base` is the gross amount printed on the receipt, not the amount decided. `asset` is what the fee is charged in (usually `USD`). |
+
+**How `theta` is written.** Plain Unicode text (π is U+03C0), no decimals, lowest terms:
+
+| Amount in USD | `theta` |
+|---|---|
+| nothing was decided | `null` |
+| zero | `0` |
+| below 1 | `(1/2)π` |
+| exactly 1 | `π` |
+| whole | `80π` |
+| mixed | `(46 + 1/2)π` |
+
+Decided amounts are never negative: `action` says whether money went in or out. [`SCRIPTS/pi_notation.py`](../../SCRIPTS/pi_notation.py) writes both fields (`record("0.75")`), and makes the LaTeX for Jupyter and Markdown reports. LaTeX is not stored. Queries and sums use `num` and `den`.
 
 - `num` and `den` are whole numbers, never decimals.
 - With neither a decided amount nor a visible fee rate, leave `exact` out.

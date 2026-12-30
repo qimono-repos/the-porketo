@@ -2,6 +2,42 @@
 
 Adopted: 2026-10-21 (ART). Replaces odd-amount harvests.
 
+## The harvest formula
+
+**In words:** when a lot is worth more than you paid for it, take half of the gain. When it is not, take nothing.
+
+**In maths:**
+
+$$
+h = \begin{cases} \dfrac{c - i}{2} & \text{if } c > i \\ 0 & \text{otherwise} \end{cases}
+$$
+
+- c = what the lot is worth now = quantity × current price
+- i = the initial investment, its anchor: what was really paid for it
+- h = the harvest
+
+The brackets matter: (c − i)/2, not c − i/2. And c is the value of the whole lot, not the price of one share or coin. Both c and i are money.
+
+**In code:**
+
+```python
+current_value = quantity * current_price
+if current_value > initial_invest:
+    harvest = (current_value - initial_invest) / 2
+else:
+    harvest = 0
+```
+
+**In Excel**, with c in A1 and i in B1: `=IF(A1>B1,(A1-B1)/2,0)`. **On a calculator:** worth now − paid, ÷ 2.
+
+| Worth now (c) | Paid (i) | h |
+|---|---|---|
+| 86 | 80 | 3 |
+| 89 | 80 | 4 + 1/2 |
+| 78 | 80 | 0 |
+
+This h is the "50% of the excess" below. The ladder then decides which step to take. Exact version, with fractions: `harvest(c, i)` in [`SCRIPTS/pi_notation.py`](../SCRIPTS/pi_notation.py).
+
 ## Ladder (USDT)
 
 0.30 · 0.45 · 0.75 · 1.50 · 2.25 · 3.75 · 6.00

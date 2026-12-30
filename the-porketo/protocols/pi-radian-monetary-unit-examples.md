@@ -28,7 +28,7 @@ Each slot is 3 units: 3 × π/4 = 3π/4 = 0.75 USD.
 
 ## 4. A month
 
-- January: 62 slots × 3 = **186 units** = 46.50 USD = 93π/2.
+- January: 62 slots × 3 = **186 units** = (46 + 1/2)π. Type 46.50 in an app; never store 46.5π.
 - 80 USD: 80 × 4 = **320 units** = 80π, or 40 full turns. Stored as 80π, never as 0.
 
 ## 5. A tiny amount
@@ -42,7 +42,8 @@ Each slot is 3 units: 3 × π/4 = 3π/4 = 0.75 USD.
 The harvest is half of the **excess above the anchor**, not half of the position.
 
 - Anchor 15.00, worth 18.00. Excess 3.00, half of it 1.50.
-- Ladder step: 1.50 = **6 units** = 3π/2.
+- That is the harvest formula: h = (18 − 15)/2 = 1 + 1/2.
+- Ladder step: 1.50 = **6 units** = (1 + 1/2)π.
 - Fee of 0.5%: 3/2 × 1/200 = 3/400 USD, which reads as 0.0075.
 - Received: 3/2 − 3/400 = 597/400 USD, which reads as 1.4925.
 
@@ -52,13 +53,13 @@ The two smallest ladder steps are not whole units, and that is fine: 0.30 is 6/5
 
 | Stored | Dollars | Units |
 |---|---|---|
-| `pi/4` | 0.25 | 1 |
-| `3*pi/10` | 0.30 | 6/5 |
-| `3*pi/4` | 0.75 | 3 |
-| `93*pi/2` | 46.50 | 186 |
-| `80*pi` | 80.00 | 320 |
+| `(1/4)π` | 1/4 | 1 |
+| `(3/10)π` | 3/10 | 1 + 1/5 |
+| `(3/4)π` | 3/4 | 3 |
+| `(46 + 1/2)π` | 46 + 1/2 | 186 |
+| `80π` | 80 | 320 |
 
-Replace `pi` with 1 and you have the dollars. No calculator needed for most of them.
+Cover the π and you have the dollars. Multiply by 4 for the units.
 
 ## Quick reference
 

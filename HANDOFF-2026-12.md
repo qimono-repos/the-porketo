@@ -104,7 +104,7 @@ Lemon charged 0.5% per trade on earlier receipts. Its current fee and minimum or
 
 ## 5. The daily routine in January
 
-**The unit (Albert, 30 December): 1 unit = 0.25 USD = π/4 radians, from 1 January 2027.** Before that, "unit" in this repository meant 0.75. By hand: dollars × 4 = units. How amounts are written and stored: [π-radian protocol](the-porketo/protocols/pi-radian-monetary-unit.md).
+**The unit (Albert, 30 December): 1 unit = 0.25 USD = π/4 radians, from 1 January 2027.** Before that, "unit" in this repository meant 0.75. By hand: dollars × 4 = units. Our own notation has no decimals: (46 + 1/2)π, never 46.5π. Decimals are only for what an app asks you to type and what a receipt prints. How amounts are written and stored: [π-radian protocol](the-porketo/protocols/pi-radian-monetary-unit.md).
 
 Two slots a day, 1 to 31 January, 62 in all. Each slot is 3 units (0.75 USD); the month is 186 units (46.50 USD). Slot number = (day - 1) × 2 + 1 for the morning, + 2 for the night.
 
@@ -113,12 +113,12 @@ Two slots a day, 1 to 31 January, 62 in all. Each slot is 3 units (0.75 USD); th
 
 At each slot:
 
-1. **Harvest first.** Compare each lot with its anchor, which is the amount really paid for it. Take 50% of the excess and move to the nearest step: 0.30, 0.45, 0.75, 1.50, 2.25, 3.75 or 6.00 (in units: 6/5, 9/5, 3, 6, 9, 15 or 24). The step must never be more than 50% of the excess; if it is, take the next step down. If no step fits, wait. For Solana, start at the 0.75 step, because Robinhood does not cover the network fee on swaps under 0.50.
+1. **Harvest first.** Compare each lot with its anchor, which is the amount really paid for it. The formula is h = (c − i)/2 when c > i, otherwise 0, where c is the value of the lot now (quantity × price) and i is the anchor. Take that 50% of the excess and move to the nearest step: 0.30, 0.45, 0.75, 1.50, 2.25, 3.75 or 6.00 (in units: 6/5, 9/5, 3, 6, 9, 15 or 24). The step must never be more than 50% of the excess; if it is, take the next step down. If no step fits, wait. For Solana, start at the 0.75 step, because Robinhood does not cover the network fee on swaps under 0.50.
 2. **Then invest 3 units (0.75 USD)** from the reserve, only in the five assets.
    - Score: dip from the 2-month high 40%, upside 20%, news 25%, volatility 10%, momentum 5%.
    - Team A (strong conviction and low risk of disappearing) takes 3 units, Team B takes 2, Team C takes 1. So a slot is one A, or one B and one C, or three Cs. ALGO is capped lower, because a protocol can be hacked.
-3. **Missed slots carry forward.** They are not forgiven.
-4. **Each reserve stays in its app.** Binance's 15 buys only ALGO, through Convert. Lemon's 45 buys ANT, IONQ and FSLR; Lemon may need about 1 USD an order, 4 units (not confirmed), so save units up there. Robinhood's 14 buys only SOL, at least 2 units (0.50) at a time.
+3. **Missed slots carry forward, and slots can borrow from each other** to reach an app's minimum order. Keep one number: balance = 3 × slots due − units invested. Below 0 means borrowed. [Table and example](the-porketo/protocols/catch-up-process.md#the-one-number-to-keep).
+4. **Each reserve stays in its app.** Binance's 15 buys only ALGO, through Convert. Lemon's 45 buys ANT, IONQ and FSLR; Lemon may need about 1 USD an order, 4 units (not confirmed), so borrow or save units there. Robinhood's 14 buys only SOL, at least 2 units (0.50) at a time.
 5. **Two pockets in every app.** USDC is the money to invest; USDT is where harvests land. Never swap one into the other. Clean-up sales are not harvests, so their proceeds go to USDC where the app allows it. Lemon may not offer USDC (Albert is checking); if not, track its harvested part as a number in MongoDB. Claude's reading, not confirmed by Albert: once an app's USDC is used up, slots there buy directly from its USDT.
 
 **Do not mix the two yardsticks.** To buy, look at the market's 2-month high and the news. To harvest, look at the lot's own anchor.

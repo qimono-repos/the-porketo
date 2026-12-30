@@ -2,17 +2,14 @@ JANUARY SLOT · {TIME} Paramaribo (GMT-3)
 Slot # of 62 = (day of January − 1) × 2 + {K}.
 {MARKET}
 
-1. Harvest first: protocols/harvest-ladder.md (step ≤ 50% of excess, minimum 0.30 USDT = 6/5 of a unit; no step fits = wait). Settles in USDT.
+1. Harvest first: half of the gain, h = (c − i)/2 when c > i; c = worth now, i = paid. Then protocols/harvest-ladder.md (step ≤ 50% of excess, minimum 0.30 USDT = 6/5 of a unit; no step fits = wait). Settles in USDT.
 2. Invest 3 units = 0.75 USD from the reserve (1 unit = 0.25 USD = π/4). Split: 3 on one asset (A), 2 + 1 (B + C) or 1 + 1 + 1 (C + C + C). Missed slots carry forward.
+   Balance = 3 × slots due − units invested so far (USD paid × 4). Below 0 = borrowed from the next slots.
 3. Only the assets on the January plan page (link below).
-4. Each app buys only its own assets, from its own reserve. The plan page says which. Small orders: Robinhood needs at least 0.50 (2 units); Lemon may need about 1 USD (4 units, not confirmed). Save units up until they pass.
+4. Each app buys only its own assets, from its own reserve. The plan page says which. Small orders: Robinhood needs at least 0.50 (2 units); Lemon may need about 1 USD (4 units, not confirmed). Slots can borrow units from each other to reach a minimum.
 5. Book real fills only, from the receipt, in MongoDB (the_porketo_db.trades).
 
 Cadence: 2 slots a day, 62 slots, 186 units, 46.50 USD.
-
-Google Sheet (book)
-
-https://docs.google.com/spreadsheets/d/1X5JbgerRy5gv6uttPw3dOlw3Dj-qXfmOBDKlx1vX9V0
 
 Binance Convert
 

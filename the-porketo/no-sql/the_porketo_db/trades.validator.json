@@ -60,7 +60,7 @@
         "description": "Optional, for events from 2027-01-01. Exact fractions beside the receipt figures, which stay as printed. See README, 'Exact amounts'.",
         "properties": {
           "usd": { "bsonType": ["object", "null"], "required": ["num", "den"], "properties": { "num": { "bsonType": ["int", "long"] }, "den": { "bsonType": ["int", "long"], "minimum": 1 } }, "description": "The amount decided, in USD, e.g. 3/4. Null when nothing was decided (clean-up sales, swaps)." },
-          "theta": { "bsonType": ["string", "null"], "description": "usd times pi, as text with pi as a symbol, never reduced to one turn: '3*pi/4', '80*pi'. Derived from usd alone." },
+          "theta": { "bsonType": ["string", "null"], "pattern": "^(0|π|[1-9][0-9]*π|\\(([1-9][0-9]* \\+ )?[1-9][0-9]*/[1-9][0-9]*\\)π)$", "description": "usd times π, as plain Unicode text, no decimals, never reduced to one turn: '(3/4)π', '80π', '(46 + 1/2)π'. Derived from usd alone." },
           "fee": {
             "bsonType": ["object", "null"],
             "required": ["asset", "rate", "base", "expr", "amount"],
@@ -69,7 +69,7 @@
               "asset": { "bsonType": "string", "description": "What the fee, its base and its amount are counted in, e.g. USD." },
               "rate": { "bsonType": "object", "required": ["num", "den"], "properties": { "num": { "bsonType": ["int", "long"] }, "den": { "bsonType": ["int", "long"], "minimum": 1 } }, "description": "0.5% is 1/200." },
               "base": { "bsonType": "object", "required": ["num", "den"], "properties": { "num": { "bsonType": ["int", "long"] }, "den": { "bsonType": ["int", "long"], "minimum": 1 } }, "description": "The gross amount printed on the receipt, e.g. 0.7493 is 7493/10000." },
-              "expr": { "bsonType": "string", "description": "base * rate, e.g. '7493/10000 * 1/200'." },
+              "expr": { "bsonType": "string", "description": "base × rate, e.g. '7493/10000 × 1/200'." },
               "amount": { "bsonType": "object", "required": ["num", "den"], "properties": { "num": { "bsonType": ["int", "long"] }, "den": { "bsonType": ["int", "long"], "minimum": 1 } }, "description": "The result, in lowest terms." }
             }
           }
