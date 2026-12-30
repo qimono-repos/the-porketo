@@ -73,28 +73,28 @@ Each app holds its own players, with no transfers between apps (approved by Albe
 
 **The real distribution at the start of January** (asked for by Albert, 30 December, 17:41):
 
-![Pie chart of what is really held at the start of January: Anthropic 79.01, IonQ 79.29, First Solar 12.02, Jinko 12.03, Algorand 30.23, Solana 24.48, cash 49.99, total 287.05 USD](2026-12-30-january-2027-start-pie.png)
+![Pie chart of what is really held at the start of January: Anthropic 79.01, IonQ 79.29, First Solar 12.02, Jinko 12.03, Algorand 30.23, Solana 24.50, cash 49.99, total 287.07 USD](2026-12-30-january-2027-start-pie.png)
 
 | Asset | USD | Share | App |
 |---|---|---|---|
 | IonQ | 79.29 | 27.6% | Lemon |
 | Anthropic | 79.01 | 27.5% | Lemon |
 | Algorand | 30.23 | 10.5% | Binance |
-| Solana | 24.48 | 8.5% | Robinhood |
+| Solana | 24.50 | 8.5% | Robinhood |
 | Jinko | 12.03 | 4.2% | Lemon |
 | First Solar | 12.02 | 4.2% | Lemon |
 | Cash | 49.99 | 17.4% | Lemon 25.63, Binance 10.20, Robinhood 14.16 |
-| **Total** | **287.05** | | Lemon 207.98, Binance 40.43, Robinhood 38.64 |
+| **Total** | **287.07** | | Lemon 207.98, Binance 40.43, Robinhood 38.66 |
 
-Read from the apps between 16:48 and 17:34 on 30 December. Robinhood's holdings are from 29 December, with Solana at 58.85 (CoinGecko, 17:42). Shares are rounded. Prices move, so 1 January will differ slightly.
+Read from the apps between 16:48 and 17:41 on 30 December. Robinhood's own total shows 38.65; the cent is rounding. Shares are rounded. Prices move, so 1 January will differ slightly.
 
-**Now, 30 December, 17:34 Paramaribo time** (screenshots and Albert's readings; Robinhood from the evening of the 29th):
+**Now, 30 December, 17:34 Paramaribo time** (screenshots and Albert's readings; Robinhood confirmed on screen at 17:41):
 
 | App | In place | Cash | Still to do |
 |---|---|---|---|
 | Robinhood | SOL 0.41604686 (about 25) | 14.16 USDC | nothing |
 | Binance | ALGO 257.11580648 (about 30) | 10.20 USDC (17:34, after 5.00 withdrawn from Binance) | nothing |
-| Lemon | IONQ 79.29, ANT 79.01 (both 16:48); JKS 12.03, FSLR 12.02 (17:20) | 25.63 USDt (read by Albert, 17:32, after 9.00 withdrawn from Lemon) | nothing. DUK, NXT, ENPH, ALB and OKLO are sold; some receipts are still to come |
+| Lemon | IONQ 79.29, ANT 79.01 (both 16:48; IONQ receipt: 2.196483516 at 34.13, 75.33 USDt debited); JKS 12.03, FSLR 12.02 (17:20) | 25.63 USDt (read by Albert, 17:32, after 9.00 withdrawn from Lemon) | nothing. DUK, NXT, ENPH, ALB and OKLO are sold; the sales are booked from cash totals, so no more receipts are needed (Albert, 17:42) |
 
 The steps as they were planned and done:
 
