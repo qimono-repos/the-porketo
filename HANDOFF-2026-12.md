@@ -31,7 +31,7 @@ Never guess a missing number. Use British English and short, plain sentences, be
 | Grok | Decisions, from 1 January 2027. Knows the project already. | This whole file, then ask Albert what has changed since 29 December |
 | Mistral | Second opinion. New to the team. | This whole file, then the buy and harvest criteria and the harvest ladder (section 8) |
 
-**If you remember this project from before:** your memory may be older than these decisions. Where the two differ, this file wins. The usual differences are the assets (now five), the pace (now 2 slots a day of 0.75) and the trade book (now MongoDB, not the Google Sheet).
+**If you remember this project from before:** your memory may be older than these decisions. Where the two differ, this file wins. The usual differences are the assets (now five), the pace (now 2 slots a day of 0.75 USD), the unit (now 0.25 USD, it was 0.75) and the trade book (now MongoDB, not the Google Sheet).
 
 **Before you finish a conversation,** give Albert a short note to save here: what was decided, what was traded (with the receipt), and what is still open. The next model may not see your conversation.
 
@@ -104,19 +104,21 @@ Lemon charged 0.5% per trade on earlier receipts. Its current fee and minimum or
 
 ## 5. The daily routine in January
 
-Two slots a day, 1 to 31 January, 62 in all. Slot number = (day - 1) × 2 + 1 for the morning, + 2 for the night.
+**The unit (Albert, 30 December): 1 unit = 0.25 USD = π/4 radians, from 1 January 2027.** Before that, "unit" in this repository meant 0.75. By hand: dollars × 4 = units. How amounts are written and stored: [π-radian protocol](the-porketo/protocols/pi-radian-monetary-unit.md).
+
+Two slots a day, 1 to 31 January, 62 in all. Each slot is 3 units (0.75 USD); the month is 186 units (46.50 USD). Slot number = (day - 1) × 2 + 1 for the morning, + 2 for the night.
 
 - **11:30 Paramaribo:** 09:30 in New York, when US stocks open. For a stock, wait about 15 minutes for the price to settle. US markets are closed on 1 and 18 January and at weekends.
 - **23:30 Paramaribo:** 11:30 the next morning in Seoul. Check the KOSPI index. Seoul is closed on Friday and Saturday nights, Paramaribo time.
 
 At each slot:
 
-1. **Harvest first.** Compare each lot with its anchor, which is the amount really paid for it. Take 50% of the excess and move to the nearest step: 0.30, 0.45, 0.75, 1.50, 2.25, 3.75 or 6.00. The step must never be more than 50% of the excess; if it is, take the next step down. If no step fits, wait. For Solana, start at the 0.75 step, because Robinhood does not cover the network fee on swaps under 0.50.
-2. **Then invest one unit of 0.75 USD** from the reserve, only in the five assets.
+1. **Harvest first.** Compare each lot with its anchor, which is the amount really paid for it. Take 50% of the excess and move to the nearest step: 0.30, 0.45, 0.75, 1.50, 2.25, 3.75 or 6.00 (in units: 6/5, 9/5, 3, 6, 9, 15 or 24). The step must never be more than 50% of the excess; if it is, take the next step down. If no step fits, wait. For Solana, start at the 0.75 step, because Robinhood does not cover the network fee on swaps under 0.50.
+2. **Then invest 3 units (0.75 USD)** from the reserve, only in the five assets.
    - Score: dip from the 2-month high 40%, upside 20%, news 25%, volatility 10%, momentum 5%.
-   - Team A (strong conviction and low risk of disappearing) takes 3 slots, Team B takes 2, Team C takes 1. ALGO is capped lower, because a protocol can be hacked.
+   - Team A (strong conviction and low risk of disappearing) takes 3 units, Team B takes 2, Team C takes 1. So a slot is one A, or one B and one C, or three Cs. ALGO is capped lower, because a protocol can be hacked.
 3. **Missed slots carry forward.** They are not forgiven.
-4. **Each reserve stays in its app.** Binance's 15 buys only ALGO, through Convert. Lemon's 45 buys ANT, IONQ and FSLR; if Lemon's minimum order is above 0.75, save units up. Robinhood's 14 buys only SOL.
+4. **Each reserve stays in its app.** Binance's 15 buys only ALGO, through Convert. Lemon's 45 buys ANT, IONQ and FSLR; Lemon may need about 1 USD an order, 4 units (not confirmed), so save units up there. Robinhood's 14 buys only SOL, at least 2 units (0.50) at a time.
 5. **Two pockets in every app.** USDC is the money to invest; USDT is where harvests land. Never swap one into the other. Clean-up sales are not harvests, so their proceeds go to USDC where the app allows it. Lemon may not offer USDC (Albert is checking); if not, track its harvested part as a number in MongoDB. Claude's reading, not confirmed by Albert: once an app's USDC is used up, slots there buy directly from its USDT.
 
 **Do not mix the two yardsticks.** To buy, look at the market's 2-month high and the news. To harvest, look at the lot's own anchor.
@@ -136,7 +138,7 @@ At each slot:
 - **No access to MongoDB?** Write each trade in this form and ask Albert to save it for later booking:
 
 ```text
-EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | units | price | amount paid or received | fee and its currency | venue | method | order number | slot
+EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | quantity | price | amount paid or received | fee and its currency | venue | method | order number | slot | amount decided, in units of 0.25
 ```
 
 ## 7. Still open
@@ -158,7 +160,8 @@ EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | units | 
 |---|---|
 | Full January decision, with its history | [2026-12-29-january-2027-portfolio.md](the-porketo/DECISIONS/strategy/2026-12-29-january-2027-portfolio.md) |
 | Buy and harvest criteria (read before any trade) | [2026-10-16-buy-and-harvest-decision-criteria.md](the-porketo/DECISIONS/strategy/2026-10-16-buy-and-harvest-decision-criteria.md) |
-| Teams A, B and C | [three-units-per-slot-fibonacci-tiers.md](the-porketo/DECISIONS/strategy/three-units-per-slot-fibonacci-tiers.md) (its 3 units per slot is 1 in January) |
+| Teams A, B and C | [three-units-per-slot-fibonacci-tiers.md](the-porketo/DECISIONS/strategy/three-units-per-slot-fibonacci-tiers.md) (3 units per slot, now of 0.25 USD each) |
+| Money unit: 1 unit = 0.25 USD = π/4 | [pi-radian-monetary-unit.md](the-porketo/protocols/pi-radian-monetary-unit.md) and its [examples](the-porketo/protocols/pi-radian-monetary-unit-examples.md) |
 | January simulation: how often the month ends in profit | [BACKTESTS/january-2027](the-porketo/BACKTESTS/january-2027/README.md) |
 | Harvest ladder | [harvest-ladder.md](the-porketo/protocols/harvest-ladder.md) |
 | Catching up on missed slots | [catch-up-process.md](the-porketo/protocols/catch-up-process.md) |

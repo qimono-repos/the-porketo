@@ -19,6 +19,8 @@ represented so that class of loss cannot recur in the new model.
 represent decimal fractions like 0.10 exactly, so they drift. No money value in
 the system is ever a `float`/`double`.
 
+> **From 1 January 2027,** amounts we decide on are stored as a fraction of two integers with π as a symbol ([π-radian protocol](../protocols/pi-radian-monetary-unit.md)). The rule above still holds: no floats. Receipt figures stay as printed.
+
 ## The representation: integer-with-scale (fixed-point)
 
 Store every monetary amount as:

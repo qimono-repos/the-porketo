@@ -13,14 +13,14 @@
 
 > ## 📌 CURRENT PLAN, January 2027
 >
-> Five assets, self-funding, two slots a day at 11:30 and 23:30 Paramaribo, 0.75 USD each. Split approved on 29 December. Read [`DECISIONS/strategy/2026-12-29-january-2027-portfolio.md`](DECISIONS/strategy/2026-12-29-january-2027-portfolio.md) first. It replaces the slot routine below for January.
+> Five assets, self-funding, two slots a day at 11:30 and 23:30 Paramaribo, 0.75 USD each (3 units; [1 unit = 0.25 USD = π/4](protocols/pi-radian-monetary-unit.md) from 1 January). Split approved on 29 December. Read [`DECISIONS/strategy/2026-12-29-january-2027-portfolio.md`](DECISIONS/strategy/2026-12-29-january-2027-portfolio.md) first. It replaces the slot routine below for January.
 
 > ## ⏱ CHECKPOINT ROUTINE — every slot
 >
 > Slot status lives in the book's **`Slots` tab** (summary on `Dashboard!A18`): `UP TO DATE`, `CATCH UP · N units` or `AHEAD · WAIT`.
 > Follow [`protocols/catch-up-process.md`](protocols/catch-up-process.md): time → latest move → harvest → invest → log the slot.
 > When ahead, follow [`protocols/ahead-wait-process.md`](protocols/ahead-wait-process.md).
-> To size a catch-up batch with any AI, paste [`AI/prompts/catch-up-investment-batch.md`](AI/prompts/catch-up-investment-batch.md). The owed number is **units** (× 0.75 = USDC), never dollars.
+> To size a catch-up batch with any AI, paste [`AI/prompts/catch-up-investment-batch.md`](AI/prompts/catch-up-investment-batch.md). The owed number is **units** (× 0.25 = USD from 1 January 2027; × 0.75 before), never dollars.
 > The price worker refreshes at 03:00, 09:00, 15:00 and 21:00 Halifax, one hour before each slot (04, 10, 16, 22). So at every slot, the Prices tab is at most an hour old.
 
 A model-independent trading research, knowledge, experimentation, and decision system.

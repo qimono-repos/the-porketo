@@ -37,7 +37,9 @@ printing. So the "16 decimals" ceiling is gone for both kinds of numbers.
 
 ## 3. Radians: where they help and where they don't
 
-**Converting USD to radians (USD ÷ π) is not recommended.** It only rescales: it carries the same
+> **Decided since (Albert, 2026-12-30): from 1 January 2027 money is expressed in radians, 1 USD = π, 1 unit = 0.25 USD = π/4.** This replaces the advice in the next paragraph. Its objection does not apply to the form chosen: the amount is stored as a fraction with π as a symbol (`3*pi/4`), so nothing becomes irrational and nothing is lost. See the [π-radian protocol](../protocols/pi-radian-monetary-unit.md). The profit angle below remains useful as a second, different angle.
+
+*Text of 2026-11-07:* **Converting USD to radians (USD ÷ π) is not recommended.** It only rescales: it carries the same
 information, turns every exact receipt amount (a fraction) into an irrational number, and every
 comparison with a venue price has to convert back. More compute, no new insight.
 
@@ -92,6 +94,8 @@ Because all lots share the same axes, every lot can go on **one** chart: points 
 harvest line are harvest candidates. That is the console/scripted view of the killer feature.
 
 ## 6. What would change in `the_porketo_db.trades` (not done yet)
+
+> **Since 2026-12-30:** the first point below became the optional `exact` sub-document, for events from 1 January 2027. See [the trade book](the_porketo_db/README.md#exact-amounts-from-1-january-2027).
 
 Proposal, pending Albert's go:
 - optional `intended: { expr, value }` on BUY/SELL events (the defined amount behind the trade);

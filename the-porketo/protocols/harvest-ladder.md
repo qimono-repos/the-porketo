@@ -6,6 +6,15 @@ Adopted: 2026-10-21 (ART). Replaces odd-amount harvests.
 
 0.30 · 0.45 · 0.75 · 1.50 · 2.25 · 3.75 · 6.00
 
+**In units from 1 January 2027 (1 unit = 0.25 USD = π/4). The dollar steps are unchanged:**
+
+| USDT | 0.30 | 0.45 | 0.75 | 1.50 | 2.25 | 3.75 | 6.00 |
+|---|---|---|---|---|---|---|---|
+| Units | 6/5 | 9/5 | 3 | 6 | 9 | 15 | 24 |
+| Angle | 3π/10 | 9π/20 | 3π/4 | 3π/2 | 9π/4 | 15π/4 | 6π |
+
+How the steps were chosen, in the unit of 2026 (1 unit = 0.75):
+
 - 0.75 = 1 unit (same unit as checkpoints).
 - Below the unit, steps follow Fibonacci multiples of 0.15 (2, 3, 5), rounded for real-world amounts.
 - Above the unit, steps are 2, 3, 5, 8 units.

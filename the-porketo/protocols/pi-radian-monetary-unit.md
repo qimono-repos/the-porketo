@@ -1,196 +1,145 @@
 # π-Radian Monetary Unit Protocol
 
-**Status**: Active proposal / implementation guide  
-**Date**: 2026-12-15  
-**Repository**: qimono-repos/the-porketo  
-**Working unit**: $0.25 ≡ π/4 radians
+**Status:** in force from 1 January 2027 (decided by Albert, 2026-12-30)
+**First version:** Grok with Albert, 2026-12-15. **Revised:** 2026-12-30, Claude, to keep every step exact.
+**Unit:** 1 unit = 0.25 USD = π/4 radians
+**Worked examples:** [pi-radian-monetary-unit-examples.md](pi-radian-monetary-unit-examples.md)
+
+> **Before 2027, "unit" in this repository means 0.75 USD.** Older pages keep their text. From 1 January 2027 it means 0.25 USD. In the trade book, the field `units` is something else again: the quantity of the asset.
 
 ## Purpose
 
-Store and manipulate monetary quantities (especially tiny fractional positions and percentage wallet fees/taxes) as exact mathematical expressions involving π (radians) instead of decimal floating-point numbers.
+Store the money we decide on (investments, harvests, percentage fees) as an exact expression, and work out the dollar figure only when someone reads it. A 0.5% fee on one unit is 0.00125 USD. A screen shows that as 0.00; as an expression it is exactly π/800.
 
-This avoids precision loss for very small amounts (e.g., fractional AXS or similar tokens near $0.50) and for repeated percentage calculations. The numerical dollar value is computed only at retrieval or display time.
+The form also matches the complex exponential used in quantum computing, `e^(iθ)`.
 
-The representation also aligns with complex exponential form used in quantum computing courses (`e^{iθ}`).
+## The mapping
 
-## Core Mapping
+1 USD = π radians. Therefore:
 
-**Working unit**: 1 quarter-dollar ($0.25) ≡ π/4 radians.
+| | Units (n) | Dollars (V) | Angle (θ) |
+|---|---|---|---|
+| One unit | 1 | 0.25 | π/4 |
+| Two units | 2 | 0.50 | π/2 |
+| **One slot** | **3** | **0.75** | **3π/4** |
+| One dollar | 4 | 1.00 | π |
+| **One day (2 slots)** | **6** | **1.50** | **3π/2** |
+| Full circle | 8 | 2.00 | 2π |
+| **January (62 slots)** | **186** | **46.50** | **93π/2** |
+| Eighty dollars | 320 | 80.00 | 80π |
 
-Therefore:
+## Four rules
 
-- $0.25 = 1 unit = π/4 radians
-- $0.50 = 2 units = π/2 radians
-- $0.75 = 3 units = 3π/4 radians
-- $1.00 = 4 units = π radians
-
-Any amount \(V\) (in USDC/USD) is stored via its **unit coefficient** \(n\):
-
-\[
-n = \frac{V}{0.25} = 4V
-\]
-
-The stored angle is:
-
-\[
-\theta = n \times \frac{\pi}{4} = V \cdot \pi
-\]
-
-(Equivalently, 1 USDC ≡ π radians when thinking in the coefficient of the full dollar.)
-
-On retrieval:
-
-\[
-V = \frac{\theta}{\pi} = n \times 0.25
-\]
-
-Store the rational coefficient \(n\) (integer or fraction) exactly. Apply π only when a human-readable value is needed.
-
-## Why This Unit
-
-- Fast input on a **regular calculator** (or mentally): divide dollar amount by 0.25 (or multiply by 4) to get a simple integer.
-- Clean fractions of π: halves and quarters map to π/2 and π/4.
-- Suitable for ~$75–80 monthly working capital (~300–320 units) and for micro-purchases.
-- Percentage fees multiply the coefficient exactly; π stays symbolic until the end.
-- Compatible with scientific calculator and Excel.
-
-## Input Workflow (Binance / Robinhood + Regular Calculator)
-
-1. Decide the dollar amount on the exchange app (e.g., $0.75 of AXS).
-2. On a regular calculator (or in head):
-   - \(0.75 \div 0.25 = 3\)
-   - or \(0.75 \times 4 = 3\)
-3. Enter the integer **3** (or fraction 3/4) into the system.
-4. System stores \(\theta = 3 \times \pi/4 = 3\pi/4\).
-5. Later fee/tax multiplications act only on the rational 3.
-
-No π key is required on the regular calculator.
+1. **Store whole numbers.** An amount is a fraction: numerator and denominator. Never a float.
+2. **π stays a symbol.** Write `3*pi/4`, not 2.356194. The exactness lives in the fraction; replacing π by its decimals is what loses precision.
+3. **Never reduce the angle in storage.** 80 USD is 80π, which is 40 full turns. Reducing it to one turn is data loss. Do it only when the phase itself is needed, and never write the result over the stored amount.
+4. **Receipts stay as printed.** The app has already rounded them. The exact expression goes beside the receipt, and the gap between the two is the rounding.
 
 ## Formulas
 
-| Operation              | Formula                                      |
-|------------------------|----------------------------------------------|
-| Units from dollars     | \( n = 4V \)                                 |
-| Dollars from units     | \( V = n / 4 \)                              |
-| Angle from units       | \( \theta = n \cdot \pi / 4 \)                 |
-| Angle from dollars     | \( \theta = V \cdot \pi \)                     |
-| Dollars from angle     | \( V = \theta / \pi \)                       |
-| Apply fee factor \(f\) | \( n' = n \times (1 - f) \) (keep rational) |
-| Exponential form       | \( z = e^{i \theta} = e^{i V \pi} \)         |
+| Operation | Formula |
+|---|---|
+| Units from dollars | n = 4V |
+| Dollars from units | V = n/4 |
+| Angle from units | θ = nπ/4 |
+| Angle from dollars | θ = Vπ |
+| Dollars from angle | V = θ/π (cancel the symbol) |
+| Fee at rate f | n × f, with f as a fraction: 0.5% = 1/200 |
+| Left after the fee | n × (1 − f) |
+| Exponential form | z = e^(iVπ) = e^(inπ/4) |
 
-## Conversion Table (selected values)
+## In front of the app, with a regular calculator
 
-| Dollars (V) | Units (n) | Angle θ          | Excel (angle)     |
-|-------------|-----------|------------------|-------------------|
-| 0.25        | 1         | π/4             | `=1*PI()/4`       |
-| 0.50        | 2         | π/2             | `=2*PI()/4`       |
-| 0.75        | 3         | 3π/4            | `=3*PI()/4`       |
-| 1.00        | 4         | π               | `=4*PI()/4`       |
-| 2.00        | 8         | 2π              | `=8*PI()/4`       |
-| 0.0000005   | 0.000002  | 0.0000005π      | `=0.0000005*PI()` |
-| 75.00       | 300       | 75π             | `=300*PI()/4`     |
-| 80.00       | 320       | 80π             | `=320*PI()/4`     |
+1. Decide the dollars: 0.75.
+2. Multiply by 4: **3 units**.
+3. Type the dollars in the app, and record the 3 units with the trade.
 
-## Excel Snippets
+No π key is needed. To go back, divide the units by 4.
+
+Minimum orders come from the apps, not from this protocol. Robinhood covers the network fee only from 0.50 USD, so use at least 2 units there. Lemon may need about 1 USD, which is 4 units, or exactly π (not confirmed).
+
+## Scientific calculator
+
+1. Enter the units, multiply by π, divide by 4. For 3 units: `3 × π ÷ 4 = 2.356…`
+2. To go back: divide the angle by π, then multiply by 4 for units.
+
+The screen shows a rounded view. Write down `3π/4`, not the decimals.
+
+## Excel
+
+Excel calculates in floating point, about 15 digits. `=0.75*0.995` is therefore not exact. To stay exact, keep the numerator and the denominator in two cells, both whole numbers below 10^15, and calculate on those.
+
+| | A: numerator | B: denominator | C: what it is |
+|---|---|---|---|
+| 2 | `3` | `4` | the amount, 3/4 USD |
+| 3 | `1` | `200` | the fee rate, 0.5% |
+| 4 | `=A2*A3` | `=B2*B3` | the fee, 3/800 USD |
+| 5 | `=A2*(B3-A3)` | `=B2*B3` | what is left, 597/800 USD |
+
+To read a value, which is the only place rounding happens:
 
 ```excel
-' Store coefficient n in cell A1 (e.g. 3 for $0.75)
-' Angle:
-=A1*PI()/4
-
-' Dollars back:
-=A1/4
-
-' Apply 0.1% fee (factor 0.999):
-=A1*0.999          ' new coefficient
-=A1*0.999*PI()/4   ' new angle
-
-' Exponential (complex):
-=IMEXP(COMPLEX(0, A1*PI()/4))
+Dollars:            =A5/B5
+Units:              =4*A5/B5
+Angle as text:      =A5&"*PI()/"&B5
+Angle as a number:  =A5/B5*PI()
+Phase:              =IMEXP(COMPLEX(0, A5/B5*PI()))
 ```
 
-## Python Snippets
+The last line gives the phase only (see below). In other regional settings, Excel may want `;` instead of `,`.
+
+## Python
+
+Standard library only. Floats are refused, because `0.1` as a float is already not one tenth.
 
 ```python
-import math
-from decimal import Decimal, getcontext
-getcontext().prec = 50  # high precision when needed
+from decimal import Decimal
+from fractions import Fraction
 
-def dollars_to_units(v: float | Decimal) -> Decimal:
-    return Decimal(v) * 4
+UNIT = Fraction(1, 4)  # USD, from 1 January 2027
 
-def units_to_angle(n: Decimal) -> Decimal:
-    return n * Decimal(math.pi) / 4
+def exact(x) -> Fraction:
+    """A whole number, Fraction, Decimal, or text such as "0.75" or "3/4"."""
+    if isinstance(x, bool) or not isinstance(x, (int, str, Decimal, Fraction)):
+        raise TypeError(f"not exact: {x!r}. Pass text, such as '0.75'")
+    return Fraction(x)
 
-def apply_fee(n: Decimal, fee_rate: Decimal) -> Decimal:
-    return n * (1 - fee_rate)
+def units(usd) -> Fraction:
+    return exact(usd) / UNIT
 
-# Example: $0.75
-n = dollars_to_units(Decimal("0.75"))  # 3
-theta = units_to_angle(n)               # 3π/4
-after_fee = apply_fee(n, Decimal("0.001"))  # 0.1% fee
-print(float(after_fee / 4))  # dollar value after fee
+def theta(usd) -> str:
+    """The angle as text. pi stays a symbol and the turns are kept."""
+    v = exact(usd)
+    top = {1: "pi", -1: "-pi"}.get(v.numerator, f"{v.numerator}*pi")
+    if v == 0:
+        return "0"
+    return top if v.denominator == 1 else f"{top}/{v.denominator}"
+
+def fee(usd, rate) -> Fraction:
+    return exact(usd) * exact(rate)
+
+slot = exact("0.75")
+print(units(slot))                      # 3
+print(theta(slot))                      # 3*pi/4
+print(fee(slot, "0.005"))               # 3/800
+print(theta(fee("0.25", "0.005")))      # pi/800
+print(theta(80))                        # 80*pi
+print(slot - fee(slot, "0.005"))        # 597/800
 ```
 
-For exact fractions prefer `fractions.Fraction` or keep numerator/denominator pairs.
+## The exponential form
 
-## Scientific Calculator Procedures
+z = e^(iθ) = e^(iVπ)
 
-1. Enter the unit count (e.g. 3).
-2. Multiply by π.
-3. Divide by 4.
-4. Result is the angle in radians.
-5. To recover dollars: divide the angle by π (or multiply units by 0.25).
+- **Unevaluated, the exponent carries the amount.** `e^(i·80π)` still says 80 USD, because the 80 is written in it.
+- **Evaluated or reduced, only the phase is left.** e^(i·80π) works out to 1, and so do 0 and 2 USD: the phase repeats every 2π, which is every 2 USD. The amount cannot be recovered from it.
+- **Adding money is multiplying exponentials.** e^(iπ/4) · e^(iπ/2) = e^(i3π/4): one unit plus two units is a slot.
 
-Example for $0.75:
-- 3 × π ÷ 4 → 3π/4
+So store the exponent, and evaluate only when the phase is what you want, for example in a quantum circuit.
 
-## Regular Calculator Procedures
+## In the trade book
 
-You never need π.
-
-1. Decide dollar amount on the exchange.
-2. Multiply by 4 (or divide by 0.25) to obtain units.
-3. Enter the resulting simple number (integer or short decimal/fraction) into the system.
-4. System handles the π conversion and all subsequent exact arithmetic on the coefficient.
-
-Example for $0.75:
-- 0.75 × 4 = 3
-- Input 3.
-
-Example for $75 monthly capital:
-- 75 × 4 = 300 units.
-
-## Tiny Amount / Fee Example (AXS ~$0.50)
-
-Purchase of 10^{-8} AXS ≈ $5×10^{-9}.
-
-- Units: \(n = 5\times10^{-9} \times 4 = 2\times10^{-8}\)
-- Store coefficient \(2\times10^{-8}\) (or as fraction).
-- 0.25% tax: multiply coefficient by 0.9975 — still exact.
-- Retrieve dollar value only when settling or displaying: \(n / 4\).
-
-## Exponential / Complex Form
-
-\[
-z = e^{i\theta} = e^{i \cdot n \cdot \pi / 4}
-\]
-
-This matches the phase representation from quantum computing. Magnitude can be kept separate if needed; for pure monetary tracking the phase (or the real coefficient) carries the value.
-
-## Implementation Notes for the Repository
-
-- Store the unit coefficient as a rational (numerator/denominator) or high-precision decimal string in the book / Mongo / logs.
-- Apply all multiplications (fees, splits, harvests) to the rational coefficient.
-- Convert to dollar or angle only for display, Binance input, or final settlement.
-- Existing harvest and checkpoint logic can continue to work in dollars; this protocol is an optional precision layer for micro-positions and tax accounting.
-
-## References
-
-- Pythagorean "all is number" tradition.
-- Euler's formula and complex exponentials.
-- Project buy/harvest criteria (2026-10-16).
-- Checkpoint cadence and USDC settlement rules.
+From 1 January 2027 a trade can carry an optional `exact` sub-document with the decided amount, its angle and the fee formula. Fields and rules: [no-sql/the_porketo_db](../no-sql/the_porketo_db/README.md#exact-amounts-from-1-january-2027). Older entries are not rewritten.
 
 ---
 

@@ -4,7 +4,8 @@
 **Decided by:** Albert (operator), in writing and on a voice call, 2026-12-29 between 19:33 and 20:48 Córdoba time (GMT-3). Voice transcripts may contain mishearings.
 **Written by:** Claude, so that any person or model can continue from here.
 **Trades done so far:** none reported. Everything below is a plan until a receipt says otherwise.
-**Supersedes, for January:** November's cadence of 6 slots a day at 1.50 USDC. January runs 2 slots a day at 0.75 (section 5a).
+**Supersedes, for January:** November's cadence of 6 slots a day at 1.50 USDC. January runs 2 slots a day at 0.75 USD (section 5a).
+**Unit:** from 1 January 2027, 1 unit = 0.25 USD = π/4, so a slot is 3 units (decision 13). Where a dated note below says "1 unit of 0.75", it uses the unit of 2026.
 
 ## 1. Decided
 
@@ -16,7 +17,7 @@
 6. **Each app holds its own players** (20:48). Robinhood: SOL. Binance: ALGO. Lemon: ANT, IONQ and FSLR. This replaces the earlier decision to close Robinhood.
 7. **Anthropic harvest rule:** anchor 80 USD once the position is cut to 80 (agreed by Albert, 20:19); harvest half of the value above it. Examples: 86 gives 3.00; 89 gives 4.50. At or below 80, no harvest. Until the cut is made, the anchor is 100.
 8. **The split, approved 20:26, without Ronin since 20:44:** ANT 80, IONQ 80, ALGO 30, FSLR 15 and, since the 20:48 layout, SOL about 29, now about 25 (see 11). Reserve about 74. Schedule in section 5a.
-9. **Two slots a day,** 1 unit of 0.75 each, at 11:30 and 23:30 Paramaribo ([calendar file](../../calendar/porketo-january-2027.ics)).
+9. **Two slots a day,** 0.75 USD each (3 units since decision 13), at 11:30 and 23:30 Paramaribo ([calendar file](../../calendar/porketo-january-2027.ics)).
 10. **No special rule for Anthropic below 80** (Albert, 20:34). It is treated like the others: the slots may buy it lower, and harvesting waits until a lot is back above its anchor. There is no exit rule. The slots limit what can be added to 0.75 at a time.
 11. **The parked USDT goes to work** (Albert, 20:54 and 20:59). It was "sitting there doing nothing", and Albert accepts losing some fee. It becomes USDC on Solana together with PUMP, so Robinhood has about 14 free instead of 4, which was too little to choose freely. SOL is about 25, from ZEC, CARDS and HYPE only.
 12. **Two pockets in every app** (Albert, 20:59, keeping the direction the repository already had):
@@ -25,6 +26,10 @@
     - Clean-up sales, including the cut of Anthropic to 80, are not harvests. Their proceeds go to USDC where the app allows it.
     - Lemon may not offer USDC; Albert is checking. If it does not, all its cash is one balance there and the harvested part is tracked as a number in MongoDB.
     - *Claude's reading, not yet confirmed by Albert:* once an app's USDC is used up, slots there buy directly from its USDT.
+13. **The money unit is 0.25 USD, or π/4 radians** (Albert, 2026-12-30, 00:03), following the [π-radian protocol](../../protocols/pi-radian-monetary-unit.md):
+    - Still 2 slots a day and 0.75 USD a slot, now counted as **3 units**. January is 186 units, 46.50 USD.
+    - Each slot is split as **3** on one asset, **2 + 1**, or **1 + 1 + 1**.
+    - The angle is stored in full (80 USD is 80π). Reducing it to one turn is data loss, done only when needed.
 
 ## 2. Leans from the first call
 
@@ -119,35 +124,35 @@ Agreed at 20:19: the Anthropic anchor moves to 80.
 
 What applies, unchanged:
 
-- **Unit:** 0.75 USD. The reserve is about 96 units: 19 on Binance, 59 on Lemon and 18 on Robinhood.
+- **Unit:** 0.25 USD = π/4 (decision 13). The reserve of about 74 is about 296 units: 60 on Binance, 180 on Lemon and 56 on Robinhood.
 - **Every slot:** harvest first, then invest ([catch-up process](../../protocols/catch-up-process.md)). Missed slots carry forward.
-- **Teams A, B, C** weigh 3, 2 and 1 units, by conviction and survival risk ([tiers](three-units-per-slot-fibonacci-tiers.md)).
+- **Teams A, B, C** weigh 3, 2 and 1 units (0.75, 0.50 and 0.25 USD), by conviction and survival risk ([tiers](three-units-per-slot-fibonacci-tiers.md)).
 - **What to buy:** the scoring in [buy and harvest criteria](2026-10-16-buy-and-harvest-decision-criteria.md), limited to the five assets.
 - **How much to harvest:** the [harvest ladder](../../protocols/harvest-ladder.md), never above 50% of the excess.
 - **Recording:** ["Everything is a number"](../architecture/2026-10-04-everything-is-a-number-and-formulas-over-truncated-literals.md), 4 October. Store how a fee is derived, not the rounded 0.00.
 
-**Pace, decided by Albert, 20:25 (when the reserve was 64 units):** 1 unit a slot, 2 slots a day, at 11:30 and 23:30 Paramaribo (the second is 11:30 in Seoul, to watch the KOSPI).
+**Pace, decided by Albert, 20:25, in the unit of 2026 (0.75):** 1 unit a slot, 2 slots a day, at 11:30 and 23:30 Paramaribo (the second is 11:30 in Seoul, to watch the KOSPI).
 
-| Pace | Units a day | The 96 units last |
+| Pace | Units of 0.75 a day | The reserve (96 units of 0.75) lasts |
 |---|---|---|
 | October rule, 3 units a slot, 3 slots a day | 9 | about 10 days |
 | 1 unit a slot, 3 slots a day | 3 | all January: 93 units |
 | 1 unit a slot, 2 slots a day (chosen) | 2 | all January: 62 units, 46.50 USD, with about 27 USD left over |
 
-Harvests refill the pot. With 1 unit a slot, a Team A pick takes three slots, B two and C one. This adapts the rule of exactly 3 units per slot for January.
+Harvests refill the pot. In the new unit this pace is 3 units a slot, 6 a day and 186 in the month, so the original rule of exactly 3 units per slot applies as written: one A, or B + C, or C + C + C. An A pick now fills one slot (0.75), not three.
 
 **Venue limits:**
 
 - The reserve does not move between apps. Binance's 15 can only buy ALGO; Lemon's 45 can only buy ANT, IONQ and FSLR.
-- Robinhood's 14 can only buy SOL, about 18 units.
-- Lemon's minimum order is not confirmed. Albert is checking Lemon. If 0.75 is too small there, units are saved up until they pass the minimum.
+- Robinhood's 14 can only buy SOL, about 56 units. Buy at least 2 units (0.50) at a time, or the network fee is not covered.
+- Lemon's minimum order is not confirmed. Albert is checking Lemon. It may be about 1 USD, which is 4 units. Units are saved up until they pass the minimum.
 
 **Fees checked on 29 December** (official pages; the app's preview screen has the final word):
 
 | App | Fee | Smallest useful size |
 |---|---|---|
-| Robinhood swap | [0.80%](https://robinhood.com/us/en/support/articles/send-receive-and-swap-crypto) plus about 0.05% for the provider | 0.50: below that the network fee is not covered. So Solana harvests start at the 0.75 step |
-| Binance Convert | No separate fee; the cost is inside the quoted price | [0.01 USDC for ALGO](https://www.binance.com/en/convert/USDC/ALGO), so single units work |
+| Robinhood swap | [0.80%](https://robinhood.com/us/en/support/articles/send-receive-and-swap-crypto) plus about 0.05% for the provider | 0.50: below that the network fee is not covered. So Solana harvests start at the 0.75 step (3 units), and buys at 2 units |
+| Binance Convert | No separate fee; the cost is inside the quoted price | [0.01 USDC for ALGO](https://www.binance.com/en/convert/USDC/ALGO), so single units of 0.25 work |
 | Binance Stocks | 0.17 per order | 5 |
 | Lemon | 0.5% on old receipts | Albert is checking |
 

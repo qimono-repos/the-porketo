@@ -58,6 +58,7 @@ columns. `trades` keeps those columns and merges the two books with `assetClass`
 | Tier (at slot) | `tier` | string |
 | Trading slot # (e.g. `20`, `11–18`) | `slots: {first, last}` | ints; one slot → first == last |
 | Forecast Range / Forecast Value / Target Time / Result / Square Error / SPE | `forecast: {range, value, targetTime, result, squareError, spe}` | object |
+| — (new, from 1 Jan 2027) | `exact: {usd, theta, fee}` | optional object, see [Exact amounts](#exact-amounts-from-1-january-2027) |
 | — (new) | `bookedAt`, `bookedBy` | when and by whom the document was written |
 
 Required: `_id, executedAt, executedAtLocal, assetClass, asset, action, venue, method, anchorUsdc, usdcEqCashFlow`.
@@ -73,10 +74,44 @@ Extra fields are allowed.
   original in `relatedEvents`, not by editing history.
 - **Time**: November slots follow Paramaribo time (UTC−3). Store `executedAt` in UTC and
   keep the receipt text in `executedAtLocal`.
-- **November cadence**: 6 checkpoints/day (every 4 h), 2 units × 0.75 = **1.50 USDC per slot**.
+- **January 2027 cadence**: 2 slots/day (11:30 and 23:30 Paramaribo), 3 units × 0.25 = **0.75 USD per slot**.
+- **November cadence**: 6 checkpoints/day (every 4 h), 2 units × 0.75 = **1.50 USDC per slot**. Before 2027 one money unit was 0.75.
   `slots` numbers count from 1 within the exercise (see the Sheet's `Slots` tab for October).
 - Tokenized stocks (…B on Binance) are `assetClass: "stock"` with `underlying` set.
 - USDC/USDT funding, transfers and reconciliations are `assetClass: "cash"`.
+
+## Exact amounts, from 1 January 2027
+
+Decided by Albert, 2026-12-30: money we decide on is kept as an exact expression, 1 unit = 0.25 USD = π/4 ([protocol](../../protocols/pi-radian-monetary-unit.md)). A trade from 1 January 2027 can carry one optional sub-document, `exact`. **The receipt fields do not change:** they stay as printed, in Decimal128. Older events are not rewritten.
+
+Example (invented figures): a 0.75 USD decision that filled at 0.7493, with a 0.5% fee shown by the app.
+
+```json
+"exact": {
+  "usd": { "num": 3, "den": 4 },
+  "theta": "3*pi/4",
+  "fee": {
+    "asset": "USD",
+    "rate": { "num": 1, "den": 200 },
+    "base": { "num": 7493, "den": 10000 },
+    "expr": "7493/10000 * 1/200",
+    "amount": { "num": 7493, "den": 2000000 }
+  }
+}
+```
+
+| Field | Rule |
+|---|---|
+| `usd` | The amount decided, in USD. For a harvest, the ladder step (0.30 is 3/10). `null` when nothing was decided, as in clean-up sales and swaps. |
+| `theta` | θ = usd × π, so 4 units = π. It comes from `usd` alone and is not an independent field: never edit one without the other. π stays a symbol, and the angle is never reduced to one turn. |
+| `fee` | Only when the app shows its rate, otherwise `null`. `base` is the gross amount printed on the receipt, not the amount decided. `asset` is what the fee is charged in (usually `USD`). |
+
+- `num` and `den` are whole numbers, never decimals.
+- With neither a decided amount nor a visible fee rate, leave `exact` out.
+- **Money units are not stored:** they are 4 × `usd`. The field `units` is the quantity of the asset.
+- **The rounding is not stored:** it is `exact.fee.amount` minus the printed fee, worked out when read.
+- The validator file includes these fields. Extra fields are allowed anyway, so booking does not wait for Albert to attach it.
+- `EVT-0031` to `EVT-0040` (Robinhood, 30 December 2026) hold only the fee cents that the app printed. They stay as they are.
 
 ## Handy queries
 
@@ -86,6 +121,11 @@ db.trades.find().sort({ executedAt: -1 }).limit(5)                    // latest 
 db.trades.find({ assetClass: "crypto" }).sort({ executedAt: -1 })     // crypto only
 db.trades.find({ asset: "TSMB" }).sort({ executedAt: 1 })             // one asset's history
 db.trades.find({ "slots.first": { $lte: 12 }, "slots.last": { $gte: 12 } }) // what paid slot 12
+// January 2027: USD paid into slots so far. Units still owed = 3 x slots due - 4 x this number
+db.trades.aggregate([
+  { $match: { action: "BUY", "slots.first": { $gte: 1 }, executedAt: { $gte: ISODate("2027-01-01T03:00:00Z"), $lt: ISODate("2027-02-01T03:00:00Z") } } },
+  { $group: { _id: null, usd: { $sum: "$anchorUsdc" } } }
+])
 db.trades.aggregate([{ $group: { _id: "$assetClass", cash: { $sum: "$usdcEqCashFlow" } } }])
 ```
 

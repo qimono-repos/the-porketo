@@ -39,7 +39,7 @@ If any other file appears to contradict this one, this file wins until it is exp
 
 **Both price and news are always checked together.** Dip without news is incomplete; news without the dip number is incomplete.
 
-**Tiering (3 units per slot, 1 unit = 0.75 USDC):**
+**Tiering (3 units per slot; 1 unit = 0.25 USD = π/4 from 1 January 2027, and 0.75 USDC before that):**
 - Team A = 3 units: high conviction (e.g. near catalyst) AND low survival risk.
 - Team B = 2 units. Team C = 1 unit.
 - A slot = one A, or one B + one C, or three Cs.

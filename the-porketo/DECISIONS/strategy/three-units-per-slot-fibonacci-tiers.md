@@ -4,6 +4,8 @@
 - **Status:** Active standing rule
 - **Scope:** Every investment checkpoint/slot from Checkpoint 20 (2026-10-11 10:00 Halifax) through Event 98 (2026-10-30 22:00 Halifax), across the whole unified squad (crypto + tokenised stocks).
 
+> **From 1 January 2027 (Albert, 2026-12-30): 1 unit = 0.25 USD = π/4.** A slot is still exactly 3 units, which is now **0.75 USD**: A = 3 units (0.75), or B + C = 2 + 1 (0.50 + 0.25), or C + C + C = 1 + 1 + 1. The tier criterion below still applies. The amounts below use the unit of 2026 (0.75).
+
 ## Decision
 
 **Every slot deploys exactly 3 Fibonacci units = 2.25 USDC. No slot is left partly undeployed.**
