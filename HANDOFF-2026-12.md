@@ -48,7 +48,7 @@ Never guess a missing number. Use British English and short, plain sentences, be
 
 ## 2. The approved January portfolio
 
-Six assets and a cash reserve, about 302 USD in total. Albert approved it on 29 December and added Jinko on 30 December. **Each app holds its own players and its own reserve, with no transfers between apps** (20:48). Values in USD, from screenshots taken that day at 19:34 to 19:36.
+Six assets and a cash reserve, about 293 USD in total. Albert approved it on 29 December and added Jinko on 30 December. **Each app holds its own players and its own reserve, with no transfers between apps** (20:48). Values in USD, from screenshots taken that day at 19:34 to 19:36.
 
 | Asset | Ticker | Role | On 29 December | Target | Difference | Where |
 |---|---|---|---|---|---|---|
@@ -58,7 +58,7 @@ Six assets and a cash reserve, about 302 USD in total. Albert approved it on 29 
 | Algorand | ALGO | Quantum-ready crypto | 18.92 | 30 | +11 | Binance only |
 | First Solar | FSLR | Solar, US | 9.28 | 12 | +3 | Lemon only |
 | Jinko | JKS | Solar, China | 0 | 12 | +12 | Lemon only |
-| Reserve | cash | Pays for the daily slots | 0.74 | about 64 | +63 | Lemon 35, Binance 15, Robinhood 14 |
+| Reserve | cash | Pays for the daily slots | 0.74 | about 55 | +54 | Lemon 26, Binance 15, Robinhood 14 |
 
 ![Pie chart of the targets in the table above](the-porketo/DECISIONS/strategy/2026-12-29-january-2027-split-pie.png)
 
@@ -82,7 +82,7 @@ Lemon does not show how many units of each stock are held.
 |---|---|---|---|
 | Robinhood | SOL 0.41604686 (about 25) | 14.16 USDC | nothing |
 | Binance | ALGO 257.11580648 (about 30) | 15.20 USDC | nothing |
-| Lemon | IONQ 79.29, ANT 79.01 (both 16:48); JKS 12.03, FSLR 12.02 (17:20) | 34.63 USDt (read by Albert, 17:32) | nothing. DUK, NXT, ENPH, ALB and OKLO are sold; some receipts are still to come |
+| Lemon | IONQ 79.29, ANT 79.01 (both 16:48); JKS 12.03, FSLR 12.02 (17:20) | 25.63 USDt (read by Albert, 17:32, after 9.00 withdrawn from Lemon) | nothing. DUK, NXT, ENPH, ALB and OKLO are sold; some receipts are still to come |
 
 **All steps are done.** They are kept for the record.
 
@@ -129,7 +129,7 @@ At each slot:
    - Score: dip from the 2-month high 40%, upside 20%, news 25%, volatility 10%, momentum 5%.
    - Team A (strong conviction and low risk of disappearing) takes 3 units, Team B takes 2, Team C takes 1. So a slot is one A, or one B and one C, or three Cs. ALGO is capped lower, because a protocol can be hacked.
 3. **Missed slots carry forward, and slots can borrow from each other** to reach an app's minimum order. Keep one number: balance = 3 × slots due − units invested. Below 0 means borrowed. [Table and example](the-porketo/protocols/catch-up-process.md#the-one-number-to-keep).
-4. **Each reserve stays in its app.** Binance's 15 buys only ALGO, through Convert. Lemon's 35 buys ANT, IONQ, FSLR and JKS; Lemon may need about 1 USD an order, 4 units (not confirmed), so borrow or save units there. Robinhood's 14 buys only SOL, at least 2 units (0.50) at a time.
+4. **Each reserve stays in its app.** Binance's 15 buys only ALGO, through Convert. Lemon's 25.63 buys ANT, IONQ, FSLR and JKS; Lemon may need about 1 USD an order, 4 units (not confirmed), so borrow or save units there. Robinhood's 14 buys only SOL, at least 2 units (0.50) at a time.
 5. **Two pockets in every app.** USDC is the money to invest; USDT is where harvests land. Never swap one into the other. Clean-up sales are not harvests, so their proceeds go to USDC where the app allows it. Lemon may not offer USDC (Albert is checking); if not, track its harvested part as a number in MongoDB. Claude's reading, not confirmed by Albert: once an app's USDC is used up, slots there buy directly from its USDT.
 
 **Do not mix the two yardsticks.** To buy, look at the market's 2-month high and the news. To harvest, look at the lot's own anchor.
