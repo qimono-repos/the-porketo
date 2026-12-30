@@ -2,7 +2,7 @@
 
 **For:** any language model (ChatGPT, Mistral, Gemini, Grok, Claude) or person continuing this work with Albert.
 **Written by:** Claude, 2026-12-29, 20:35 Paramaribo time (GMT-3).
-**State:** the January 2027 plan is approved. **No January trade has been made yet.** If this file and a later receipt disagree, the receipt wins.
+**State:** the January 2027 plan is approved. **The clean-up trades are done except the last step on Lemon (section 4, updated 30 December, 17:15).** If this file and a later receipt disagree, the receipt wins.
 
 This file stands on its own. The links are for detail.
 
@@ -31,7 +31,7 @@ Never guess a missing number. Use British English and short, plain sentences, be
 | Grok | Decisions, from 1 January 2027. Knows the project already. | This whole file, then ask Albert what has changed since 29 December |
 | Mistral | Second opinion. New to the team. | This whole file, then the buy and harvest criteria and the harvest rule (section 8) |
 
-**If you remember this project from before:** your memory may be older than these decisions. Where the two differ, this file wins. The usual differences are the assets (now five), the pace (now 2 slots a day of 0.75 USD), the unit (now 0.25 USD, it was 0.75) and the trade book (now MongoDB, not the Google Sheet).
+**If you remember this project from before:** your memory may be older than these decisions. Where the two differ, this file wins. The usual differences are the assets (now six), the pace (now 2 slots a day of 0.75 USD), the unit (now 0.25 USD, it was 0.75) and the trade book (now MongoDB, not the Google Sheet).
 
 **Before you finish a conversation,** give Albert a short note to save here: what was decided, what was traded (with the receipt), and what is still open. The next model may not see your conversation.
 
@@ -48,7 +48,7 @@ Never guess a missing number. Use British English and short, plain sentences, be
 
 ## 2. The approved January portfolio
 
-Five assets and a cash reserve, about 303 USD in total, approved by Albert on 29 December. **Each app holds its own players and its own reserve, with no transfers between apps** (20:48). Values in USD, from screenshots taken that day at 19:34 to 19:36.
+Six assets and a cash reserve, about 302 USD in total. Albert approved it on 29 December and added Jinko on 30 December. **Each app holds its own players and its own reserve, with no transfers between apps** (20:48). Values in USD, from screenshots taken that day at 19:34 to 19:36.
 
 | Asset | Ticker | Role | On 29 December | Target | Difference | Where |
 |---|---|---|---|---|---|---|
@@ -56,8 +56,9 @@ Five assets and a cash reserve, about 303 USD in total, approved by Albert on 29
 | IonQ | IONQ | Stands for all of quantum | 14.14 | 80 | +66 | Lemon only |
 | Solana | SOL | Crypto | 32.19, in Lemon | about 25, in Robinhood | -7 | Robinhood only |
 | Algorand | ALGO | Quantum-ready crypto | 18.92 | 30 | +11 | Binance only |
-| First Solar | FSLR | Energy | 9.28 | 15 | +6 | Lemon only |
-| Reserve | cash | Pays for the daily slots | 0.74 | about 74 | +73 | Lemon 45, Binance 15, Robinhood 14 |
+| First Solar | FSLR | Solar, US | 9.28 | 12 | +3 | Lemon only |
+| Jinko | JKS | Solar, China | 0 | 12 | +12 | Lemon only |
+| Reserve | cash | Pays for the daily slots | 0.74 | about 64 | +63 | Lemon 35, Binance 15, Robinhood 14 |
 
 ![Pie chart of the targets in the table above](the-porketo/DECISIONS/strategy/2026-12-29-january-2027-split-pie.png)
 
@@ -81,7 +82,7 @@ Lemon does not show how many units of each stock are held.
 |---|---|---|---|
 | Robinhood | SOL 0.41604686 (about 25) | 14.16 USDC | nothing |
 | Binance | ALGO 257.11580648 (about 30) | 15.20 USDC | nothing |
-| Lemon | IONQ 79.29, ANT 79.01 | not seen since the last trades | the solar pair FSLR and JKS (chosen by Albert; amounts open, up to 15 in total), then sell the rest of DUK 9.54, FSLR 9.04, OKLO 6.32, NXT 5.67, ENPH 4.99 and ALB 4.36 |
+| Lemon | IONQ 79.29, ANT 79.01 | 18.84 USDt at 17:12, before any JKS buy | bring FSLR to 12 and buy 12 of JKS; sell DUK, NXT, ENPH and ALB; decide on OKLO. Values: DUK 9.54, FSLR 9.04, OKLO 6.32, NXT 5.67, ENPH 4.99 and ALB 4.36 |
 
 **Only step 5 is open.** The other steps are kept for the record.
 
@@ -106,7 +107,7 @@ Lemon does not show how many units of each stock are held.
    - **ANT cut done 30 Dec 16:34-16:36 Paramaribo time (EVT-0042 to EVT-0044):** 0.07882 ANT at 151.68 paid out in local currency by mistake, then converted to 11.35 USDt (the detour cost about 0.55); 0.06 ANT at 151.54, net 9.04 USDt. ANT now 79.38, anchor now 80. Lemon USDt 21.12.
    - **SOL sold 30 Dec by 16:40 Paramaribo time (EVT-0045):** all 0.54404182 SOL for 31.66 USDt net (fee not captured). Lemon holds no SOL. Lemon USDt 52.78.
 
-**5. Lemon, last step: the diversity pick.** On 30 December, 17:10, Albert chose a solar pair, FSLR and Jinko (JKS), and ruled out fossil fuels (so no CVX or DUK). Still open: the amounts (Claude suggests about 9 FSLR and 6 JKS) and whether OKLO is sold; see section 5b of the decision page. Until that is settled, sell none of FSLR, DUK, OKLO, NXT, ENPH and ALB. Afterwards, bring the chosen one to its target and sell the rest.
+**5. Lemon, last step: the diversity pick.** On 30 December, 17:10, Albert chose a solar pair, FSLR and Jinko (JKS), and ruled out fossil fuels (so no CVX or DUK). At 17:15 Albert set 12 USD for each, an even start. A 6 USDt buy of JKS was on screen at 17:12; check first whether it went through, and count it. To do: sell DUK, NXT, ENPH and ALB, bring FSLR from about 9 to 12, and buy 12 of JKS. Still open: whether OKLO is sold (Claude suggests yes). See decision 17 of the decision page.
 
 **6. IonQ: done 30 December.** Albert bought it up to 79.29 in one go. The buys planned for 5 and 19 January are cancelled, for IonQ and for ALGO.
 
@@ -124,11 +125,11 @@ Two slots a day, 1 to 31 January, 62 in all. Each slot is 3 units (0.75 USD); th
 At each slot:
 
 1. **Harvest first.** Compare each lot with its anchor, which is the amount really paid for it. **Take half of the gain, rounded down to an easy angle of π:** keep the whole dollars, then use 1/6, 1/4, 1/3, 1/2, 2/3, 3/4 or 5/6 for the rest. Value now is quantity × price. Examples: 89 against 80 gives 4 + 1/2 (type 4.50); 88.90 gives 4 + 1/3 (type 4.33). No gain, no harvest. The app may need a minimum: 0.50 on Robinhood, perhaps 1 USD on Lemon (not confirmed). [Full rule and calculator table](the-porketo/protocols/harvest-ladder.md). The steps of 0.30, 0.45 and so on are no longer used.
-2. **Then invest 3 units (0.75 USD)** from the reserve, only in the five assets.
+2. **Then invest 3 units (0.75 USD)** from the reserve, only in the six assets.
    - Score: dip from the 2-month high 40%, upside 20%, news 25%, volatility 10%, momentum 5%.
    - Team A (strong conviction and low risk of disappearing) takes 3 units, Team B takes 2, Team C takes 1. So a slot is one A, or one B and one C, or three Cs. ALGO is capped lower, because a protocol can be hacked.
 3. **Missed slots carry forward, and slots can borrow from each other** to reach an app's minimum order. Keep one number: balance = 3 × slots due − units invested. Below 0 means borrowed. [Table and example](the-porketo/protocols/catch-up-process.md#the-one-number-to-keep).
-4. **Each reserve stays in its app.** Binance's 15 buys only ALGO, through Convert. Lemon's 45 buys ANT, IONQ and FSLR; Lemon may need about 1 USD an order, 4 units (not confirmed), so borrow or save units there. Robinhood's 14 buys only SOL, at least 2 units (0.50) at a time.
+4. **Each reserve stays in its app.** Binance's 15 buys only ALGO, through Convert. Lemon's 35 buys ANT, IONQ, FSLR and JKS; Lemon may need about 1 USD an order, 4 units (not confirmed), so borrow or save units there. Robinhood's 14 buys only SOL, at least 2 units (0.50) at a time.
 5. **Two pockets in every app.** USDC is the money to invest; USDT is where harvests land. Never swap one into the other. Clean-up sales are not harvests, so their proceeds go to USDC where the app allows it. Lemon may not offer USDC (Albert is checking); if not, track its harvested part as a number in MongoDB. Claude's reading, not confirmed by Albert: once an app's USDC is used up, slots there buy directly from its USDT.
 
 **Do not mix the two yardsticks.** To buy, look at the market's 2-month high and the news. To harvest, look at the lot's own anchor.
@@ -159,9 +160,9 @@ EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | quantity
 | Anchors for the new purchases | Use the existing rule: each purchase is its own lot, and its anchor is the amount paid. |
 | Lemon's current fee and minimum order | Read them on Lemon's preview screen at the first sale. |
 
-**Known risks:** IonQ loses money and fell about 27% in 2026. Algorand had already risen 45% in 30 days. The five tend to fall together: Anthropic and IonQ are two thirds of the invested money, and the cash reserve is the only cushion.
+**Known risks:** IonQ loses money and fell about 27% in 2026. Algorand had already risen 45% in 30 days. Jinko is losing money and fell about 75% in a year. The six tend to fall together: Anthropic and IonQ are two thirds of the invested money, and the cash reserve is the only cushion.
 
-**Bias to know about:** Claude, which wrote this file, is made by Anthropic, one of the five assets. A second opinion on that position is welcome.
+**Bias to know about:** Claude, which wrote this file, is made by Anthropic, one of the six assets. A second opinion on that position is welcome.
 
 ## 8. Where everything is
 

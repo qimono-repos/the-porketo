@@ -1,4 +1,4 @@
-# January 2027 portfolio: from 22 assets to five
+# January 2027 portfolio: from 22 assets to six
 
 **Status:** in force from 2026-12-29. Items marked *lean* or *open* are not final.
 **Decided by:** Albert (operator), in writing and on a voice call, 2026-12-29 between 19:33 and 20:48 Paramaribo time (GMT-3). Voice transcripts may contain mishearings.
@@ -9,14 +9,14 @@
 
 ## 1. Decided
 
-1. **Five assets only:** Anthropic (ANT), IonQ (IONQ), First Solar (FSLR), Solana (SOL) and Algorand (ALGO). Ronin was the sixth until 20:44, when Albert moved it to the [gaming bench](../../WATCHLISTS/gaming-bench.md), to be kept in view for later with Take-Two and Gala.
+1. **Six assets only:** Anthropic (ANT), IonQ (IONQ), First Solar (FSLR), Jinko (JKS, added by Albert on 30 December), Solana (SOL) and Algorand (ALGO). Ronin was the sixth until 20:44, when Albert moved it to the [gaming bench](../../WATCHLISTS/gaming-bench.md), to be kept in view for later with Take-Two and Gala.
 2. **One quantum company.** Only IonQ stays of the eight held, because of the low budget.
-3. **Self-funding.** No new money from outside. Slots spend the reserve of about 74 USD, and harvests refill it. A small part of each harvest stays as cash (percentage open).
-4. **Everything outside the five is sold, accepting the losses.** This breaks the October rule of selling only at the anchor, for this clean-up only. The rule stands for the five.
+3. **Self-funding.** No new money from outside. Slots spend the reserve of about 64 USD, and harvests refill it. A small part of each harvest stays as cash (percentage open).
+4. **Everything outside the six is sold, accepting the losses.** This breaks the October rule of selling only at the anchor, for this clean-up only. The rule stands for the six.
 5. **Stuck Binance positions** (value below the order minimum, such as OKLO) may be topped up above the minimum and then sold whole. DOT has a similar problem.
-6. **Each app holds its own players** (20:48). Robinhood: SOL. Binance: ALGO. Lemon: ANT, IONQ and FSLR. This replaces the earlier decision to close Robinhood.
+6. **Each app holds its own players** (20:48). Robinhood: SOL. Binance: ALGO. Lemon: ANT, IONQ, FSLR and JKS. This replaces the earlier decision to close Robinhood.
 7. **Anthropic harvest rule:** anchor 80 USD once the position is cut to 80 (agreed by Albert, 20:19); harvest half of the value above it. Examples: 86 gives 3.00; 89 gives 4.50. At or below 80, no harvest. Until the cut is made, the anchor is 100.
-8. **The split, approved 20:26, without Ronin since 20:44:** ANT 80, IONQ 80, ALGO 30, FSLR 15 and, since the 20:48 layout, SOL about 29, now about 25 (see 11). Reserve about 74. Schedule in section 5a.
+8. **The split, approved 20:26, without Ronin since 20:44:** ANT 80, IONQ 80, ALGO 30, FSLR 15 (now 12, see 17) and, since the 20:48 layout, SOL about 29, now about 25 (see 11). Reserve about 74, now about 64 (see 17). Schedule in section 5a.
 9. **Two slots a day,** 0.75 USD each (3 units since decision 13), at 11:30 and 23:30 Paramaribo ([calendar file](../../calendar/porketo-january-2027.ics)).
 10. **No special rule for Anthropic below 80** (Albert, 20:34). It is treated like the others: the slots may buy it lower, and harvesting waits until a lot is back above its anchor. There is no exit rule. The slots limit what can be added to 0.75 at a time.
 11. **The parked USDT goes to work** (Albert, 20:54 and 20:59). It was "sitting there doing nothing", and Albert accepts losing some fee. It becomes USDC on Solana together with PUMP, so Robinhood has about 14 free instead of 4, which was too little to choose freely. SOL is about 25, from ZEC, CARDS and HYPE only.
@@ -32,7 +32,8 @@
     - The angle is stored in full (80 USD is 80π). Reducing it to one turn is data loss, done only when needed.
 14. **Slots can borrow units from each other** to reach an app's minimum order (Albert, 2026-12-30, 00:24). One running [balance](../../protocols/catch-up-process.md#borrowing-between-slots) keeps count, with a calculator and the calendar.
 15. **No decimals in our own notation** (same message): (46 + 1/2)π, never 46.5π, stored as plain Unicode text. Decimals stay at the edge, for what an app asks you to type and what a receipt prints.
-16. **Harvest half of the gain, rounded down to an easy angle of π** (Albert, 2026-12-30, 00:39 and 00:53). The steps of 0.30, 0.45 and so on are dropped. Keep the whole dollars, then use π/6, π/4, π/3, π/2, 2π/3, 3π/4 or 5π/6 for the rest: 89 against 80 gives 4 + 1/2, and 88.90 gives 4 + 1/3. The first harvest is possible at a gain of 1/3 USD, if the app accepts the size. Same rule for all five assets ([harvest protocol](../../protocols/harvest-ladder.md)).
+16. **Harvest half of the gain, rounded down to an easy angle of π** (Albert, 2026-12-30, 00:39 and 00:53). The steps of 0.30, 0.45 and so on are dropped. Keep the whole dollars, then use π/6, π/4, π/3, π/2, 2π/3, 3π/4 or 5π/6 for the rest: 89 against 80 gives 4 + 1/2, and 88.90 gives 4 + 1/3. The first harvest is possible at a gain of 1/3 USD, if the app accepts the size. Same rule for all the assets ([harvest protocol](../../protocols/harvest-ladder.md)).
+17. **A solar pair, 12 USD each** (Albert, 2026-12-30, 17:15): First Solar and Jinko start even, so that the two can be compared day by day. Following Jinko is also a reason to learn about politics in Asia. Solar is 24 in total instead of 15, and Lemon's reserve goes from about 45 to about 35 (an estimate, if OKLO is sold too; about 28 if it is kept). Albert ruled out fossil fuels, so not Chevron or Duke. Claude had suggested 9 and 6, because Jinko is losing money and is down about 75% in a year.
 
 ## 2. Leans from the first call
 
@@ -75,7 +76,7 @@ Each app holds its own players, with no transfers between apps (approved by Albe
 |---|---|---|---|
 | Robinhood | SOL 0.41604686 (about 25) | 14.16 USDC | nothing |
 | Binance | ALGO 257.11580648 (about 30) | 15.20 USDC | nothing |
-| Lemon | IONQ 79.29, ANT 79.01 | not seen since the last trades | the solar pair FSLR and JKS (chosen by Albert; amounts open, up to 15 in total), then sell the rest of DUK 9.54, FSLR 9.04, OKLO 6.32, NXT 5.67, ENPH 4.99 and ALB 4.36 |
+| Lemon | IONQ 79.29, ANT 79.01 | 18.84 USDt at 17:12, before any JKS buy | bring FSLR to 12 and buy 12 of JKS (decision 17); sell DUK, NXT, ENPH and ALB; decide on OKLO. Values: DUK 9.54, FSLR 9.04, OKLO 6.32, NXT 5.67, ENPH 4.99 and ALB 4.36 |
 
 The steps as they were planned and done:
 
@@ -88,8 +89,8 @@ The steps as they were planned and done:
    - For OKLO and PSQL, try a plain full sale first. Whether a sale under 5 USD is allowed is not confirmed. If it is blocked, buy just enough to pass the minimum, then sell everything; that costs 0.34 per stock in fees.
    - ~~Try Convert for DOT before topping it up.~~ **Done, the first clean-up move (30 Dec, ~01:05 UTC, EVT-0029/0030):** 5.88 DOT to 26.75795755 ALGO with Binance Convert, fee 0. ALGO is now 194.84922631 (about 22.02). Loss about 3.00, accepted. A 24 Oct limit sell (DOT/USDC 1.15) had locked the DOT and was cancelled first.
    - **ALGO done in one go:** 7.30 USDC bought 62.26658017 ALGO (EVT-0041), which brings it to about 30. The second buy planned for 19 January is no longer needed.
-3. **Lemon, sell: DONE 30 December, except the last step.** SOL, the six other quantum stocks (RGTI, QBTS, QNT, XNDU, INFQ, QUBT) and about 20 of ANT are sold. **Last step (Albert, 30 December):** FSLR, DUK, OKLO, NXT, ENPH and ALB wait until Albert has chosen the diversity pick (see 5b).
-4. **Lemon, invest.** The diversity pick up to 15, once chosen. **IONQ done:** Albert bought it up to 79.29 in one go on 30 December, instead of two halves on 5 and 19 January. Both dates are cancelled.
+3. **Lemon, sell: DONE 30 December, except the last step.** SOL, the six other quantum stocks (RGTI, QBTS, QNT, XNDU, INFQ, QUBT) and about 20 of ANT are sold. **Last step:** sell DUK, NXT, ENPH and ALB. OKLO waits for Albert; Claude suggests selling it.
+4. **Lemon, invest.** FSLR from about 9 to 12, and 12 of JKS (decision 17). **IONQ done:** Albert bought it up to 79.29 in one go on 30 December, instead of two halves on 5 and 19 January. Both dates are cancelled.
 
 Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be opened to confirm it. App preview screens have the final word.
 
@@ -108,17 +109,17 @@ Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be 
 
 **Update, 20:18 Paramaribo time (Albert, by voice):** Anthropic and IonQ at 80 each instead of 100, to keep more money to reinvest during the rest of January, not only 8.
 
-**Current split and layout, approved by Albert at 20:48:** about 303 USD in total.
+**Current split and layout, approved by Albert at 20:48, with the solar pair of 30 December (decision 17):** about 303 USD in total.
 
 | App | Players at the end | Reserve | Notes |
 |---|---|---|---|
 | Robinhood wallet | SOL about 25 | about 14, only for SOL | SOL from ZEC, CARDS and HYPE; reserve from the 10 USDT and PUMP |
 | Binance | ALGO 30 | about 15 | Everything else there is sold, IonQ included |
-| Lemon | ANT 80, IONQ 80, FSLR 15 | about 45 | Its SOL is sold; Solana now lives in Robinhood |
+| Lemon | ANT 80, IONQ 80, FSLR 12, JKS 12 | about 35 | Its SOL is sold; Solana now lives in Robinhood |
 
-Checked against the opening balances, with fees of 0.17 per Binance stock order (six orders assumed), 0.5% on Lemon and 0.85% on Robinhood: 24.47 in SOL, and a reserve of 14.54 on Binance, 44.90 on Lemon and 14.19 on Robinhood. It fits. The bridge fee for the USDT is not known yet and comes off the Robinhood reserve.
+Checked on 29 December against the opening balances, before the solar pair, with fees of 0.17 per Binance stock order (six orders assumed), 0.5% on Lemon and 0.85% on Robinhood: 24.47 in SOL, and a reserve of 14.54 on Binance, 44.90 on Lemon and 14.19 on Robinhood. It fits. The bridge fee for the USDT is not known yet and comes off the Robinhood reserve.
 
-![Pie chart of the approved split: Anthropic 80, IonQ 80, Solana 25, Algorand 30, First Solar 15, cash about 74](2026-12-29-january-2027-split-pie.png)
+![Pie chart of the approved split: Anthropic 80, IonQ 80, Solana 25, Algorand 30, First Solar 12, Jinko 12, cash about 64](2026-12-29-january-2027-split-pie.png)
 
 *The plan of 29 December, kept for the record. IonQ and Algorand were bought in one go on 30 December, so there are no buys left for 5 or 19 January.*
 
@@ -132,16 +133,16 @@ Checked against the opening balances, with fees of 0.17 per Binance stock order 
 
 Agreed at 20:19: the Anthropic anchor moves to 80.
 
-### Using the reserve (about 74 USD): the existing system
+### Using the reserve (about 64 USD): the existing system
 
 **Decided by Albert, 20:22:** the reserve follows the system already in this repository. Claude's rule of buying only after a 10% fall is dropped.
 
 What applies, unchanged:
 
-- **Unit:** 0.25 USD = π/4 (decision 13). The reserve of about 74 is about 296 units: 60 on Binance, 180 on Lemon and 56 on Robinhood.
+- **Unit:** 0.25 USD = π/4 (decision 13). The reserve of about 64 is about 256 units: 60 on Binance, 140 on Lemon and 56 on Robinhood.
 - **Every slot:** harvest first, then invest ([catch-up process](../../protocols/catch-up-process.md)). Missed slots carry forward.
 - **Teams A, B, C** weigh 3, 2 and 1 units (0.75, 0.50 and 0.25 USD), by conviction and survival risk ([tiers](three-units-per-slot-fibonacci-tiers.md)).
-- **What to buy:** the scoring in [buy and harvest criteria](2026-10-16-buy-and-harvest-decision-criteria.md), limited to the five assets.
+- **What to buy:** the scoring in [buy and harvest criteria](2026-10-16-buy-and-harvest-decision-criteria.md), limited to the six assets.
 - **How much to harvest:** half of the gain rounded down to an easy angle, never more than half ([harvest protocol](../../protocols/harvest-ladder.md), decision 16).
 - **Recording:** ["Everything is a number"](../architecture/2026-10-04-everything-is-a-number-and-formulas-over-truncated-literals.md), 4 October. Store how a fee is derived, not the rounded 0.00.
 
@@ -151,13 +152,13 @@ What applies, unchanged:
 |---|---|---|
 | October rule, 3 units a slot, 3 slots a day | 9 | about 10 days |
 | 1 unit a slot, 3 slots a day | 3 | all January: 93 units |
-| 1 unit a slot, 2 slots a day (chosen) | 2 | all January: 62 units, 46.50 USD, with about 27 USD left over |
+| 1 unit a slot, 2 slots a day (chosen) | 2 | all January: 62 units, 46.50 USD, with about 17 USD left over |
 
 Harvests refill the pot. In the new unit this pace is 3 units a slot, 6 a day and 186 in the month, so the original rule of exactly 3 units per slot applies as written: one A, or B + C, or C + C + C. An A pick now fills one slot (0.75), not three.
 
 **Venue limits:**
 
-- The reserve does not move between apps. Binance's 15 can only buy ALGO; Lemon's 45 can only buy ANT, IONQ and FSLR.
+- The reserve does not move between apps. Binance's 15 can only buy ALGO; Lemon's 35 can only buy ANT, IONQ, FSLR and JKS.
 - Robinhood's 14 can only buy SOL, about 56 units. Buy at least 2 units (0.50) at a time, or the network fee is not covered.
 - Lemon's minimum order is not confirmed. Albert is checking Lemon. It may be about 1 USD, which is 4 units. Slots borrow units from each other, or save them up, to pass the minimum (decision 14).
 
@@ -211,18 +212,18 @@ Built on 2026-12-29 screenshot values, after known fees. Total about 304 USD.
 - A half-of-excess harvest on a 20 USD coin is small: a 10% rise gives 1.00. That is below the 5 USDT spot minimum, so use Convert.
 - If the thin trading shows up as a poor price on the first gaming buy, stop and put the second 10 elsewhere.
 
-## 5b. How diverse the five are
+## 5b. How diverse the portfolio is
 
 Different ideas, but they tend to move together.
 
-- Anthropic and IonQ are 160 of the 240 USD invested (67%). In the [simulation](../../BACKTESTS/january-2027/README.md), run with six assets, they caused about 75% of the swings.
+- Anthropic and IonQ are 160 of the 249 USD invested (64%). In the [simulation](../../BACKTESTS/january-2027/README.md), run with six assets, they caused about 75% of the swings.
 - Measured correlation of daily moves, autumn 2026 (1 = always together, 0 = unrelated): ANT and IONQ 0.50, FSLR and IONQ 0.44, FSLR and ANT 0.47, FSLR and SOL 0.52, FSLR and ALGO 0.53, SOL and ALGO 0.28, ANT and SOL 0.10. ANT rests on only 25 daily moves, so its figures are weak.
 - First Solar is a different business with smaller swings, but it did not move independently in this period.
-- In the [October review](../../PORTFOLIO/reviews/2026-10-24-harvest-drought-diagnosis.md), only the defensive group (energy, utility, IBM) moved against AI. None of the five belongs to it. The cash reserve is the only cushion.
+- In the [October review](../../PORTFOLIO/reviews/2026-10-24-harvest-drought-diagnosis.md), only the defensive group (energy, utility, IBM) moved against AI. None of the six belongs to it. The cash reserve is the only cushion.
 
-### Which holding is the diversity pick? Open, 30 December
+### Which holding is the diversity pick? Settled, 30 December
 
-**Update, 30 December, 17:10 (Paramaribo time). Albert chose a solar pair: First Solar (FSLR) and Jinko (JKS).** Chevron and Duke are out, because Albert does not want fossil fuels. **Still open:** the amounts, and whether OKLO is sold. Claude suggests keeping FSLR at about 9 and buying about 6 of JKS (15 in total), and selling OKLO. Nothing is bought yet. The comparison below is the record of how we got here.
+**Update, 30 December, 17:10 (Paramaribo time). Albert chose a solar pair: First Solar (FSLR) and Jinko (JKS).** Chevron and Duke are out, because Albert does not want fossil fuels. At 17:15 Albert set 12 USD for each (decision 17). **Still open:** whether OKLO is sold; Claude suggests selling it. A 6 USDt buy of JKS was on Albert's screen at 17:12; no receipt yet, so it is not known whether it went through. The comparison below is the record of how we got here.
 
 What Claude checked about JKS (Jinko Holdings, formerly JinkoSolar; daily closes to 29 December, Yahoo; same test as the table below):
 
