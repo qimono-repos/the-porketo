@@ -1,6 +1,6 @@
 # BORSO
 
-> **Continuing the trading work? Start here:** [HANDOFF-2026-12.md](HANDOFF-2026-12.md), the end-of-December handoff for any language model or person.
+> **Continuing the trading work? Start here:** [HANDOFF-2026-12.md](HANDOFF-2026-12.md), the end-of-December handoff for any language model or person. January calendar file: [porketo-january-2027.ics](the-porketo/calendar/porketo-january-2027.ics).
 
 **Finance at Qimono (TM): the trading lab, the book, and the apps around it.**
 

@@ -3,7 +3,7 @@
 **Status:** in force from 2026-12-29. Items marked *lean* or *open* are not final.
 **Decided by:** Albert (operator), in writing and on a voice call, 2026-12-29 between 19:33 and 20:48 Paramaribo time (GMT-3). Voice transcripts may contain mishearings.
 **Written by:** Claude, so that any person or model can continue from here.
-**Trades done so far (30 December):** all of them. See "Now" in section 4. The trade book holds the receipts; some of the last trades are still waiting for theirs.
+**Trades done so far (30 December):** all of them, and all are booked (up to EVT-0071). See "Now" in section 4. No receipts are missing.
 **Supersedes, for January:** November's cadence of 6 slots a day at 1.50 USDC. January runs 2 slots a day at 0.75 USD (section 5a).
 **Unit:** from 1 January 2027, 1 unit = 0.25 USD = π/4, so a slot is 3 units (decision 13). Where a dated note below says "1 unit of 0.75", it uses the unit of 2026.
 
@@ -15,7 +15,7 @@
 4. **Everything outside the six is sold, accepting the losses.** This breaks the October rule of selling only at the anchor, for this clean-up only. The rule stands for the six.
 5. **Stuck Binance positions** (value below the order minimum, such as OKLO) may be topped up above the minimum and then sold whole. DOT has a similar problem.
 6. **Each app holds its own players** (20:48). Robinhood: SOL. Binance: ALGO. Lemon: ANT, IONQ, FSLR and JKS. This replaces the earlier decision to close Robinhood.
-7. **Anthropic harvest rule:** anchor 80 USD once the position is cut to 80 (agreed by Albert, 20:19); harvest half of the value above it. Examples: 86 gives 3.00; 89 gives 4.50. At or below 80, no harvest. Until the cut is made, the anchor is 100.
+7. **Anthropic harvest rule:** anchor 80 USD (agreed by Albert, 20:19; in force since the cut on 30 December); harvest half of the value above it. Examples: 86 gives 3.00; 89 gives 4.50. At or below 80, no harvest.
 8. **The split, approved 20:26, without Ronin since 20:44:** ANT 80, IONQ 80, ALGO 30, FSLR 15 (now 12, see 17) and, since the 20:48 layout, SOL about 29, now about 25 (see 11). Reserve about 74, now about 50 (see 17 and section 4). Schedule in section 5a.
 9. **Two slots a day,** 0.75 USD each (3 units since decision 13), at 11:30 and 23:30 Paramaribo ([calendar file](../../calendar/porketo-january-2027.ics)).
 10. **No special rule for Anthropic below 80** (Albert, 20:34). It is treated like the others: the slots may buy it lower, and harvesting waits until a lot is back above its anchor. There is no exit rule. The slots limit what can be added to 0.75 at a time.
@@ -24,7 +24,7 @@
     - **USDC is the money to invest. USDT is where harvests land.**
     - Never swap one pocket into the other: on Robinhood that costs almost 1%.
     - Clean-up sales, including the cut of Anthropic to 80, are not harvests. Their proceeds go to USDC where the app allows it.
-    - Lemon may not offer USDC; Albert is checking. If it does not, all its cash is one balance there and the harvested part is tracked as a number in MongoDB.
+    - Lemon shows one digital dollar balance (USDt), so all its cash is one balance there and the harvested part is tracked as a number in MongoDB.
     - *Claude's reading, not yet confirmed by Albert:* once an app's USDC is used up, slots there buy directly from its USDT.
 13. **The money unit is 0.25 USD, or π/4 radians** (Albert, 2026-12-30, 00:03), following the [π-radian protocol](../../protocols/pi-radian-monetary-unit.md):
     - Still 2 slots a day and 0.75 USD a slot, now counted as **3 units**. January is 186 units, 46.50 USD.
@@ -101,17 +101,17 @@ The steps as they were planned and done:
 
 1. **Robinhood: DONE 29 Dec 22:20-22:51 Paramaribo time** (EVT-0031 to EVT-0040). ZEC, CARDS and HYPE became 0.41604686 SOL (24.79); PUMP and the 10 USDT became 14.164229 USDC on Solana. Fees paid 0.34, network fees covered. Was: **Robinhood, as soon as possible.** It covers the network fee on swaps. The end date of 31 December, seen in an October copy, is [no longer on its page](https://robinhood.com/us/en/support/articles/covered-network-fees-robinhood-wallet/), but the cover can stop without notice.
    - Swap ZEC, CARDS and HYPE into SOL and leave it there (24.68 before fees).
-   - Swap the 10 USDT on Ethereum into USDC on Solana. The USDT is still held until Albert reports this swap. It crosses networks (0.73% plus about 0.12%); the bridge fee is not covered and not known yet, and a first-time approval may ask for ETH, which the wallet does not hold. If it asks for ETH, stop and look for another route.
+   - Swap the 10 USDT on Ethereum into USDC on Solana. (Done, no ETH was needed.) It crosses networks (0.73% plus about 0.12%); the bridge fee is not covered and not known yet, and a first-time approval may ask for ETH, which the wallet does not hold. If it asks for ETH, stop and look for another route.
    - Swap PUMP (4.32) into USDC on Solana. With the USDT, that makes about 14 free to invest.
 2. **Binance: DONE 30 December.** All its stocks are sold. Stock fee [0.17 per order, minimum investment 5](https://www.binance.com/en/fee/stocks), so 5.17 in all.
    - Sell all of IONQ (0.30497795) and all of XNDU (two whole shares).
    - For OKLO and PSQL, try a plain full sale first. Whether a sale under 5 USD is allowed is not confirmed. If it is blocked, buy just enough to pass the minimum, then sell everything; that costs 0.34 per stock in fees.
    - ~~Try Convert for DOT before topping it up.~~ **Done, the first clean-up move (30 Dec, ~01:05 UTC, EVT-0029/0030):** 5.88 DOT to 26.75795755 ALGO with Binance Convert, fee 0. ALGO is now 194.84922631 (about 22.02). Loss about 3.00, accepted. A 24 Oct limit sell (DOT/USDC 1.15) had locked the DOT and was cancelled first.
    - **ALGO done in one go:** 7.30 USDC bought 62.26658017 ALGO (EVT-0041), which brings it to about 30. The second buy planned for 19 January is no longer needed.
-3. **Lemon, sell: DONE 30 December, except the last step.** SOL, the six other quantum stocks (RGTI, QBTS, QNT, XNDU, INFQ, QUBT) and about 20 of ANT are sold. **Last step:** DUK, NXT, ENPH and ALB are sold (30 December, by 17:28). OKLO is sold too (by 17:32, decision 18); receipt to come.
+3. **Lemon, sell: DONE 30 December.** SOL, the six other quantum stocks (RGTI, QBTS, QNT, XNDU, INFQ, QUBT) and about 20 of ANT are sold. **Last step:** DUK, NXT, ENPH and ALB are sold (30 December, by 17:28). OKLO is sold too (by 17:32, decision 18).
 4. **Lemon, invest.** **The solar pair is done** (30 December, receipts): 1.783590963 JKS at 6.73, 12.06 USDt debited (17:18); 0.020347761 FSLR at 145.96, 2.98 USDt debited (17:19). These prices are the start of the comparison. **IONQ done:** Albert bought it up to 79.29 in one go on 30 December, instead of two halves on 5 and 19 January. Both dates are cancelled.
 
-Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be opened to confirm it. App preview screens have the final word.
+Lemon's fee is 0.5% per trade, as shown on the receipts of 30 December. App preview screens have the final word.
 
 ## 4a. Anchors on 1 January
 
@@ -120,11 +120,11 @@ A lot can be harvested only when its value is above its anchor.
 | Asset | Anchor, USD | Note |
 |---|---|---|
 | Anthropic | 80 | agreed 29 December |
-| IonQ | 4.23 and 75.33 | two lots: the old one, and today's 2.196483516 shares. Harvested separately |
+| IonQ | 4.23 and 75.33 | two lots: the old one, and the 2.196483516 shares of 30 December. Harvested separately |
 | First Solar | 12.94 | one lot, everything paid (9.96 + 2.98) |
 | Jinko | 12.06 | the amount paid |
 | Algorand | 20.69 and 7.30 | two lots, harvested separately |
-| Solana | the amount paid in each of the three swaps | EVT-0032, EVT-0034 and EVT-0036 in the trade book |
+| Solana | 8.91, 8.21 and 7.64 | three lots: EVT-0032, EVT-0034 and EVT-0036 |
 
 ## 5. Open
 
