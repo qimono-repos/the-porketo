@@ -2,7 +2,7 @@
 
 Status: **draft, waiting for Binance's order history** (fill prices and per-order fees).
 Nothing here is inserted. Ids are provisional: at insert time use the next free id
-(EVT-0041 when this was written) and keep this order.
+and keep this order. EVT-0041 is already used by the ALGO buy that these sales paid for (16:24); `executedAt` keeps the real order.
 
 Source: Albert's screenshots, phone clock 15:55 to 16:10 local (UTC-3), so about
 18:55 to 19:10 UTC on 30 December. They show balances and order screens, not receipts.
@@ -28,6 +28,8 @@ For every row: `assetClass` stock, `venue` "Binance", `quoteAsset` USDC,
 per order until the receipt says otherwise. These events are before 1 January 2027,
 so no `exact` sub-document. `usdcEqCashFlow` = the receipt's net amount
 (positive for sells, negative for buys).
+
+**Update 16:15:** Open Orders showed 0, so the IBM order was gone. Albert then cleared the IBM dust by buying and selling IBM; USDC went from 22.84 to 22.50. No receipts yet, so two more rows will be added here (BUY IBM, SELL IBM, fills empty). Then 7.30 USDC bought ALGO (EVT-0041), leaving 15.20 USDC and 257.11580648 ALGO.
 
 **Not booked:** IBM limit buy of 0.018 at 283.76, placed 16:04:12, at 0% filled.
 At 16:08 it was still an **open order**; the IBM line (0.000000001 share, about
