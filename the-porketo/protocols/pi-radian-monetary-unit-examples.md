@@ -39,10 +39,10 @@ Each slot is 3 units: 3 × π/4 = 3π/4 = 0.75 USD.
 
 ## 6. A harvest
 
-The harvest is half of the **gain above the anchor**, not half of the position, in whole units ([rule](harvest-ladder.md)).
+The harvest is half of the **gain above the anchor**, not half of the position, rounded down to an easy angle ([rule](harvest-ladder.md)).
 
 - IonQ, anchor 80, worth 89. The gain is 9.
-- 2 × 9 = **18 units** = 4.50 USD.
+- Half of it is 4 + 1/2, and 1/2 is an easy angle (π/2), so take **4.50 USD**. At 88.90 the half is 4.45, which goes down to 4 + 1/3: `(4 + 1/3)π`, type 4.33.
 - Stored: `(4 + 1/2)π`, with the whole numbers 9 and 2.
 - LaTeX, made when read: `\left(4 + \frac{1}{2}\right)\pi`
 - Fee of 0.5%: 9/2 × 1/200 = 9/400 USD, which reads as 0.0225.

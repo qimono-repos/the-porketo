@@ -16,8 +16,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:porketo-2027-01-slot1@the-porketo
-DTSTAMP:20261230T034500Z
-SEQUENCE:5
+DTSTAMP:20261230T040500Z
+SEQUENCE:6
 DTSTART;TZID=America/Paramaribo:20270101T113000
 DURATION:PT15M
 RRULE:FREQ=DAILY;COUNT=31
@@ -25,28 +25,29 @@ SUMMARY:Slot 11:30 (1 of 2 today) · Harvest + invest 3 units (0.75 USD)
 DESCRIPTION:JANUARY SLOT · 11:30 Paramaribo (GMT-3)\nSlot # of 62 = (day o
  f January − 1) × 2 + 1.\nUS stocks open at this moment (09:30 New York)
  . Closed on 1 and 18 January and at weekends. Crypto trades all day\, ever
- y day.\n\n1. Harvest first: half of the gain. Units = 2 × (worth now − 
- paid)\, whole part only\; ÷ 4 = USD. No gain = no harvest. Example: 89 
- − 80 = 9\, so 18 units = 4.50. Settles in USDT. Rule: protocols/harvest-
- ladder.md\n2. Invest 3 units = 0.75 USD from the reserve (1 unit = 0.25 US
- D = π/4). Split: 3 on one asset (A)\, 2 + 1 (B + C) or 1 + 1 + 1 (C + C +
-  C). Missed slots carry forward.\n   Balance = 3 × slots due − units in
- vested so far (USD paid × 4). Below 0 = borrowed from the next slots.\n3.
-  Only the assets on the January plan page (link below).\n4. Each app buys 
- only its own assets\, from its own reserve. The plan page says which. Smal
- l orders: Robinhood needs at least 0.50 (2 units)\; Lemon may need about 1
-  USD (4 units\, not confirmed). Slots can borrow units from each other to 
- reach a minimum.\n5. Book real fills only\, from the receipt\, in MongoDB 
- (the_porketo_db.trades).\n\nCadence: 2 slots a day\, 62 slots\, 186 units\
- , 46.50 USD.\n\nBinance Convert\n\nhttps://www.binance.com/en/convert/USDC
- /BTC\n\nYahoo Finance portfolio\n\nhttps://finance.yahoo.com/portfolio/p_1
- /view/v1\n\nCoinMarketCap watchlist\n\nhttps://coinmarketcap.com/?tableRan
- kBy=watchlist\n\nJanuary plan (repo)\n\nhttps://github.com/qimono-repos/th
- e-porketo/blob/trunk/the-porketo/DECISIONS/strategy/2026-12-29-january-202
- 7-portfolio.md\n\nRepo (the-porketo)\n\nhttps://github.com/qimono-repos/th
- e-porketo\n\nClaude project (trading)\n\nhttps://claude.ai/project/01a0f17
- 6-9461-7388-85aa-cf9990c1f158\n\nChatGPT project (trading)\n\nhttps://chat
- gpt.com/g/g-p-6abc2892f6f48191b4f9922cc0627e68/project
+ y day.\n\n1. Harvest first: half of the gain (worth now − paid)\, rounde
+ d down to an easy angle of π. The page has the table: https://github.com/
+ qimono-repos/the-porketo/blob/trunk/the-porketo/protocols/harvest-ladder.m
+ d No gain = no harvest. Settles in USDT.\n2. Invest 3 units = 0.75 USD fro
+ m the reserve (1 unit = 0.25 USD = π/4). Split: 3 on one asset (A)\, 2 + 
+ 1 (B + C) or 1 + 1 + 1 (C + C + C). Missed slots carry forward.\n   Balanc
+ e = 3 × slots due − units invested so far (USD paid × 4). Below 0 = bo
+ rrowed from the next slots.\n3. Only the assets on the January plan page (
+ link below).\n4. Each app buys only its own assets\, from its own reserve.
+  The plan page says which. Small orders: Robinhood needs at least 0.50 (2 
+ units)\; Lemon may need about 1 USD (4 units\, not confirmed). Slots can b
+ orrow units from each other to reach a minimum.\n5. Book real fills only\,
+  from the receipt\, in MongoDB (the_porketo_db.trades).\n\nCadence: 2 slot
+ s a day\, 62 slots\, 186 units\, 46.50 USD.\n\nBinance Convert\n\nhttps://
+ www.binance.com/en/convert/USDC/BTC\n\nYahoo Finance portfolio\n\nhttps://
+ finance.yahoo.com/portfolio/p_1/view/v1\n\nCoinMarketCap watchlist\n\nhttp
+ s://coinmarketcap.com/?tableRankBy=watchlist\n\nJanuary plan (repo)\n\nhtt
+ ps://github.com/qimono-repos/the-porketo/blob/trunk/the-porketo/DECISIONS/
+ strategy/2026-12-29-january-2027-portfolio.md\n\nRepo (the-porketo)\n\nhtt
+ ps://github.com/qimono-repos/the-porketo\n\nClaude project (trading)\n\nht
+ tps://claude.ai/project/01a0f176-9461-7388-85aa-cf9990c1f158\n\nChatGPT pr
+ oject (trading)\n\nhttps://chatgpt.com/g/g-p-6abc2892f6f48191b4f9922cc0627
+ e68/project
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -56,8 +57,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:porketo-2027-01-slot2@the-porketo
-DTSTAMP:20261230T034500Z
-SEQUENCE:5
+DTSTAMP:20261230T040500Z
+SEQUENCE:6
 DTSTART;TZID=America/Paramaribo:20270101T233000
 DURATION:PT15M
 RRULE:FREQ=DAILY;COUNT=31
@@ -66,28 +67,29 @@ SUMMARY:Slot 23:30 (2 of 2 today) · Harvest + invest 3 units (0.75 USD) ·
 DESCRIPTION:JANUARY SLOT · 23:30 Paramaribo (GMT-3)\nSlot # of 62 = (day o
  f January − 1) × 2 + 2.\nSeoul: 11:30 the next morning\, middle of the 
  KOSPI session. Check the KOSPI. Seoul is closed on Friday and Saturday nig
- hts here\, and on 1 January.\n\n1. Harvest first: half of the gain. Units 
- = 2 × (worth now − paid)\, whole part only\; ÷ 4 = USD. No gain = no h
- arvest. Example: 89 − 80 = 9\, so 18 units = 4.50. Settles in USDT. Rule
- : protocols/harvest-ladder.md\n2. Invest 3 units = 0.75 USD from the reser
- ve (1 unit = 0.25 USD = π/4). Split: 3 on one asset (A)\, 2 + 1 (B + C) o
- r 1 + 1 + 1 (C + C + C). Missed slots carry forward.\n   Balance = 3 × sl
- ots due − units invested so far (USD paid × 4). Below 0 = borrowed from
-  the next slots.\n3. Only the assets on the January plan page (link below)
- .\n4. Each app buys only its own assets\, from its own reserve. The plan p
- age says which. Small orders: Robinhood needs at least 0.50 (2 units)\; Le
- mon may need about 1 USD (4 units\, not confirmed). Slots can borrow units
-  from each other to reach a minimum.\n5. Book real fills only\, from the r
- eceipt\, in MongoDB (the_porketo_db.trades).\n\nCadence: 2 slots a day\, 6
- 2 slots\, 186 units\, 46.50 USD.\n\nBinance Convert\n\nhttps://www.binance
- .com/en/convert/USDC/BTC\n\nYahoo Finance portfolio\n\nhttps://finance.yah
- oo.com/portfolio/p_1/view/v1\n\nCoinMarketCap watchlist\n\nhttps://coinmar
- ketcap.com/?tableRankBy=watchlist\n\nJanuary plan (repo)\n\nhttps://github
- .com/qimono-repos/the-porketo/blob/trunk/the-porketo/DECISIONS/strategy/20
- 26-12-29-january-2027-portfolio.md\n\nRepo (the-porketo)\n\nhttps://github
- .com/qimono-repos/the-porketo\n\nClaude project (trading)\n\nhttps://claud
- e.ai/project/01a0f176-9461-7388-85aa-cf9990c1f158\n\nChatGPT project (trad
- ing)\n\nhttps://chatgpt.com/g/g-p-6abc2892f6f48191b4f9922cc0627e68/project
+ hts here\, and on 1 January.\n\n1. Harvest first: half of the gain (worth 
+ now − paid)\, rounded down to an easy angle of π. The page has the tabl
+ e: https://github.com/qimono-repos/the-porketo/blob/trunk/the-porketo/prot
+ ocols/harvest-ladder.md No gain = no harvest. Settles in USDT.\n2. Invest 
+ 3 units = 0.75 USD from the reserve (1 unit = 0.25 USD = π/4). Split: 3 o
+ n one asset (A)\, 2 + 1 (B + C) or 1 + 1 + 1 (C + C + C). Missed slots car
+ ry forward.\n   Balance = 3 × slots due − units invested so far (USD pa
+ id × 4). Below 0 = borrowed from the next slots.\n3. Only the assets on t
+ he January plan page (link below).\n4. Each app buys only its own assets\,
+  from its own reserve. The plan page says which. Small orders: Robinhood n
+ eeds at least 0.50 (2 units)\; Lemon may need about 1 USD (4 units\, not c
+ onfirmed). Slots can borrow units from each other to reach a minimum.\n5. 
+ Book real fills only\, from the receipt\, in MongoDB (the_porketo_db.trade
+ s).\n\nCadence: 2 slots a day\, 62 slots\, 186 units\, 46.50 USD.\n\nBinan
+ ce Convert\n\nhttps://www.binance.com/en/convert/USDC/BTC\n\nYahoo Finance
+  portfolio\n\nhttps://finance.yahoo.com/portfolio/p_1/view/v1\n\nCoinMarke
+ tCap watchlist\n\nhttps://coinmarketcap.com/?tableRankBy=watchlist\n\nJanu
+ ary plan (repo)\n\nhttps://github.com/qimono-repos/the-porketo/blob/trunk/
+ the-porketo/DECISIONS/strategy/2026-12-29-january-2027-portfolio.md\n\nRep
+ o (the-porketo)\n\nhttps://github.com/qimono-repos/the-porketo\n\nClaude p
+ roject (trading)\n\nhttps://claude.ai/project/01a0f176-9461-7388-85aa-cf99
+ 90c1f158\n\nChatGPT project (trading)\n\nhttps://chatgpt.com/g/g-p-6abc289
+ 2f6f48191b4f9922cc0627e68/project
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

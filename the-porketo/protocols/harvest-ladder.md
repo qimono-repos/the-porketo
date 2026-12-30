@@ -4,55 +4,86 @@
 
 ## The harvest formula
 
-**In words:** when a lot is worth more than you paid for it, take half of the gain, in whole units of 0.25 USD (π/4). Round down, so you never take more than half. When the lot is not worth more, take nothing.
+**In words:** when a lot is worth more than you paid for it, take half of the gain. Keep the whole dollars, and round what is left down to an easy angle: π/6, π/4, π/3, π/2, 2π/3, 3π/4 or 5π/6. You never take more than half. When the lot is not worth more, take nothing.
 
-**In maths:**
+**In maths**, with F = {0, 1/6, 1/4, 1/3, 1/2, 2/3, 3/4, 5/6}:
 
 $$
-n = \begin{cases} \lfloor 2\,(c - i) \rfloor & \text{if } c > i \\ 0 & \text{otherwise} \end{cases}
-\qquad h = \frac{n}{4} \text{ USD} = n \cdot \frac{\pi}{4}
+g = \frac{c - i}{2}, \qquad
+h = \begin{cases} \lfloor g \rfloor + \max\,\{ f \in F : f \le g - \lfloor g \rfloor \} & \text{if } c > i \\ 0 & \text{otherwise} \end{cases}
+\qquad \theta = h\,\pi
 $$
 
 - c = what the lot is worth now = quantity × current price
 - i = the initial investment, its anchor: what was really paid for it
-- n = the harvest in units, h = the harvest in USD
+- g = half of the gain, h = the harvest in USD, θ = the angle we store
 - ⌊ ⌋ = keep the whole part, drop the rest
 
-**Where the 2 comes from:** half of the gain is (c − i)/2 dollars, and a dollar is 4 units, so (c − i)/2 × 4 = 2 × (c − i). The brackets matter, and c is the value of the whole lot, not the price of one share or coin.
+The brackets matter: (c − i)/2, not c − i/2. And c is the value of the whole lot, not the price of one share or coin.
 
-**In code:**
+**In code** (Clojure):
 
-```python
-gain = quantity * current_price - initial_invest
-units = int(2 * gain) if gain > 0 else 0
-harvest = units / 4   # USD
+```clojure
+(defn harvest [worth paid]
+  (let [half (/ (- worth paid) 2)]
+    (if (pos? half)
+      (let [whole (quot half 1)
+            rest  (- half whole)]
+        (+ whole (first (filter #(<= % rest) [5/6 3/4 2/3 1/2 1/3 1/4 1/6 0]))))
+      0)))
+
+(harvest 89 80)  ; 9/2
 ```
 
-For exact fractions, use `harvest(c, i)` in [`SCRIPTS/pi_notation.py`](../SCRIPTS/pi_notation.py), or run `uv run pi_notation.py harvest 89 80`.
+The full tool is [`SCRIPTS/pi_notation.clj`](../SCRIPTS/pi_notation.clj): `bb pi_notation.clj harvest 89 80`.
 
-**In Excel**, with c in A1 and i in B1, in units: `=IF(A1>B1,INT(ROUND(2*(A1-B1),6)),0)`. The ROUND protects against floating point, where 100.6 − 100.1 is slightly less than 0.5.
+## With a calculator
 
-**On a calculator:** worth now − paid, × 2. Drop what comes after the point: those are the units. ÷ 4 gives the dollars.
+(worth now − paid) ÷ 2. Keep the whole dollars, then look up the cents:
+
+| Cents of the half | Angle | Fraction of a dollar | Type in the app |
+|---|---|---|---|
+| 84 or more | 5π/6 | 5/6 | .83 |
+| 75 to 83 | 3π/4 | 3/4 | .75 |
+| 67 to 74 | 2π/3 | 2/3 | .66 |
+| 50 to 66 | π/2 | 1/2 | .50 |
+| 34 to 49 | π/3 | 1/3 | .33 |
+| 25 to 33 | π/4 | 1/4 | .25 |
+| 17 to 24 | π/6 | 1/6 | .16 |
+| 16 or less | 0 | 0 | .00 |
+
+Drop half cents. By hand, 83.5 then counts as 83 and gives 3/4, where the exact tool gives 5/6. Both are safe.
+
+Thirds and sixths have no exact decimal, so **type the amount rounded down to the cent** and store the exact fraction beside the receipt. The [circle](pi-cheatsheet.md) shows the same angles.
+
+**In Excel**, with c in A1 and i in B1. Put the half in C1 and the harvest in D1 (it counts in twelfths, because every fraction in the table is a whole number of twelfths):
+
+```excel
+C1:  =MAX(ROUND((A1-B1)/2,9),0)
+D1:  =INT(C1)+LOOKUP(ROUND(12*MOD(C1,1),6),{0,2,3,4,6,8,9,10})/12
+```
 
 ## Examples
 
-| Worth now (c) | Paid (i) | Gain | Units | Harvest | Stored |
+| Worth now (c) | Paid (i) | Half of the gain | Harvest | Stored | Type |
 |---|---|---|---|---|---|
-| 89 | 80 | 9 | 18 | 4.50 | `(4 + 1/2)π` |
-| 86 | 80 | 6 | 12 | 3.00 | `3π` |
-| 81.70 | 80 | 1.70 | 3 (from 3.4) | 0.75 | `(3/4)π` |
-| 81 | 80 | 1 | 2 | 0.50 | `(1/2)π` |
-| 80.50 | 80 | 0.50 | 1 | 0.25 | `(1/4)π` |
-| 80.40 | 80 | 0.40 | 0 | wait | |
-| 78 | 80 | none | 0 | wait | |
+| 89 | 80 | 4.50 | 4 + 1/2 | `(4 + 1/2)π` | 4.50 |
+| 88.90 | 80 | 4.45 | 4 + 1/3 | `(4 + 1/3)π` | 4.33 |
+| 86 | 80 | 3.00 | 3 | `3π` | 3.00 |
+| 81.70 | 80 | 0.85 | 5/6 | `(5/6)π` | 0.83 |
+| 81 | 80 | 0.50 | 1/2 | `(1/2)π` | 0.50 |
+| 80.40 | 80 | 0.20 | 1/6 | `(1/6)π` | 0.16 |
+| 80.30 | 80 | 0.15 | wait | | |
+| 78 | 80 | none | wait | | |
 
 ## Rules
 
-1. The first harvest is possible when the gain reaches **0.50 USD** (1 unit). This replaces the 0.60 minimum of October.
-2. **The app may need more.** Robinhood covers the network fee only from 0.50 USD, so 2 units there, which is a gain of 1 USD. Lemon may need about 1 USD, so 4 units and a gain of 2 USD (not confirmed). Below that, wait and let the gain grow. Harvests never borrow units: that would take more than half of the gain.
+1. The first harvest is possible when the gain reaches **1/3 of a dollar**: half of it is 1/6, which is π/6.
+2. **The app may need more.** Robinhood covers the network fee only from 0.50 USD, so wait there for a gain of 1 USD. Lemon may need about 1 USD, which is a gain of 2 USD (not confirmed). Harvests never borrow: that would take more than half of the gain.
 3. Check every lot against its own anchor. When several lots of one asset have a gain, add those gains together and use the formula once.
 4. One rule for all five assets, Anthropic included.
 5. Harvests settle in USDT. Fees must not turn a harvest into a net loss.
+6. **Investing does not change:** 1 unit is π/4, and a slot is 3 units.
 
 ## History: the fixed steps of October to December 2026
 

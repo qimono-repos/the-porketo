@@ -113,7 +113,7 @@ Two slots a day, 1 to 31 January, 62 in all. Each slot is 3 units (0.75 USD); th
 
 At each slot:
 
-1. **Harvest first.** Compare each lot with its anchor, which is the amount really paid for it. Take half of the gain, in whole units: **units = 2 × (value now − anchor), whole part only.** Value now is quantity × price. Example: 89 against 80 gives 18 units, 4.50 USD. No gain, no harvest. The first harvest is possible at a gain of 0.50 USD, but the app may need more: 2 units on Robinhood, perhaps 4 on Lemon (not confirmed). [Full rule](the-porketo/protocols/harvest-ladder.md). The steps of 0.30, 0.45 and so on are no longer used.
+1. **Harvest first.** Compare each lot with its anchor, which is the amount really paid for it. **Take half of the gain, rounded down to an easy angle of π:** keep the whole dollars, then use 1/6, 1/4, 1/3, 1/2, 2/3, 3/4 or 5/6 for the rest. Value now is quantity × price. Examples: 89 against 80 gives 4 + 1/2 (type 4.50); 88.90 gives 4 + 1/3 (type 4.33). No gain, no harvest. The app may need a minimum: 0.50 on Robinhood, perhaps 1 USD on Lemon (not confirmed). [Full rule and calculator table](the-porketo/protocols/harvest-ladder.md). The steps of 0.30, 0.45 and so on are no longer used.
 2. **Then invest 3 units (0.75 USD)** from the reserve, only in the five assets.
    - Score: dip from the 2-month high 40%, upside 20%, news 25%, volatility 10%, momentum 5%.
    - Team A (strong conviction and low risk of disappearing) takes 3 units, Team B takes 2, Team C takes 1. So a slot is one A, or one B and one C, or three Cs. ALGO is capped lower, because a protocol can be hacked.
@@ -160,7 +160,7 @@ EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | quantity
 | Full January decision, with its history | [2026-12-29-january-2027-portfolio.md](the-porketo/DECISIONS/strategy/2026-12-29-january-2027-portfolio.md) |
 | Buy and harvest criteria (read before any trade) | [2026-10-16-buy-and-harvest-decision-criteria.md](the-porketo/DECISIONS/strategy/2026-10-16-buy-and-harvest-decision-criteria.md) |
 | Teams A, B and C | [three-units-per-slot-fibonacci-tiers.md](the-porketo/DECISIONS/strategy/three-units-per-slot-fibonacci-tiers.md) (3 units per slot, now of 0.25 USD each) |
-| Money unit: 1 unit = 0.25 USD = π/4 | [pi-radian-monetary-unit.md](the-porketo/protocols/pi-radian-monetary-unit.md) and its [examples](the-porketo/protocols/pi-radian-monetary-unit-examples.md) |
+| Money unit: 1 unit = 0.25 USD = π/4 | [pi-radian-monetary-unit.md](the-porketo/protocols/pi-radian-monetary-unit.md) with [examples](the-porketo/protocols/pi-radian-monetary-unit-examples.md) and a [cheat sheet](the-porketo/protocols/pi-cheatsheet.md) |
 | January simulation: how often the month ends in profit | [BACKTESTS/january-2027](the-porketo/BACKTESTS/january-2027/README.md) |
 | Harvest rule | [harvest-ladder.md](the-porketo/protocols/harvest-ladder.md) |
 | Catching up on missed slots | [catch-up-process.md](the-porketo/protocols/catch-up-process.md) |

@@ -6,7 +6,7 @@ A Monte Carlo simulation of the whole January system: six assets, 62 slots of 0.
 
 **Units:** here a unit is 0.75 USD, one whole slot. From 1 January 2027 a unit is [0.25 USD](../../protocols/pi-radian-monetary-unit.md), so one unit here is three of the new ones. Each slot still spends 0.75. The simulation gives each slot to one asset; it has not been run again with slots split 2 + 1 or 1 + 1 + 1.
 
-**Harvests:** this simulation uses the ladder of October. Since 30 December the rule is [half of the gain in whole units](../../protocols/harvest-ladder.md), and it has not been run again with that.
+**Harvests:** this simulation uses the ladder of October. Since 30 December the rule is [half of the gain, rounded down to an easy angle](../../protocols/harvest-ladder.md), and it has not been run again with that.
 
 ## Demo (a few seconds)
 

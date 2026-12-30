@@ -32,7 +32,7 @@
     - The angle is stored in full (80 USD is 80π). Reducing it to one turn is data loss, done only when needed.
 14. **Slots can borrow units from each other** to reach an app's minimum order (Albert, 2026-12-30, 00:24). One running [balance](../../protocols/catch-up-process.md#borrowing-between-slots) keeps count, with a calculator and the calendar.
 15. **No decimals in our own notation** (same message): (46 + 1/2)π, never 46.5π, stored as plain Unicode text. Decimals stay at the edge, for what an app asks you to type and what a receipt prints.
-16. **Harvest half of the gain, in whole units of π/4** (Albert, 2026-12-30, 00:39). The steps of 0.30, 0.45 and so on are dropped. Units = the whole part of 2 × (value now − anchor), so 89 against 80 gives 18 units, 4.50 USD. The first harvest is possible at a gain of 0.50 USD, if the app accepts the size. Same rule for all five assets ([harvest protocol](../../protocols/harvest-ladder.md)).
+16. **Harvest half of the gain, rounded down to an easy angle of π** (Albert, 2026-12-30, 00:39 and 00:53). The steps of 0.30, 0.45 and so on are dropped. Keep the whole dollars, then use π/6, π/4, π/3, π/2, 2π/3, 3π/4 or 5π/6 for the rest: 89 against 80 gives 4 + 1/2, and 88.90 gives 4 + 1/3. The first harvest is possible at a gain of 1/3 USD, if the app accepts the size. Same rule for all five assets ([harvest protocol](../../protocols/harvest-ladder.md)).
 
 ## 2. Leans from the first call
 
@@ -130,7 +130,7 @@ What applies, unchanged:
 - **Every slot:** harvest first, then invest ([catch-up process](../../protocols/catch-up-process.md)). Missed slots carry forward.
 - **Teams A, B, C** weigh 3, 2 and 1 units (0.75, 0.50 and 0.25 USD), by conviction and survival risk ([tiers](three-units-per-slot-fibonacci-tiers.md)).
 - **What to buy:** the scoring in [buy and harvest criteria](2026-10-16-buy-and-harvest-decision-criteria.md), limited to the five assets.
-- **How much to harvest:** half of the gain in whole units, never more than half ([harvest protocol](../../protocols/harvest-ladder.md), decision 16).
+- **How much to harvest:** half of the gain rounded down to an easy angle, never more than half ([harvest protocol](../../protocols/harvest-ladder.md), decision 16).
 - **Recording:** ["Everything is a number"](../architecture/2026-10-04-everything-is-a-number-and-formulas-over-truncated-literals.md), 4 October. Store how a fee is derived, not the rounded 0.00.
 
 **Pace, decided by Albert, 20:25, in the unit of 2026 (0.75):** 1 unit a slot, 2 slots a day, at 11:30 and 23:30 Paramaribo (the second is 11:30 in Seoul, to watch the KOSPI).
@@ -153,7 +153,7 @@ Harvests refill the pot. In the new unit this pace is 3 units a slot, 6 a day an
 
 | App | Fee | Smallest useful size |
 |---|---|---|
-| Robinhood swap | [0.80%](https://robinhood.com/us/en/support/articles/send-receive-and-swap-crypto) plus about 0.05% for the provider | 0.50: below that the network fee is not covered. So Solana harvests and buys start at 2 units |
+| Robinhood swap | [0.80%](https://robinhood.com/us/en/support/articles/send-receive-and-swap-crypto) plus about 0.05% for the provider | 0.50: below that the network fee is not covered. So Solana harvests and buys start at 0.50 (2 units) |
 | Binance Convert | No separate fee; the cost is inside the quoted price | [0.01 USDC for ALGO](https://www.binance.com/en/convert/USDC/ALGO), so single units of 0.25 work |
 | Binance Stocks | 0.17 per order | 5 |
 | Lemon | 0.5% on old receipts | Albert is checking |

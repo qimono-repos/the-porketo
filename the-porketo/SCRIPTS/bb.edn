@@ -1,0 +1,4 @@
+{:paths ["."]
+ :tasks {test   {:doc "Tests of the notation" :task (do (require 'pi-notation-test) ((resolve 'pi-notation-test/-main)))}
+         demo   {:doc "A Markdown report"     :task (do (require 'pi-notation) ((resolve 'pi-notation/-main)))}
+         circle {:doc "Draw the cheat sheet"  :task (do (require 'pi-circle) ((resolve 'pi-circle/-main)))}}}

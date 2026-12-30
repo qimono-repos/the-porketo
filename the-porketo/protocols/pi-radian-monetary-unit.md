@@ -3,7 +3,7 @@
 **Status:** in force from 1 January 2027 (decided by Albert, 2026-12-30)
 **First version:** Grok with Albert, 2026-12-15. **Revised:** 2026-12-30, Claude, to keep every step exact and to take decimals out of the notation.
 **Unit:** 1 unit = 0.25 USD = π/4 radians
-**Worked examples:** [pi-radian-monetary-unit-examples.md](pi-radian-monetary-unit-examples.md)
+**Worked examples:** [pi-radian-monetary-unit-examples.md](pi-radian-monetary-unit-examples.md) · **Circle and tables:** [pi-cheatsheet.md](pi-cheatsheet.md)
 
 > **Before 2027, "unit" in this repository means 0.75 USD.** Older pages keep their text. From 1 January 2027 it means 0.25 USD. In the trade book, the field `units` is something else again: the quantity of the asset.
 
@@ -63,7 +63,7 @@ The form also matches the complex exponential used in quantum computing, `e^(iθ
 | Dollars from angle | V = θ/π (cancel the symbol) |
 | Fee at rate f | n × f, with f as a fraction: 0.5% = 1/200 |
 | Left after the fee | n × (1 − f) |
-| Harvest, in units | n = ⌊2 × (c − i)⌋ when c > i, otherwise 0 ([words, maths and code](harvest-ladder.md#the-harvest-formula)) |
+| Harvest | half of the gain, rounded down to an easy angle such as π/6, π/4 or π/3 ([words, maths and code](harvest-ladder.md#the-harvest-formula)) |
 | Exponential form | z = e^(iVπ) = e^(inπ/4) |
 
 ## In front of the app, with a regular calculator
@@ -106,30 +106,37 @@ Phase:              =IMEXP(COMPLEX(0, A5/B5*PI()))
 
 The last line gives the phase only (see below). In other regional settings, Excel may want `;` instead of `,`.
 
-## Python, Jupyter and Markdown reports
+## The tool: Clojure, at a REPL or in the terminal
 
-[`SCRIPTS/pi_notation.py`](../SCRIPTS/pi_notation.py) reads and writes the notation. It uses the standard library only.
+[`SCRIPTS/pi_notation.clj`](../SCRIPTS/pi_notation.clj) reads and writes the notation. It is the **main** tool: [FUNDAMENTO P1](https://github.com/qimono-repos/fundamento/blob/trunk/wiki/policies/P1-language.md) asks for Lisp where Lisp can do the job, and Clojure has exact fractions built in. It needs Babashka or Clojure, and no other library.
 
 ```bash
 cd the-porketo/SCRIPTS
-uv run pi_notation.py                  # demo: a Markdown report with formulas
-uv run pi_notation.py "(46 + 1/2)π"    # one expression
-uv run pi_notation.py harvest 89 80    # worth 89, paid 80
-uv run test_pi_notation.py             # tests
+bb pi_notation.clj                    # demo: a Markdown report with formulas
+bb pi_notation.clj "(46 + 1/2)π"      # one expression
+bb pi_notation.clj harvest 89 80      # worth 89, paid 80
+bb test                               # tests
 ```
 
-```text
-stored text  (46 + 1/2)π
-num, den     93, 2
-USD          46 + 1/2
-units        186
-LaTeX        \left(46 + \frac{1}{2}\right)\pi
+With Clojure in place of Babashka: `clojure -M -m pi-notation harvest 89 80` and `clojure -M:test`.
+
+At a REPL (`bb repl` in the same folder):
+
+```clojure
+(require '[pi-notation :as p])
+(+ 1/4 1/2)                ; 3/4
+(p/harvest 89 80)          ; 9/2
+(p/angle 9/2)              ; "(4 + 1/2)π"
+(p/usd "(46 + 1/2)π")      ; 93/2
+(p/latex 9/2)              ; the LaTeX text
+(p/parse "(π + 1)²")       ; {2 1, 1 2, 0 1}
 ```
 
 - **One source.** The Unicode text and two whole numbers are stored. The LaTeX is made from them when a report is drawn, and never stored.
-- **Safe to read.** A small parser knows whole numbers, π, `+ − × /`, brackets and whole powers, so polynomials work too: `(π + 1)²`. Anything else is refused. It never uses `eval`.
+- **Safe to read.** Regular expressions cut the text into pieces, and a small parser puts them together. It knows whole numbers, π, `+ − × /`, brackets and whole powers. Anything else is refused. It never uses `eval`.
 - **Strict.** `46.5π` is refused. So is `1/2π`, which could mean (1/2)π or 1/(2π).
-- **In a notebook:** `from IPython.display import Markdown; import pi_notation; Markdown(pi_notation.report())`.
+
+**In Jupyter:** [`pi_notation.py`](../SCRIPTS/pi_notation.py) is a Python twin with the same results, for notebooks: `from IPython.display import Markdown; import pi_notation; Markdown(pi_notation.report())`. Change the Clojure version first. A [GitHub Action](../../.github/workflows/pi-notation.yml) tests both on every push that touches them and compares their answers.
 
 ## The exponential form
 

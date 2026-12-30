@@ -2,7 +2,10 @@
 # requires-python = ">=3.11"
 # dependencies = []
 # ///
-"""Read and write THE-PORKETO's exact notation: (46 + 1/2)π.
+"""Python twin of pi_notation.clj, for Jupyter and as an independent check.
+
+The Clojure tool is the main one (FUNDAMENTO P1, Lisp by default). Change that one
+first. A GitHub Action compares the two on 1,400 harvests at every push.
 
     uv run pi_notation.py                    # demo: a Markdown report with formulas
     uv run pi_notation.py "(46 + 1/2)π"      # one expression
@@ -17,8 +20,7 @@ The text is read by the small parser below. It knows whole numbers, π,
 + − × / ( ) and whole powers, and nothing else. eval is never used, so text
 from the database cannot run code.
 
-Why Python and not Lisp (FUNDAMENTO P1): the formulas are shown in Jupyter
-notebooks. The standard library is enough.
+Why Python here (FUNDAMENTO P1, clause 3): Jupyter notebooks run it directly.
 """
 import math  # floor: the whole part of a number
 import re    # regular expressions: finding patterns in text
@@ -27,6 +29,8 @@ from decimal import Decimal     # decimal figures, digit for digit
 from fractions import Fraction  # exact fractions of whole numbers
 
 UNIT = Fraction(1, 4)  # USD, from 1 January 2027
+# The easy angles of the half circle, as parts of π, largest first.
+FRIENDLY = [Fraction(n, d) for n, d in ((5, 6), (3, 4), (2, 3), (1, 2), (1, 3), (1, 4), (1, 6), (0, 1))]
 
 # ---- numbers in
 
@@ -184,14 +188,28 @@ def record(v) -> dict:
 # ---- the harvest
 
 def harvest(c, i) -> Fraction:
-    """Half of the gain, in whole units of 1/4 USD, rounded down. In USD.
+    """Half of the gain, rounded down to an easy angle. In USD.
 
     c: what the lot is worth now (quantity × price). i: its anchor, what was paid.
-    units = whole part of 2 × (c − i) when c > i, otherwise 0.
+    Keep the whole dollars, then the largest of 5/6 3/4 2/3 1/2 1/3 1/4 1/6 that fits.
     """
-    gain = exact(c) - exact(i)
-    units = math.floor(2 * gain) if gain > 0 else 0
-    return units * UNIT
+    half = (exact(c) - exact(i)) / 2
+    if half <= 0:
+        return Fraction(0)
+    whole, rest = divmod(half, 1)
+    return whole + next(f for f in FRIENDLY if f <= rest)
+
+
+def to_type(v) -> str:
+    """What to type in an app: USD rounded down to the cent."""
+    cents = math.floor(100 * exact(v))
+    return f"{cents // 100}.{cents % 100:02d}"
+
+
+def table() -> str:
+    """The same lines as `table` in pi_notation.clj."""
+    hs = ((c, harvest(Fraction(c, 100), 80)) for c in range(7900, 9300))
+    return "\n".join(" | ".join((str(c), angle(h), number(h), angle(h, True), to_type(h))) for c, h in hs)
 
 
 def show(v) -> str:
@@ -210,13 +228,14 @@ def report() -> str:
         assert usd(text) == v
         out.append(f"| {name} | `{text}` | ${angle(v, True)}$ | {number(v)} | {number(v / UNIT)} |")
     h = harvest(89, 80)
-    out += ["", f"Harvest: worth 89, paid 80, so $n = \\lfloor 2\\,(89 - 80) \\rfloor = {h / UNIT}$ units, "
-            f"and $h = {angle(h, True)}$, stored as `{angle(h)}`."]
+    out += ["", f"Harvest: worth 89, paid 80, so $h = {angle(h, True)}$, stored as `{angle(h)}`."]
     return "\n".join(out)
 
 
 if __name__ == "__main__":
     if len(sys.argv) > 1:
+        if sys.argv[1:] == ["table"]:
+            sys.exit(print(table()))
         try:
             v = harvest(*sys.argv[2:4]) if sys.argv[1] == "harvest" and len(sys.argv) == 4 else usd(" ".join(sys.argv[1:]))
         except (ValueError, TypeError) as e:

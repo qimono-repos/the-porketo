@@ -1,0 +1,42 @@
+name: pi-notation
+
+on:
+  push:
+    paths:
+      - "the-porketo/SCRIPTS/pi_*"
+      - "the-porketo/SCRIPTS/test_pi_notation.py"
+      - "the-porketo/SCRIPTS/bb.edn"
+      - "the-porketo/protocols/pi-circle-*.svg"
+      - ".github/workflows/pi-notation.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: the-porketo/SCRIPTS
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Babashka
+        uses: DeLaGuardo/setup-clojure@13.8.0
+        with:
+          bb: 1.13.233
+      - name: Lisp tests
+        run: bb test
+      - name: Python twin tests
+        run: python3 test_pi_notation.py
+      - name: Both give the same answers
+        run: |
+          bb pi_notation.clj table > /tmp/lisp.txt
+          python3 pi_notation.py table > /tmp/python.txt
+          test "$(wc -l < /tmp/lisp.txt)" -eq 1400
+          diff /tmp/lisp.txt /tmp/python.txt
+      - name: The cheat sheet is up to date
+        run: |
+          bb circle
+          git diff --exit-code ../protocols

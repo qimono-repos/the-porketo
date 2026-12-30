@@ -41,7 +41,7 @@ Four slots, three orders of 1 USD, and the balance is back at 0. Borrow only wha
 
 1. **Time.** Look at the calendar: which slot is it? Work out the slots due.
 2. **Latest move.** Check that the last real fill is in the book. If one is missing, book it first. The wallet is the truth: if the book and the wallet disagree, stop and reconcile before investing.
-3. **Harvest first.** For every lot, use the [harvest formula](harvest-ladder.md) with the live price in the app and the quantity held now: units = 2 × (worth now − paid), whole part only. Add the gains of an asset's lots together first. Every lot is either harvested or noted "wait".
+3. **Harvest first.** For every lot, use the [harvest formula](harvest-ladder.md) with the live price in the app and the quantity held now: half of the gain, rounded down to an easy angle (look up the cents in the table there). Add the gains of an asset's lots together first. Every lot is either harvested or noted "wait".
 4. **Invest** by the balance above. Choose with the tiers ([`three-units-per-slot-fibonacci-tiers.md`](../DECISIONS/strategy/three-units-per-slot-fibonacci-tiers.md)) and the buy criteria ([`2026-10-16-buy-and-harvest-decision-criteria.md`](../DECISIONS/strategy/2026-10-16-buy-and-harvest-decision-criteria.md)).
 5. **Log it.** Book each fill in MongoDB from its receipt, with the slot number. An order that covers several slots gets the first and the last one.
 

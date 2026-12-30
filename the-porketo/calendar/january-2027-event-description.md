@@ -2,7 +2,7 @@ JANUARY SLOT · {TIME} Paramaribo (GMT-3)
 Slot # of 62 = (day of January − 1) × 2 + {K}.
 {MARKET}
 
-1. Harvest first: half of the gain. Units = 2 × (worth now − paid), whole part only; ÷ 4 = USD. No gain = no harvest. Example: 89 − 80 = 9, so 18 units = 4.50. Settles in USDT. Rule: protocols/harvest-ladder.md
+1. Harvest first: half of the gain (worth now − paid), rounded down to an easy angle of π. The page has the table: https://github.com/qimono-repos/the-porketo/blob/trunk/the-porketo/protocols/harvest-ladder.md No gain = no harvest. Settles in USDT.
 2. Invest 3 units = 0.75 USD from the reserve (1 unit = 0.25 USD = π/4). Split: 3 on one asset (A), 2 + 1 (B + C) or 1 + 1 + 1 (C + C + C). Missed slots carry forward.
    Balance = 3 × slots due − units invested so far (USD paid × 4). Below 0 = borrowed from the next slots.
 3. Only the assets on the January plan page (link below).
