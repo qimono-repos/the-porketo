@@ -68,8 +68,8 @@ Each app holds its own players, with no transfers between apps (approved by Albe
 2. **Binance.** Stock fee [0.17 per order, minimum investment 5](https://www.binance.com/en/fee/stocks), so 5.17 in all.
    - Sell all of IONQ (0.30497795) and all of XNDU (two whole shares).
    - For OKLO and PSQL, try a plain full sale first. Whether a sale under 5 USD is allowed is not confirmed. If it is blocked, buy just enough to pass the minimum, then sell everything; that costs 0.34 per stock in fees.
-   - Try Convert for DOT before topping it up.
-   - Invest 5.50 in ALGO now and 5.50 about 19 January, to reach 30.
+   - ~~Try Convert for DOT before topping it up.~~ **Done, the first clean-up move (30 Dec, ~01:05 UTC, EVT-0029/0030):** 5.88 DOT to 26.75795755 ALGO with Binance Convert, fee 0. ALGO is now 194.84922631 (about 22.02). Loss about 3.00, accepted. A 24 Oct limit sell (DOT/USDC 1.15) had locked the DOT and was cancelled first.
+   - Invest 5.50 in ALGO now and 5.50 about 19 January, to reach 30. The DOT convert added about 3.05, so the first part is now about 2.45.
 3. **Lemon, sell.** SOL (32.19); DUK, OKLO, NXT, ENPH and ALB (31.72); RGTI, QBTS, QNT, XNDU, INFQ and QUBT (42.20); and about 20 of ANT, down to 80.
 4. **Lemon, invest.** About 6 in FSLR now. IONQ in two halves of about 38, on 5 January and about 19 January. IonQ joins the S&P MidCap 400 before the open on 4 January and rose about 8% on 29 December on that news.
 

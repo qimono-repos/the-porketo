@@ -84,9 +84,9 @@ Lemon does not show how many units of each stock are held.
 **2. Binance: sell everything except ALGO.** Stock orders cost 0.17, and the minimum investment is 5.
    1. Sell all of IONQ and all of XNDU.
    2. For OKLO and PSQL, try a plain full sale first. Whether sales under 5 are allowed is not confirmed. If blocked, buy just enough to pass it, then sell everything.
-   3. Sell DOT with Convert.
+   3. ~~Sell DOT with Convert.~~ **Done 30 Dec ~01:05 UTC (EVT-0029/0030):** 5.88 DOT converted to 26.75795755 ALGO, fee 0. An unfilled limit sell from 24 Oct (DOT/USDC 1.15) had locked the DOT; it was cancelled first. Check Spot and Stock open orders before selling OKLO and PSQL: the same lock may apply.
 
-**3. Binance: invest 5.50 in ALGO** through Convert.
+**3. Binance: invest 5.50 in ALGO** through Convert. The DOT convert already added about 3.05, so about 2.45 is left for this step.
 
 **4. Lemon: sell** SOL, DUK, OKLO, NXT, ENPH, ALB, RGTI, QBTS, QNT, XNDU, INFQ and QUBT. Harvest about 20 of ANT, down to 80.
 
@@ -126,7 +126,7 @@ At each slot:
 ## 6. Recording a trade
 
 - Since November the trade book is **MongoDB Atlas**: database `the_porketo_db`, collection `trades`. Some older pages still call a Google Sheet "the book". That sheet is now the archive.
-- EVT-0001 to EVT-0028 are the opening balances of 29 December. **The next event is EVT-0029.** Check the last number in the database before using it.
+- EVT-0001 to EVT-0028 are the opening balances of 29 December. **EVT-0029 and EVT-0030 are the DOT to ALGO convert of 30 December. The next event is EVT-0031.** Check the last number in the database before using it.
 - The collection `sheet_history` holds 212 older trades. They do not count towards today's positions.
 - Book only from a receipt, with its exact figures and no rounding. Never book from a plan. Correct a mistake with a new `CORRECTION` event; never edit an old one.
 - **No access to MongoDB?** Write each trade in this form and ask Albert to save it for later booking:
