@@ -92,9 +92,9 @@ Lemon does not show how many units of each stock are held.
 
 **3. Binance: invest 5.50 in ALGO** through Convert. The DOT convert already added about 3.05, so about 2.45 is left for this step.
 
-**4. Lemon: sell** SOL, DUK, OKLO, NXT, ENPH, ALB, RGTI, QBTS, QNT, XNDU, INFQ and QUBT. Harvest about 20 of ANT, down to 80.
+**4. Lemon: sell** SOL, RGTI, QBTS, QNT, XNDU, INFQ and QUBT. Harvest about 20 of ANT, down to 80.
 
-**5. Lemon: invest about 6 in FSLR.**
+**5. Lemon, last step: the diversity pick.** Albert is choosing between DUK and FSLR (Claude recommends DUK at 15; section 5b of the decision page). Until then, sell none of FSLR, DUK, OKLO, NXT, ENPH and ALB. Afterwards, bring the chosen one to its target and sell the rest.
 
 **6. Lemon: IonQ, first half, on 5 January:** about 38. IonQ joins the S&P MidCap 400 before the open on 4 January, and rose about 8% on 29 December on that news. Waiting avoids buying in that rush.
 

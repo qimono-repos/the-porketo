@@ -78,8 +78,8 @@ Each app holds its own players, with no transfers between apps (approved by Albe
    - For OKLO and PSQL, try a plain full sale first. Whether a sale under 5 USD is allowed is not confirmed. If it is blocked, buy just enough to pass the minimum, then sell everything; that costs 0.34 per stock in fees.
    - ~~Try Convert for DOT before topping it up.~~ **Done, the first clean-up move (30 Dec, ~01:05 UTC, EVT-0029/0030):** 5.88 DOT to 26.75795755 ALGO with Binance Convert, fee 0. ALGO is now 194.84922631 (about 22.02). Loss about 3.00, accepted. A 24 Oct limit sell (DOT/USDC 1.15) had locked the DOT and was cancelled first.
    - Invest 5.50 in ALGO now and 5.50 about 19 January, to reach 30. The DOT convert added about 3.05, so the first part is now about 2.45.
-3. **Lemon, sell.** SOL (32.19); DUK, OKLO, NXT, ENPH and ALB (31.72); RGTI, QBTS, QNT, XNDU, INFQ and QUBT (42.20); and about 20 of ANT, down to 80.
-4. **Lemon, invest.** About 6 in FSLR now. IONQ in two halves of about 38, on 5 January and about 19 January. IonQ joins the S&P MidCap 400 before the open on 4 January and rose about 8% on 29 December on that news.
+3. **Lemon, sell.** SOL (32.19); RGTI, QBTS, QNT, XNDU, INFQ and QUBT (42.20); and about 20 of ANT, down to 80. **Last step (Albert, 30 December):** FSLR, DUK, OKLO, NXT, ENPH and ALB wait until Albert has chosen the diversity pick (see 5b).
+4. **Lemon, invest.** The diversity pick up to 15, once chosen. IONQ in two halves of about 38, on 5 January and about 19 January. IonQ joins the S&P MidCap 400 before the open on 4 January and rose about 8% on 29 December on that news.
 
 Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be opened to confirm it. App preview screens have the final word.
 
@@ -207,6 +207,23 @@ Different ideas, but they tend to move together.
 - Measured correlation of daily moves, autumn 2026 (1 = always together, 0 = unrelated): ANT and IONQ 0.50, FSLR and IONQ 0.44, FSLR and ANT 0.47, FSLR and SOL 0.52, FSLR and ALGO 0.53, SOL and ALGO 0.28, ANT and SOL 0.10. ANT rests on only 25 daily moves, so its figures are weak.
 - First Solar is a different business with smaller swings, but it did not move independently in this period.
 - In the [October review](../../PORTFOLIO/reviews/2026-10-24-harvest-drought-diagnosis.md), only the defensive group (energy, utility, IBM) moved against AI. None of the five belongs to it. The cash reserve is the only cushion.
+
+### Which holding is the diversity pick? Open, 30 December
+
+Albert asked whether First Solar is really the best one to keep. **Claude recommends Duke Energy (DUK) at 15; the runner-up is keeping DUK and FSLR as they are. Albert has not chosen yet; until then the approved target is still FSLR 15.**
+
+Daily closes to 29 December 2026 (Yahoo Finance; crypto at about 16:00 New York). The "worst days" are the 24 worst of 240 for IONQ, SOL and ALGO, weighted 80, 25 and 30. ANT is left out: it has only about 26 daily moves.
+
+| | Correlation with the three | Average on the worst days | Rose on | Daily swing | 20-day windows with a harvest | Average harvested |
+|---|---|---|---|---|---|---|
+| DUK | -0.24 | +0.6% | 20 of 24 | 1.1% | 55% | 0.33 |
+| FSLR | 0.30 | -2.3% | 8 of 24 | 3.4% | 70% | 1.09 |
+| ALB | 0.32 | -2.0% | 5 of 24 | 3.3% | 65% | 0.90 |
+| ENPH | 0.35 | -2.6% | 5 of 24 | 5.2% | 66% | 1.81 |
+| NXT | 0.36 | -3.2% | 6 of 24 | 4.4% | 80% | 1.43 |
+| OKLO | 0.72 | -7.1% | 1 of 24 | 5.7% | 68% | 1.12 |
+
+The harvest columns assume 15 USD, exactly half of the gain, a smallest harvest of 1/6 USD and no fees; the 231 windows overlap. With a smallest harvest of 1 USD, DUK never harvested. At 15 USD, DUK softens a bad day by about 0.10 only: the cash is the real cushion.
 
 ## 6. Research behind the picks
 
