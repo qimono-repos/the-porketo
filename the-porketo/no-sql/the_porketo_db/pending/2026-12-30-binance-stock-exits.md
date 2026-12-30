@@ -38,3 +38,20 @@ can fill and spend about 5.1 USDC.
 
 After these orders Binance holds ALGO 194.84922631 and USDC 22.84
 (screen at 16:10), plus USD fiat 0.00516471 and IBM dust.
+
+## Order history, part 1 (Binance My Trades > Stocks, screenshot 17:40 Paramaribo time)
+
+All 30 Dec, times Paramaribo time. The screen shows no fees.
+
+| Time | Order | Asset | Shares | Price | Value | Status |
+|---|---|---|---|---|---|---|
+| 16:18:58 | Market sell | IBM | 0.019501633 | 283.494 | 5.53 (0.019501633 × 283.494 = 5.5286, calculated) | Filled |
+| 16:18:28 | Market buy | IBM | null (not shown) | 283.566 | 5.53 | Filled |
+| 16:10:31 | Limit sell | PSQL | 1.918 | 5.16 | 9.90 (1.918 × 5.16 = 9.89688, calculated) | Filled |
+| 16:04:12 | Limit buy | IBM | 0 of 0.018 | 283.76 | 0 | Canceled: nothing to book |
+
+The IBM sell (0.019501633) is larger than the buy alone, so it also cleared the IBM dust from the opening balances.
+
+Check (calculated, not on screen): USDC 22.84 − 5.53 + 5.5286 = 22.8386, against 22.50 read after the IBM round trip. The gap of about 0.34 matches two minimum stock fees of 0.17.
+
+Still needed (scroll further down): PSQL buy, OKLO buy and sell, XNDU sell, IONQ sell. Book the group only when all rows are known.
