@@ -82,7 +82,7 @@ Lemon does not show how many units of each stock are held.
 |---|---|---|---|
 | Robinhood | SOL 0.41604686 (about 25) | 14.16 USDC | nothing |
 | Binance | ALGO 257.11580648 (about 30) | 15.20 USDC | nothing |
-| Lemon | IONQ 79.29, ANT 79.01 (both 16:48); JKS 12.03, FSLR 12.02 (17:20) | about 3.80 USDt, calculated (18.84 less 12.06 and 2.98) | sell DUK, NXT, ENPH and ALB; decide on OKLO. Values at 17:20: DUK 9.53, OKLO 6.33, NXT 5.71, ENPH 4.99 and ALB 4.35 |
+| Lemon | IONQ 79.29, ANT 79.01 (both 16:48); JKS 12.03, FSLR 12.02 (17:20) | about 13.28 USDt, calculated after the Duke sale | DUK sold at 17:26 for 9.48 net. Sell NXT, ENPH and ALB (not confirmed yet); decide on OKLO. Values at 17:20: OKLO 6.33, NXT 5.71, ENPH 4.99 and ALB 4.35 |
 
 **Only step 5 is open.** The other steps are kept for the record.
 
