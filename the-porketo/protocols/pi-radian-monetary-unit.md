@@ -63,7 +63,7 @@ The form also matches the complex exponential used in quantum computing, `e^(iθ
 | Dollars from angle | V = θ/π (cancel the symbol) |
 | Fee at rate f | n × f, with f as a fraction: 0.5% = 1/200 |
 | Left after the fee | n × (1 − f) |
-| Harvest | h = (c − i)/2 when c > i, otherwise 0 ([words, maths and code](harvest-ladder.md#the-harvest-formula)) |
+| Harvest, in units | n = ⌊2 × (c − i)⌋ when c > i, otherwise 0 ([words, maths and code](harvest-ladder.md#the-harvest-formula)) |
 | Exponential form | z = e^(iVπ) = e^(inπ/4) |
 
 ## In front of the app, with a regular calculator
@@ -114,14 +114,15 @@ The last line gives the phase only (see below). In other regional settings, Exce
 cd the-porketo/SCRIPTS
 uv run pi_notation.py                  # demo: a Markdown report with formulas
 uv run pi_notation.py "(46 + 1/2)π"    # one expression
+uv run pi_notation.py harvest 89 80    # worth 89, paid 80
 uv run test_pi_notation.py             # tests
 ```
 
 ```text
 stored text  (46 + 1/2)π
+num, den     93, 2
 USD          46 + 1/2
 units        186
-num, den     93, 2
 LaTeX        \left(46 + \frac{1}{2}\right)\pi
 ```
 

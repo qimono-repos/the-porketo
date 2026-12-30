@@ -102,7 +102,7 @@ Example (invented figures): a 0.75 USD decision that filled at 0.7493, with a 0.
 
 | Field | Rule |
 |---|---|
-| `usd` | The amount decided, in USD. For a harvest, the ladder step (0.30 is 3/10). `null` when nothing was decided, as in clean-up sales and swaps. |
+| `usd` | The amount decided, in USD. For a harvest, the units taken ÷ 4 (18 units is 9/2). `null` when nothing was decided, as in clean-up sales and swaps. |
 | `theta` | θ = usd × π, so 4 units = π. It comes from `usd` alone and is not an independent field: never edit one without the other. π stays a symbol, and the angle is never reduced to one turn. Allowed forms below. |
 | `fee` | Only when the app shows its rate, otherwise `null`. `base` is the gross amount printed on the receipt, not the amount decided. `asset` is what the fee is charged in (usually `USD`). |
 

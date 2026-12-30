@@ -29,7 +29,7 @@ Never guess a missing number. Use British English and short, plain sentences, be
 | Claude | Decisions, records and this repository | This file, then the January decision page |
 | ChatGPT | Decisions, in short conversations. Knows the project already. | Sections 2, 4 and 7 only. Open the rest when a question needs it. |
 | Grok | Decisions, from 1 January 2027. Knows the project already. | This whole file, then ask Albert what has changed since 29 December |
-| Mistral | Second opinion. New to the team. | This whole file, then the buy and harvest criteria and the harvest ladder (section 8) |
+| Mistral | Second opinion. New to the team. | This whole file, then the buy and harvest criteria and the harvest rule (section 8) |
 
 **If you remember this project from before:** your memory may be older than these decisions. Where the two differ, this file wins. The usual differences are the assets (now five), the pace (now 2 slots a day of 0.75 USD), the unit (now 0.25 USD, it was 0.75) and the trade book (now MongoDB, not the Google Sheet).
 
@@ -113,7 +113,7 @@ Two slots a day, 1 to 31 January, 62 in all. Each slot is 3 units (0.75 USD); th
 
 At each slot:
 
-1. **Harvest first.** Compare each lot with its anchor, which is the amount really paid for it. The formula is h = (c − i)/2 when c > i, otherwise 0, where c is the value of the lot now (quantity × price) and i is the anchor. Take that 50% of the excess and move to the nearest step: 0.30, 0.45, 0.75, 1.50, 2.25, 3.75 or 6.00 (in units: 6/5, 9/5, 3, 6, 9, 15 or 24). The step must never be more than 50% of the excess; if it is, take the next step down. If no step fits, wait. For Solana, start at the 0.75 step, because Robinhood does not cover the network fee on swaps under 0.50.
+1. **Harvest first.** Compare each lot with its anchor, which is the amount really paid for it. Take half of the gain, in whole units: **units = 2 × (value now − anchor), whole part only.** Value now is quantity × price. Example: 89 against 80 gives 18 units, 4.50 USD. No gain, no harvest. The first harvest is possible at a gain of 0.50 USD, but the app may need more: 2 units on Robinhood, perhaps 4 on Lemon (not confirmed). [Full rule](the-porketo/protocols/harvest-ladder.md). The steps of 0.30, 0.45 and so on are no longer used.
 2. **Then invest 3 units (0.75 USD)** from the reserve, only in the five assets.
    - Score: dip from the 2-month high 40%, upside 20%, news 25%, volatility 10%, momentum 5%.
    - Team A (strong conviction and low risk of disappearing) takes 3 units, Team B takes 2, Team C takes 1. So a slot is one A, or one B and one C, or three Cs. ALGO is capped lower, because a protocol can be hacked.
@@ -123,7 +123,7 @@ At each slot:
 
 **Do not mix the two yardsticks.** To buy, look at the market's 2-month high and the news. To harvest, look at the lot's own anchor.
 
-**Anthropic:** the anchor is 80 once the position has been cut to 80. Until then it is 100. Albert's rule is to take exactly half of what is above it: 86 gives 3.00 and 89 gives 4.50.
+**Anthropic:** the anchor is 80 once the position has been cut to 80. Until then it is 100. It follows the same harvest rule as the others: 86 gives 3.00 and 89 gives 4.50.
 
 **If Anthropic falls below 80,** nothing special happens. Albert decided on 29 December to treat it like the others: the slots may buy it lower, and harvesting waits until it is back above its anchor. There is no exit rule.
 
@@ -145,7 +145,6 @@ EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | quantity
 
 | Question | Recommendation |
 |---|---|
-| Anthropic harvests: exact half, or the ladder steps? The ladder gives 2.25 and 3.75 where Albert's examples give 3.00 and 4.50. | Keep Albert's exact half. It is his most recent explicit rule, and in the [January simulation](the-porketo/BACKTESTS/january-2027/README.md) both give the same chance of profit. |
 | How much of each harvest stays as cash? | None yet. Discuss it after the first harvests. |
 | Anchors for the new purchases | Use the existing rule: each purchase is its own lot, and its anchor is the amount paid. |
 | Lemon's current fee and minimum order | Read them on Lemon's preview screen at the first sale. |
@@ -163,7 +162,7 @@ EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | quantity
 | Teams A, B and C | [three-units-per-slot-fibonacci-tiers.md](the-porketo/DECISIONS/strategy/three-units-per-slot-fibonacci-tiers.md) (3 units per slot, now of 0.25 USD each) |
 | Money unit: 1 unit = 0.25 USD = π/4 | [pi-radian-monetary-unit.md](the-porketo/protocols/pi-radian-monetary-unit.md) and its [examples](the-porketo/protocols/pi-radian-monetary-unit-examples.md) |
 | January simulation: how often the month ends in profit | [BACKTESTS/january-2027](the-porketo/BACKTESTS/january-2027/README.md) |
-| Harvest ladder | [harvest-ladder.md](the-porketo/protocols/harvest-ladder.md) |
+| Harvest rule | [harvest-ladder.md](the-porketo/protocols/harvest-ladder.md) |
 | Catching up on missed slots | [catch-up-process.md](the-porketo/protocols/catch-up-process.md) |
 | "Everything is a number" | [2026-10-04-everything-is-a-number…](the-porketo/DECISIONS/architecture/2026-10-04-everything-is-a-number-and-formulas-over-truncated-literals.md) |
 | Gaming assets followed but not held (Ronin, Take-Two, Gala) | [gaming-bench.md](the-porketo/WATCHLISTS/gaming-bench.md) |

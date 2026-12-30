@@ -44,6 +44,8 @@ The project owner is explicitly both:
 
 ## Recent Decisions
 
+- **New harvest rule (December 30, 2026), in force from 1 January 2027:** half of the gain in whole units of 0.25 USD, rounded down: units = whole part of 2 × (value now − anchor). It replaces the fixed steps of October. See `protocols/harvest-ladder.md`.
+
 - **New money unit (December 30, 2026), in force from 1 January 2027:** 1 unit = 0.25 USD = π/4 radians, and a slot is 3 units (3, 2 + 1 or 1 + 1 + 1), so still 0.75 USD. Decided amounts are stored as exact fractions with π as a symbol, never reduced to one turn; receipts stay as printed. Before 2027 "unit" meant 0.75. See `protocols/pi-radian-monetary-unit.md`.
 
 - **January 2027 portfolio (December 29, 2026):** the portfolio shrinks from 22 assets to five and becomes self-funding, with two slots a day of 0.75 USD. Each app holds its own players: Robinhood SOL, Binance ALGO, Lemon ANT, IONQ and FSLR. Everything else is sold at a loss, once, as an exception to the anchor rule. Start here: `DECISIONS/strategy/2026-12-29-january-2027-portfolio.md`.

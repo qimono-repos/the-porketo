@@ -39,22 +39,21 @@ Each slot is 3 units: 3 × π/4 = 3π/4 = 0.75 USD.
 
 ## 6. A harvest
 
-The harvest is half of the **excess above the anchor**, not half of the position.
+The harvest is half of the **gain above the anchor**, not half of the position, in whole units ([rule](harvest-ladder.md)).
 
-- Anchor 15.00, worth 18.00. Excess 3.00, half of it 1.50.
-- That is the harvest formula: h = (18 − 15)/2 = 1 + 1/2.
-- Ladder step: 1.50 = **6 units** = (1 + 1/2)π.
-- Fee of 0.5%: 3/2 × 1/200 = 3/400 USD, which reads as 0.0075.
-- Received: 3/2 − 3/400 = 597/400 USD, which reads as 1.4925.
-
-The two smallest ladder steps are not whole units, and that is fine: 0.30 is 6/5 of a unit (3π/10) and 0.45 is 9/5 (9π/20).
+- IonQ, anchor 80, worth 89. The gain is 9.
+- 2 × 9 = **18 units** = 4.50 USD.
+- Stored: `(4 + 1/2)π`, with the whole numbers 9 and 2.
+- LaTeX, made when read: `\left(4 + \frac{1}{2}\right)\pi`
+- Fee of 0.5%: 9/2 × 1/200 = 9/400 USD, which reads as 0.0225.
+- Received: 9/2 − 9/400 = 1791/400 USD, which reads as 4.4775.
 
 ## 7. Reading a stored amount
 
 | Stored | Dollars | Units |
 |---|---|---|
 | `(1/4)π` | 1/4 | 1 |
-| `(3/10)π` | 3/10 | 1 + 1/5 |
+| `(1/2)π` | 1/2 | 2 |
 | `(3/4)π` | 3/4 | 3 |
 | `(46 + 1/2)π` | 46 + 1/2 | 186 |
 | `80π` | 80 | 320 |

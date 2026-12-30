@@ -55,7 +55,7 @@ If any other file appears to contradict this one, this file wins until it is exp
 
 **Trigger:** lot value (units × live price) above anchor.
 
-**Size (50% rule):** H = (U × P − A) / (2P), rounded down to venue precision.
+**Size (50% rule):** H = (U × P − A) / (2P), rounded down to venue precision. From 1 January 2027 the amount is rounded down to whole units of 0.25 USD: units = whole part of 2 × (U × P − A) ([harvest protocol](../../protocols/harvest-ladder.md)).
 
 **Which lot:** highest active rung per market swing; lower rungs deferred.
 

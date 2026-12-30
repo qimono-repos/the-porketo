@@ -49,9 +49,15 @@ def test_latex_and_record():
 
 
 def test_harvest():
-    assert harvest(18, 15) == F(3, 2)
-    assert harvest(15, 15) == harvest(12, 15) == 0
+    assert record(harvest(89, 80)) == {"usd": {"num": 9, "den": 2}, "theta": "(4 + 1/2)π"}
+    assert angle(harvest(89, 80), True) == r"\left(4 + \frac{1}{2}\right)\pi"
+    assert harvest(15, 15) == harvest(12, 15) == harvest("80.49", 80) == 0
+    assert harvest("80.50", 80) == F(1, 4) and harvest("100.6", "100.1") == F(1, 4)
+    assert harvest("81.70", 80) == F(3, 4)
     assert harvest(86, 80) == 3 and harvest(89, 80) == F(9, 2)  # Albert's Anthropic examples
+    for cents in range(8000, 9000):  # never more than half, never a whole unit short
+        c = F(cents, 100)
+        assert 0 <= (c - 80) / 2 - harvest(c, 80) < F(1, 4)
 
 
 if __name__ == "__main__":

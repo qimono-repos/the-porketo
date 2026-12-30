@@ -6,6 +6,7 @@
 
     uv run pi_notation.py                    # demo: a Markdown report with formulas
     uv run pi_notation.py "(46 + 1/2)π"      # one expression
+    uv run pi_notation.py harvest 89 80      # worth 89, paid 80
     uv run test_pi_notation.py               # tests
 
 The stored text is plain Unicode. 1 USD = π, so the number in front of π is the
@@ -19,10 +20,11 @@ from the database cannot run code.
 Why Python and not Lisp (FUNDAMENTO P1): the formulas are shown in Jupyter
 notebooks. The standard library is enough.
 """
-import re
-import sys
-from decimal import Decimal
-from fractions import Fraction
+import math  # floor: the whole part of a number
+import re    # regular expressions: finding patterns in text
+import sys   # the words typed after the script's name, and exit messages
+from decimal import Decimal     # decimal figures, digit for digit
+from fractions import Fraction  # exact fractions of whole numbers
 
 UNIT = Fraction(1, 4)  # USD, from 1 January 2027
 
@@ -182,16 +184,24 @@ def record(v) -> dict:
 # ---- the harvest
 
 def harvest(c, i) -> Fraction:
-    """h = (c − i)/2 when c > i, otherwise 0.
+    """Half of the gain, in whole units of 1/4 USD, rounded down. In USD.
 
     c: what the lot is worth now (quantity × price). i: its anchor, what was paid.
+    units = whole part of 2 × (c − i) when c > i, otherwise 0.
     """
-    c, i = exact(c), exact(i)
-    return (c - i) / 2 if c > i else Fraction(0)
+    gain = exact(c) - exact(i)
+    units = math.floor(2 * gain) if gain > 0 else 0
+    return units * UNIT
+
+
+def show(v) -> str:
+    r = record(v)
+    return (f"stored text  {r['theta']}\nnum, den     {r['usd']['num']}, {r['usd']['den']}"
+            f"\nUSD          {number(v)}\nunits        {number(v / UNIT)}\nLaTeX        {angle(v, True)}")
 
 
 def report() -> str:
-    rows = [("One unit", UNIT), ("Smallest harvest step", exact("0.30")), ("One slot", 3 * UNIT),
+    rows = [("One unit", UNIT), ("Harvest: worth 86, paid 80", harvest(86, 80)), ("One slot", 3 * UNIT),
             ("One day", 6 * UNIT), ("January, 62 slots", 186 * UNIT), ("Eighty dollars", 80 * Fraction(1)),
             ("Fee of 1/200 on one unit", UNIT / 200)]
     out = ["| What | Stored text | Formula | USD | Units |", "|---|---|---|---|---|"]
@@ -199,19 +209,18 @@ def report() -> str:
         text = angle(v)
         assert usd(text) == v
         out.append(f"| {name} | `{text}` | ${angle(v, True)}$ | {number(v)} | {number(v / UNIT)} |")
-    h = harvest(18, 15)
-    out += ["", f"Harvest: worth 18, paid 15, so $h = \\frac{{18 - 15}}{{2}} = {number(h, True)}$ USD, "
-            f"stored as `{angle(h)}`."]
+    h = harvest(89, 80)
+    out += ["", f"Harvest: worth 89, paid 80, so $n = \\lfloor 2\\,(89 - 80) \\rfloor = {h / UNIT}$ units, "
+            f"and $h = {angle(h, True)}$, stored as `{angle(h)}`."]
     return "\n".join(out)
 
 
 if __name__ == "__main__":
     if len(sys.argv) > 1:
         try:
-            v = usd(" ".join(sys.argv[1:]))
+            v = harvest(*sys.argv[2:4]) if sys.argv[1] == "harvest" and len(sys.argv) == 4 else usd(" ".join(sys.argv[1:]))
         except (ValueError, TypeError) as e:
             sys.exit(f"Error: {e}")
-        print(f"stored text  {angle(v)}\nUSD          {number(v)}\nunits        {number(v / UNIT)}"
-              f"\nnum, den     {v.numerator}, {v.denominator}\nLaTeX        {angle(v, True)}")
+        print(show(v))
     else:
         print(report())
