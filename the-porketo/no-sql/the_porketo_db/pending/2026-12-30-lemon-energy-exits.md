@@ -26,5 +26,4 @@ For every row: `assetClass` stock, `venue` "Lemon Cash", `quoteAsset` USDT, `har
 **Check:** Lemon USDt read as **34.63** after the sale (28.29 before), so net about **6.34**.
 Lemon now holds only the January plan: ANT, IONQ, FSLR, JKS.
 
-Possible next event (not final, do not book yet): Albert may withdraw roughly 9 to 10.60 USDt
-from Lemon to local currency. Book it as action WITHDRAW, with no reason stated.
+Then 9.00 USDt was withdrawn to local currency: booked as EVT-0049 (WITHDRAW). Lemon USDt 25.63.
