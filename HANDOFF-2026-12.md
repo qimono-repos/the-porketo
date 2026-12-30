@@ -77,6 +77,7 @@ Lemon does not show how many units of each stock are held.
 
 **1. Robinhood, as soon as possible.** It covers the network fee on swaps of 0.50 or more. Its page no longer shows an end date (an October copy said 31 December), but the cover can stop without notice. Trust the fee shown on screen.
    1. In the wallet, swap ZEC, CARDS and HYPE into SOL. The swap fee is about 0.85%.
+      - **ZEC done 29 Dec 22:20 Córdoba (EVT-0031/0032):** 0.0103275 ZEC to 0.14996892 SOL (8.91), other fees 0.08, network fee covered. The quote said 0.15025605 SOL; the 0.00028713 gap is unexplained. CARDS and HYPE still to do.
    2. Leave the SOL there. Nothing is sent to another app.
    3. Swap the 10 USDT on Ethereum into USDC on Solana. Albert decided on 29 December to stop parking it and accepts losing some fee. The USDT is still held until Albert reports this swap. It crosses networks (0.73% plus about 0.12%); the bridge fee is not covered and not known yet, and a first-time approval may ask for ETH, which the wallet does not hold. If it asks for ETH, stop and look for another route.
    4. Swap PUMP into USDC on Solana. That makes about 14 free to invest in SOL.
@@ -126,7 +127,7 @@ At each slot:
 ## 6. Recording a trade
 
 - Since November the trade book is **MongoDB Atlas**: database `the_porketo_db`, collection `trades`. Some older pages still call a Google Sheet "the book". That sheet is now the archive.
-- EVT-0001 to EVT-0028 are the opening balances of 29 December. **EVT-0029 and EVT-0030 are the DOT to ALGO convert of 30 December. The next event is EVT-0031.** Check the last number in the database before using it.
+- EVT-0001 to EVT-0028 are the opening balances of 29 December. **EVT-0029 and EVT-0030 are the DOT to ALGO convert of 30 December. EVT-0031 and EVT-0032 are the ZEC to SOL swap. The next event is EVT-0033.** Check the last number in the database before using it.
 - The collection `sheet_history` holds 212 older trades. They do not count towards today's positions.
 - Book only from a receipt, with its exact figures and no rounding. Never book from a plan. Correct a mistake with a new `CORRECTION` event; never edit an old one.
 - **No access to MongoDB?** Write each trade in this form and ask Albert to save it for later booking:
