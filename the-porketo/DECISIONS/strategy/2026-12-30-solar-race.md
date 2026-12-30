@@ -19,7 +19,9 @@ Simple daily score: price ÷ starting price. JKS: price / 6.73. FSLR: price / 14
 
 Lemon USDt after both buys: **3.80, by calculation** (18.84 − 12.06 − 2.98), not yet seen on screen.
 
-## FSLR anchor: options for Albert (open)
+## FSLR anchor: decided, one lot at 12.94
+
+**Albert chose option 2 on 30 December, 17:44:** one lot, 12.94, everything paid for it. No loss is booked. First Solar needs to rise about 7.7% from 12.02 before it can be harvested. The daily score above is not affected. The options are kept for the record.
 
 JKS has one lot, anchor 12.06 (what was paid). FSLR has two:
 old lot from the opening, anchor 9.96 (EVT-0004, worth about 9.04 today), and today's lot, anchor 2.98.
@@ -33,7 +35,7 @@ old lot from the opening, anchor 9.96 (EVT-0004, worth about 9.04 today), and to
    as realised in a CORRECTION event. Both horses then harvest from the same kind of anchor:
    the money in the race on 30 December.
 
-**Recommendation: option 3**, because the race is the point. The 0.92 loss is not hidden:
+**First recommendation (not chosen): option 3**, because the race is the point. The 0.92 loss is not hidden:
 it is booked as a realised loss of the clean-up, like the other exits.
 
 ## Watch points

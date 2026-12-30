@@ -149,6 +149,17 @@ At each slot:
 4. **Each reserve stays in its app.** Binance's 10.20 buys only ALGO, through Convert. Lemon's 25.63 buys ANT, IONQ, FSLR and JKS; Lemon may need about 1 USD an order, 4 units (not confirmed), so borrow or save units there. Robinhood's 14 buys only SOL, at least 2 units (0.50) at a time.
 5. **Two pockets in every app.** USDC is the money to invest; USDT is where harvests land. Never swap one into the other. Clean-up sales are not harvests, so their proceeds go to USDC where the app allows it. Lemon may not offer USDC (Albert is checking); if not, track its harvested part as a number in MongoDB. Claude's reading, not confirmed by Albert: once an app's USDC is used up, slots there buy directly from its USDT.
 
+**Anchors on 1 January** (IonQ and First Solar approved by Albert, 30 December, 17:44):
+
+| Asset | Anchor, USD | Note |
+|---|---|---|
+| Anthropic | 80 | agreed 29 December |
+| IonQ | 4.23 and 75.33 | two lots: the old one, and today's 2.196483516 shares. Harvested separately |
+| First Solar | 12.94 | one lot, everything paid (9.96 + 2.98) |
+| Jinko | 12.06 | the amount paid |
+| Algorand | 20.69 and 7.30 | two lots, harvested separately |
+| Solana | the amount paid in each of the three swaps | EVT-0032, EVT-0034 and EVT-0036 in the trade book |
+
 **Do not mix the two yardsticks.** To buy, look at the market's 2-month high and the news. To harvest, look at the lot's own anchor.
 
 **Anthropic:** the anchor is 80 once the position has been cut to 80. Until then it is 100. It follows the same harvest rule as the others: 86 gives 3.00 and 89 gives 4.50.

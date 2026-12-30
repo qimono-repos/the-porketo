@@ -35,6 +35,7 @@
 16. **Harvest half of the gain, rounded down to an easy angle of π** (Albert, 2026-12-30, 00:39 and 00:53). The steps of 0.30, 0.45 and so on are dropped. Keep the whole dollars, then use π/6, π/4, π/3, π/2, 2π/3, 3π/4 or 5π/6 for the rest: 89 against 80 gives 4 + 1/2, and 88.90 gives 4 + 1/3. The first harvest is possible at a gain of 1/3 USD, if the app accepts the size. Same rule for all the assets ([harvest protocol](../../protocols/harvest-ladder.md)).
 17. **A solar pair, 12 USD each** (Albert, 2026-12-30, 17:15): First Solar and Jinko start even, so that the two can be compared day by day. Following Jinko is also a reason to learn about politics in Asia. Solar is 24 in total instead of 15, and Lemon's reserve, planned at about 45, came to 34.63 after all the sales, then 25.63 after 9.00 was withdrawn from Lemon. Albert ruled out fossil fuels, so not Chevron or Duke. Claude had suggested 9 and 6, because Jinko is losing money and is down about 75% in a year.
 18. **Oklo is sold, and may come back in small pieces** (Albert, 2026-12-30, 17:30). Albert sells the whole position (about 6.35, cost about 12.19) to start January with more cash. From 1 January, if OKLO trades below 19 USD, a slot may buy it one unit (0.25 USD) at a time, as a new lot with its own anchor. The app showed 19.07 when Albert decided. US markets are closed on 1 January, so the first normal session is Monday 4 January. *Claude's suggestion, not confirmed by Albert:* at most 3 USD of OKLO during January.
+19. **Anchors for IonQ and First Solar** (Albert, 2026-12-30, 17:44): IonQ keeps two lots, 4.23 and 75.33; First Solar is one lot at 12.94. All the anchors for 1 January are in section 4a.
 
 ## 2. Leans from the first call
 
@@ -112,10 +113,22 @@ The steps as they were planned and done:
 
 Lemon's fee was 0.5% per trade on earlier receipts. Its help pages could not be opened to confirm it. App preview screens have the final word.
 
+## 4a. Anchors on 1 January
+
+A lot can be harvested only when its value is above its anchor.
+
+| Asset | Anchor, USD | Note |
+|---|---|---|
+| Anthropic | 80 | agreed 29 December |
+| IonQ | 4.23 and 75.33 | two lots: the old one, and today's 2.196483516 shares. Harvested separately |
+| First Solar | 12.94 | one lot, everything paid (9.96 + 2.98) |
+| Jinko | 12.06 | the amount paid |
+| Algorand | 20.69 and 7.30 | two lots, harvested separately |
+| Solana | the amount paid in each of the three swaps | EVT-0032, EVT-0034 and EVT-0036 in the trade book |
+
 ## 5. Open
 
 - The percentage of each harvest kept as cash.
-- New anchors for the four other assets after the top-ups.
 
 ## 5a. The split, approved by Albert at 20:26, and how it was reached
 
