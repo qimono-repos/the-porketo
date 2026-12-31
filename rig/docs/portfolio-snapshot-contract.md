@@ -7,10 +7,10 @@ Status: contract proposal grounded in the current `the_porketo_db` ledger and th
 - MongoDB remains the canonical event store.
 - A Borso domain layer replays/reconciles `trades` and derives positions, cash and app allocations.
 - GraphQL is the preferred query API for application clients.
-- The Borso MCP server is the watch-facing integration boundary. It may call the same domain/query service; it must not create a second portfolio calculation.
+- The Borso MCP server is the watch-facing integration boundary. It must reuse the same domain/query service, not create a second portfolio calculation.
 - Rig never connects directly to MongoDB and never receives database credentials.
 
-## What the opening snapshot proves
+## Verified opening snapshot
 
 The 30 December 2026 app readings recorded in the handoff total **$287.07**:
 
@@ -21,7 +21,7 @@ The 30 December 2026 app readings recorded in the handoff total **$287.07**:
 | Robinhood | 24.50 | 14.16 | 38.66 |
 | **Total** | **237.08** | **49.99** | **287.07** |
 
-The six holdings are ANT $79.01, IONQ $79.29, ALGO $30.23, SOL $24.50, JKS $12.03 and FSLR $12.02. Cash is USDT/USDt or USDC by app. Robinhood's app total was reported as $38.65, while the rounded components total $38.66; the handoff explicitly attributes the one-cent difference to rounding. The chart should preserve the component sum ($287.07) and expose rounding/source notes rather than silently changing a component.
+The six holdings are ANT $79.01, IONQ $79.29, ALGO $30.23, SOL $24.50, JKS $12.03 and FSLR $12.02. Cash is USDT/USDt or USDC by app. Robinhood's app total was reported as $38.65, while the rounded components total $38.66; the handoff attributes the one-cent difference to rounding. Preserve the component sum ($287.07) and expose the note rather than silently changing a component.
 
 This is a dated opening snapshot read from the apps on 30 December, not a live valuation.
 
@@ -33,7 +33,7 @@ Do not calculate position value from quantity × price where quantity or mark pr
 
 ## Proposed GraphQL SDL
 
-Money and quantities are serialized as decimal strings to avoid JavaScript floating-point loss. Nullable quantity is intentional: some venues do not expose share counts.
+Money and quantities are serialized as decimal strings to avoid JavaScript floating-point loss. Nullable value and quantity fields are intentional: a venue may not expose share counts, and an unmarked position must not be represented as zero.
 
 ```graphql
 scalar DateTime
@@ -55,9 +55,9 @@ type PortfolioSnapshot {
   id: ID!
   status: SnapshotStatus!
   currency: String!
-  totalValue: Decimal!
-  valuationAsOf: DateTime!
-  sourceReadAt: DateTime!
+  totalValue: Decimal
+  valuationAsOf: DateTime
+  sourceReadAt: DateTime
   generatedAt: DateTime!
   sourceEventCursor: String
   roundingNote: String
@@ -68,9 +68,9 @@ type PortfolioSnapshot {
 type VenueAllocation {
   venueId: ID!
   venueName: String!
-  totalValue: Decimal!
-  cashValue: Decimal!
-  holdingsValue: Decimal!
+  totalValue: Decimal
+  cashValue: Decimal
+  holdingsValue: Decimal
   positions: [PortfolioPosition!]!
 }
 
@@ -83,7 +83,7 @@ type PortfolioPosition {
   quantityStatus: String!
   marketPrice: Decimal
   marketPriceAsOf: DateTime
-  value: Decimal!
+  value: Decimal
   valueBasis: String!
   cashCurrency: String
 }
@@ -96,11 +96,11 @@ type Query {
 
 ## Chart mapping
 
-- Inner ring: `PortfolioSnapshot.positions`, one slice per holding/cash pocket, with `value`.
-- Outer ring: `PortfolioSnapshot.venues`, one slice per app, with `totalValue`.
+- Inner ring: `PortfolioSnapshot.positions`, one slice per holding/cash pocket, using `value`.
+- Outer ring: `PortfolioSnapshot.venues`, one slice per app, using `totalValue`.
 - Center label: `totalValue`.
 - Freshness label: `valuationAsOf` and `sourceReadAt`.
-- If status is `PARTIAL` or `STALE`, show that state and do not disguise missing marks as zero.
+- If a value is null, or status is `PARTIAL` or `STALE`, show the incomplete/stale state; never disguise a missing mark as zero.
 
 ## Next backend work
 
