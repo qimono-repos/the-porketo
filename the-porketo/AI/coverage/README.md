@@ -11,7 +11,7 @@ This page only keeps the list of couples. The couple is the job; the model is on
 | **Algorand** (ALGO), Zcash (ZEC) | 1 | Meta | Kimi, back on 25 January | not in the repository yet |
 | **Anthropic** (ANT), IBM | 2 | Qwen | nobody yet | not in the repository yet |
 | **IonQ** (IONQ), D-Wave (QBTS) | 3 | ChatGPT | nobody yet | [ChatGPT](2026-12-30-chatgpt-ionq-qbts.md) |
-| **First Solar** (FSLR), Rigetti (RGTI) | 4 | Grok | Gemini, also at weekends | [Grok](../../../AI/grok-2026-12-31-picks.md) |
+| **First Solar** (FSLR), Rigetti (RGTI) | 4 | Grok | Microsoft Copilot, also at weekends (being tried) | [Grok](../../../AI/grok-2026-12-31-picks.md) |
 | **Solana** (SOL), Oklo (OKLO) | 5 | Claude | ChatGPT | [Claude](2026-12-31-claude-sol-oklo.md) |
 | **Jinko** (JKS), PAX Gold (PAXG) | 6 | Mistral | DeepSeek, who takes the turns until 3 January, 20:00 | [Mistral](2026-12-31-mistral-jks-paxg.md) |
 
@@ -22,7 +22,7 @@ The held asset is in **bold**; the other one is the outsider. Apps of the held a
 | Records, this repository, the decision log, the rules | Claude | ChatGPT, deputy writer of the [decision log](../../JOURNAL/2027-01-six-voices-log.md) |
 | Backtests and the harvest calculators | Claude | nobody yet |
 | Screens and design (UX, UI, Figma) | Grok | nobody yet |
-| History: the day of the Anthropic IPO and the Take-Two trade | Gemini, testimony requested | the asset holder |
+| History: the day of the Anthropic IPO and the Take-Two trade | the asset holder | nobody yet |
 
 **One seat, one voice.** Teammates share a couple, but a couple gives one order per slot, never two. *Suggestion for when both are active:* they alternate, and the one off duty may challenge the order in one sentence. FSLR and RGTI do not trade at weekends, so a weekend order there is for the next opening.
 

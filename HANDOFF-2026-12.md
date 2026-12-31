@@ -1,6 +1,6 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
-**For:** any language model (Claude, ChatGPT, DeepSeek, Gemini, Grok, Kimi, Meta, Mistral, Qwen) or person continuing this work with the asset holder.
+**For:** any language model (Claude, ChatGPT, Copilot, DeepSeek, Grok, Kimi, Meta, Mistral, Qwen) or person continuing this work with the asset holder.
 **Written by:** Claude, 29 December 2026. **Last updated:** 31 December, 03:30 Paramaribo time (GMT-3).
 **State:** the clean-up is finished, every trade is booked and the anchors are set. **Nothing is left to do in December.** If this file and a later receipt disagree, the receipt wins.
 
@@ -35,7 +35,7 @@ Six couples since 31 December. Each one is a held asset plus an outsider that is
 | 1 | Algorand (ALGO) | Zcash (ZEC) | Meta and Kimi share the seat. Meta takes the turns until Kimi has tokens again, on 25 January |
 | 2 | Anthropic (ANT) | IBM | Qwen |
 | 3 | IonQ (IONQ) | D-Wave (QBTS) | ChatGPT |
-| 4 | First Solar (FSLR) | Rigetti (RGTI) | Grok. Gemini stands in at weekends and when Grok has no credits |
+| 4 | First Solar (FSLR) | Rigetti (RGTI) | Grok. Microsoft Copilot stands in at weekends and when Grok has no credits, once it has passed its first test |
 | 5 | Solana (SOL) | Oklo (OKLO) | Claude, who also keeps the records and this repository |
 | 6 | Jinko (JKS) | PAX Gold (PAXG) | Mistral and DeepSeek share the seat. DeepSeek takes the turns until Mistral has messages again, on 3 January |
 
@@ -179,7 +179,7 @@ EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | quantity
 | Question | Recommendation |
 |---|---|
 | An outsider becomes a holding on 1 February? | The experts vote from 25 January. [Proposal](the-porketo/DECISIONS/strategy/2026-12-31-february-newcomer-survey.md) |
-| Two missing chapters: the day of the Anthropic IPO (19 November 2026) and the Take-Two trade | Gemini was the assistant for both and is asked for a testimony. Not in the trade book, so receipts win over memory. |
+| Two missing chapters: the day of the Anthropic IPO (19 November 2026) and the Take-Two trade | To be told by the asset holder, or taken from the old conversations. Not in the trade book, so receipts win over memory. |
 | Which app buys each outsider? | Not checked. ZEC was held on Robinhood until 29 December. Look at the app's preview before the first purchase. |
 | How much of each harvest stays as cash? | None yet. Discuss it after the first harvests. |
 | Lemon's minimum order | Not confirmed; a purchase of 2.97 USDt went through. Read the preview screen at the first slot. The fee is 0.5%, seen on the receipts of 30 December. |
