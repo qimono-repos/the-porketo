@@ -1,7 +1,7 @@
 # Decision: 50% Partial Harvest Policy
 
 - **Date:** 2026-10-06
-- **Status:** Active standing rule
+- **Status:** Superseded from 1 January 2027 by [150% of the gain with a moving anchor](2026-12-31-harvest-150-moving-anchor.md). Kept as history.
 - **Scope:** Crypto harvests in the Trading book, with the policy intended to govern all future harvest calculations unless explicitly overridden by a later decision.
 
 ## Decision

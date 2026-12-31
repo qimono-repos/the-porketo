@@ -33,13 +33,15 @@
 
 (deftest harvest
   (are [worth h] (= h (p/harvest worth 80))
-    89 9/2, 86 3, "88.90" 13/3, "88.33" 4, "88.34" 25/6, "81.70" 5/6, 81 1/2
-    "80.50" 1/4, "80.33" 0, 80 0, 78 0)
-  (is (= 1/6 (p/harvest 241/3 80)) "the first harvest, at a gain of 1/3")
-  (is (every? (fn [cents] (let [half (/ (- (/ cents 100) 80) 2)]
-                            (<= 0 (- half (p/harvest (/ cents 100) 80)) 1/6)))
+    89 27/2, 86 9, "88.90" 40/3, "81.70" 5/2, 81 3/2, "80.40" 1/2, "80.10" 0, 80 0, 78 0)
+  (is (= 1/6 (p/harvest 721/9 80)) "the first harvest, at a gain of 1/9")
+  (are [worth a] (= a (p/new-anchor worth 80)) 89 151/2, "80.10" 80, 78 80)
+  (is (= 0 (p/harvest 151/2 151/2)) "the same price never harvests twice")
+  (is (= 150 (p/harvest 300 100)) "never more than half of the position")
+  (is (every? (fn [cents] (let [goal (* 3/2 (- (/ cents 100) 80))]
+                            (<= 0 (- goal (p/harvest (/ cents 100) 80)) 1/6)))
               (range 8000 9000))
-      "never more than half, and never more than 1/6 below it"))
+      "never more than 150% of the gain, and never more than 1/6 below it"))
 
 (defn -main [& _]
   (let [{:keys [fail error]} (run-tests 'pi-notation-test)]

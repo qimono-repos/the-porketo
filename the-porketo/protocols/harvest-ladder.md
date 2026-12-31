@@ -1,47 +1,47 @@
 # Harvest protocol
 
-**In force from 1 January 2027** (decided by Albert, 2026-12-30). It replaces the fixed steps of October 2026, kept at the end as history. The file keeps its old name so that links still work.
+**In force from 1 January 2027.** Decided by the asset holder on 31 December 2026. It replaces "half of the gain with a fixed anchor" (30 December) and the fixed steps of October, both kept at the end as history. The file keeps its old name so that links still work.
 
 ## The harvest formula
 
-**In words:** when a lot is worth more than you paid for it, take half of the gain. Keep the whole dollars, and round what is left down to an easy angle: π/6, π/4, π/3, π/2, 2π/3, 3π/4 or 5π/6. You never take more than half. When the lot is not worth more, take nothing.
+**In words:** when a position is worth more than its anchor, take **150% of the gain**, rounded down to an easy angle. **What is left is the new anchor.** Never take more than half of the position at once. When it is not worth more, take nothing.
 
 **In maths**, with F = {0, 1/6, 1/4, 1/3, 1/2, 2/3, 3/4, 5/6}:
 
 $$
-g = \frac{c - i}{2}, \qquad
-h = \begin{cases} \lfloor g \rfloor + \max\,\{ f \in F : f \le g - \lfloor g \rfloor \} & \text{if } c > i \\ 0 & \text{otherwise} \end{cases}
-\qquad \theta = h\,\pi
+g = \min\left(\frac{3(c - a)}{2}, \frac{c}{2}\right), \qquad
+h = \begin{cases} \lfloor g \rfloor + \max\,\{ f \in F : f \le g - \lfloor g \rfloor \} & \text{if } c > a \\ 0 & \text{otherwise} \end{cases}
+\qquad a' = c - h, \qquad \theta = h\,\pi
 $$
 
-- c = what the lot is worth now = quantity × current price
-- i = the initial investment, its anchor: what was really paid for it
-- g = half of the gain, h = the harvest in USD, θ = the angle we store
-- ⌊ ⌋ = keep the whole part, drop the rest
-
-The brackets matter: (c − i)/2, not c − i/2. And c is the value of the whole lot, not the price of one share or coin.
+- c = worth now = quantity × current price
+- a = the anchor, a′ = the new anchor
+- h = the harvest in USD, θ = the angle we store
+- in units of the asset, before rounding: 3(c − a) / (2 × price). The price **divides**.
 
 **In code** (Clojure):
 
 ```clojure
-(defn harvest [worth paid]
-  (let [half (/ (- worth paid) 2)]
-    (if (pos? half)
-      (let [whole (quot half 1)
-            rest  (- half whole)]
-        (+ whole (first (filter #(<= % rest) [5/6 3/4 2/3 1/2 1/3 1/4 1/6 0]))))
-      0)))
+(defn harvest [worth anchor]
+  (if (> worth anchor)
+    (let [goal  (min (* 3/2 (- worth anchor)) (/ worth 2))
+          whole (quot goal 1)
+          rest  (- goal whole)]
+      (+ whole (first (filter #(<= % rest) [5/6 3/4 2/3 1/2 1/3 1/4 1/6 0]))))
+    0))
 
-(harvest 89 80)  ; 9/2
+(harvest 89 80)          ; 27/2
+(- 89 (harvest 89 80))   ; 151/2, the new anchor
 ```
 
 The full tool is [`SCRIPTS/pi_notation.clj`](../SCRIPTS/pi_notation.clj): `bb pi_notation.clj harvest 89 80`.
 
 ## With a calculator
 
-(worth now − paid) ÷ 2. Keep the whole dollars, then look up the cents:
+1. (worth now − anchor) × 1.5. If that is more than half of what the position is worth, use half.
+2. Keep the whole dollars, then look up the cents:
 
-| Cents of the half | Angle | Fraction of a dollar | Type in the app |
+| Cents | Angle | Fraction of a dollar | Type in the app |
 |---|---|---|---|
 | 84 or more | 5π/6 | 5/6 | .83 |
 | 75 to 83 | 3π/4 | 3/4 | .75 |
@@ -52,38 +52,48 @@ The full tool is [`SCRIPTS/pi_notation.clj`](../SCRIPTS/pi_notation.clj): `bb pi
 | 17 to 24 | π/6 | 1/6 | .16 |
 | 16 or less | 0 | 0 | .00 |
 
-Drop half cents. By hand, 83.5 then counts as 83 and gives 3/4, where the exact tool gives 5/6. Both are safe.
+3. New anchor = worth now − the amount really sold.
 
-Thirds and sixths have no exact decimal, so **type the amount rounded down to the cent** and store the exact fraction beside the receipt. The [circle](pi-cheatsheet.md) shows the same angles.
+Drop parts of a cent. **Type the amount rounded down to the cent** and store the exact fraction beside the receipt. The [circle](pi-cheatsheet.md) shows the same angles.
 
-**In Excel**, with c in A1 and i in B1. Put the half in C1 and the harvest in D1 (it counts in twelfths, because every fraction in the table is a whole number of twelfths):
+**In Excel**, with worth now in A1 and the anchor in B1. C1 is the goal, D1 the harvest, E1 the new anchor:
 
 ```excel
-C1:  =MAX(ROUND((A1-B1)/2,9),0)
+C1:  =MAX(ROUND(MIN((A1-B1)*3/2,A1/2),9),0)
 D1:  =INT(C1)+LOOKUP(ROUND(12*MOD(C1,1),6),{0,2,3,4,6,8,9,10})/12
+E1:  =IF(D1>0,A1-D1,B1)
 ```
 
 ## Examples
 
-| Worth now (c) | Paid (i) | Half of the gain | Harvest | Stored | Type |
-|---|---|---|---|---|---|
-| 89 | 80 | 4.50 | 4 + 1/2 | `(4 + 1/2)π` | 4.50 |
-| 88.90 | 80 | 4.45 | 4 + 1/3 | `(4 + 1/3)π` | 4.33 |
-| 86 | 80 | 3.00 | 3 | `3π` | 3.00 |
-| 81.70 | 80 | 0.85 | 5/6 | `(5/6)π` | 0.83 |
-| 81 | 80 | 0.50 | 1/2 | `(1/2)π` | 0.50 |
-| 80.40 | 80 | 0.20 | 1/6 | `(1/6)π` | 0.16 |
-| 80.30 | 80 | 0.15 | wait | | |
-| 78 | 80 | none | wait | | |
+| Worth now | Anchor | 150% of the gain | Harvest | Stored | Type | New anchor |
+|---|---|---|---|---|---|---|
+| 89 | 80 | 13.50 | 13 + 1/2 | `(13 + 1/2)π` | 13.50 | 75.50 |
+| 88.90 | 80 | 13.35 | 13 + 1/3 | `(13 + 1/3)π` | 13.33 | 75.57 |
+| 86 | 80 | 9.00 | 9 | `9π` | 9.00 | 77.00 |
+| 81.70 | 80 | 2.55 | 2 + 1/2 | `(2 + 1/2)π` | 2.50 | 79.20 |
+| 80.40 | 80 | 0.60 | 1/2 | `(1/2)π` | 0.50 | 79.90 |
+| 80.10 | 80 | 0.15 | none | | | 80 |
+| 78 | 80 | none | none | | | 80 |
+
+With no harvest, an expert gives an order to invest instead ([daily protocol](six-voices-daily.md)).
 
 ## Rules
 
-1. The first harvest is possible when the gain reaches **1/3 of a dollar**: half of it is 1/6, which is π/6.
-2. **The app may need more.** Robinhood covers the network fee only from 0.50 USD, so wait there for a gain of 1 USD. Lemon may need about 1 USD, which is a gain of 2 USD (not confirmed). Harvests never borrow: that would take more than half of the gain.
-3. Check every lot against its own anchor. When several lots of one asset have a gain, add those gains together and use the formula once.
-4. One rule for all five assets, Anthropic included.
-5. Harvests settle in USDT. Fees must not turn a harvest into a net loss.
-6. **Investing does not change:** 1 unit is π/4, and a slot is 3 units.
+1. **The anchor moves only after a real harvest, and only to what is left.** Never subtract the harvest from the old anchor and never use average cost: both sell the whole position within weeks ([test](../BACKTESTS/harvest-150/README.md)).
+2. **The anchor is no longer what was paid.** It says when to harvest. What was paid never changes, and says whether the position is in profit. Scoreboard: money taken out + worth now − money put in.
+3. **The app may need more.** Robinhood needs 0.50 USD, a gain of about 0.34. Lemon may need about 1 USD, a gain of about 0.67 (not confirmed). Below that the anchor stays, so the gain can grow.
+4. Lots of one asset with a gain are harvested together: add the gains and use the formula once. Afterwards they share one anchor per unit, so they become **one lot**. A lot below its anchor stays separate.
+5. One rule for all assets, outsiders included once they are held.
+6. Harvests settle in USDT. Fees must not turn a harvest into a net loss.
+7. **Never sell at a loss** still holds: every harvest is at a higher price than the one before.
+8. Investing does not change: 1 unit is π/4, and a slot is 3 units.
+
+Why, and what it costs: [decision and case study](../DECISIONS/strategy/2026-12-31-harvest-150-moving-anchor.md).
+
+## History: half of the gain, fixed anchor (30 December 2026)
+
+Decided on 30 December to start on 1 January, and replaced on 31 December before its first slot. Harvest = (worth now − paid) / 2, rounded down to an easy angle, with an anchor that never moved. Example: 89 against 80 gave 4.50.
 
 ## History: the fixed steps of October to December 2026
 

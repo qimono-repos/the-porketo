@@ -63,7 +63,7 @@ The form also matches the complex exponential used in quantum computing, `e^(iθ
 | Dollars from angle | V = θ/π (cancel the symbol) |
 | Fee at rate f | n × f, with f as a fraction: 0.5% = 1/200 |
 | Left after the fee | n × (1 − f) |
-| Harvest | half of the gain, rounded down to an easy angle such as π/6, π/4 or π/3 ([words, maths and code](harvest-ladder.md#the-harvest-formula)) |
+| Harvest | 150% of the gain, rounded down to an easy angle such as π/6, π/4 or π/3 ([words, maths and code](harvest-ladder.md#the-harvest-formula)) |
 | Exponential form | z = e^(iVπ) = e^(inπ/4) |
 
 ## In front of the app, with a regular calculator

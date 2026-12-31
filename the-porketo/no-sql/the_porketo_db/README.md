@@ -35,6 +35,7 @@ columns. `trades` keeps those columns and merges the two books with `assetClass`
 |---|---|---|
 | Event ID | `_id` | string `EVT-0001`, `EVT-0002`, … (one sequence for everything) |
 | Executed At (Halifax/Paramaribo / UTC-3) | `executedAt` (UTC date) + `executedAtLocal` (text as on receipt) + `executedAtPrecision` | date / string / `second`·`minute`·`approx`·`day` |
+| — (new, from 1 Jan 2027) | `anchorAfterUsdc` | decimal, on every harvest: what is left, the new anchor ([rule](../../protocols/harvest-ladder.md)) |
 | — (new) | `assetClass` | `stock` · `crypto` · `cash` |
 | Asset | `asset` | string, ticker as held (TSLAB, MU, BTC, USDC) |
 | — (was "Proxy For" in Notes) | `underlying` | string or null (TSLAB → TSLA) |

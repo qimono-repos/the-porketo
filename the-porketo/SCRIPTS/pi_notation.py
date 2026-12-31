@@ -9,7 +9,7 @@ first. A GitHub Action compares the two on 1,400 harvests at every push.
 
     uv run pi_notation.py                    # demo: a Markdown report with formulas
     uv run pi_notation.py "(46 + 1/2)π"      # one expression
-    uv run pi_notation.py harvest 89 80      # worth 89, paid 80
+    uv run pi_notation.py harvest 89 80      # worth 89, anchor 80
     uv run test_pi_notation.py               # tests
 
 The stored text is plain Unicode. 1 USD = π, so the number in front of π is the
@@ -187,17 +187,24 @@ def record(v) -> dict:
 
 # ---- the harvest
 
-def harvest(c, i) -> Fraction:
-    """Half of the gain, rounded down to an easy angle. In USD.
+def harvest(c, a) -> Fraction:
+    """150% of the gain above the anchor, rounded down to an easy angle. In USD.
 
-    c: what the lot is worth now (quantity × price). i: its anchor, what was paid.
-    Keep the whole dollars, then the largest of 5/6 3/4 2/3 1/2 1/3 1/4 1/6 that fits.
+    c: worth now (quantity × price). a: the anchor, what was paid or what was left after the last harvest.
+    Never more than half of the position. Keep the whole dollars, then the largest of
+    5/6 3/4 2/3 1/2 1/3 1/4 1/6 that fits.
     """
-    half = (exact(c) - exact(i)) / 2
-    if half <= 0:
+    c, a = exact(c), exact(a)
+    if c <= a:
         return Fraction(0)
-    whole, rest = divmod(half, 1)
+    whole, rest = divmod(min((c - a) * 3 / 2, c / 2), 1)
     return whole + next(f for f in FRIENDLY if f <= rest)
+
+
+def new_anchor(c, a) -> Fraction:
+    """What is left after the harvest. Without a harvest the anchor stays."""
+    h = harvest(c, a)
+    return exact(c) - h if h else exact(a)
 
 
 def to_type(v) -> str:
@@ -219,7 +226,7 @@ def show(v) -> str:
 
 
 def report() -> str:
-    rows = [("One unit", UNIT), ("Harvest: worth 86, paid 80", harvest(86, 80)), ("One slot", 3 * UNIT),
+    rows = [("One unit", UNIT), ("Harvest: worth 86, anchor 80", harvest(86, 80)), ("One slot", 3 * UNIT),
             ("One day", 6 * UNIT), ("January, 62 slots", 186 * UNIT), ("Eighty dollars", 80 * Fraction(1)),
             ("Fee of 1/200 on one unit", UNIT / 200)]
     out = ["| What | Stored text | Formula | USD | Units |", "|---|---|---|---|---|"]
@@ -228,7 +235,7 @@ def report() -> str:
         assert usd(text) == v
         out.append(f"| {name} | `{text}` | ${angle(v, True)}$ | {number(v)} | {number(v / UNIT)} |")
     h = harvest(89, 80)
-    out += ["", f"Harvest: worth 89, paid 80, so $h = {angle(h, True)}$, stored as `{angle(h)}`."]
+    out += ["", f"Harvest: worth 89, anchor 80, so $h = {angle(h, True)}$, stored as `{angle(h)}`."]
     return "\n".join(out)
 
 

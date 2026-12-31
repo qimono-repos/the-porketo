@@ -8,7 +8,7 @@
 | Decision | Look at | Never use for this |
 |---|---|---|
 | BUY / INVEST (where to put a slot) | Market: swing high over last 2 months + news | The lot anchor |
-| SELL / HARVEST (what to take out) | The lot: material anchor vs live price | The swing high or news narrative |
+| SELL / HARVEST (what to take out) | The lot: its anchor vs live price | The swing high or news narrative |
 
 Buying asks "how far has the MARKET fallen and why?" Harvesting asks "is MY LOT above what I paid?"
 
@@ -16,7 +16,7 @@ Buying asks "how far has the MARKET fallen and why?" Harvesting asks "is MY LOT 
 
 `INSIGHTS/Claude-Code-Team-Meeting-Insights.md` (2026-10-14) says there is "no fixed harvest rule by design" and proposes information/confidence-driven or Fourier-based triggers. That is the **research direction**, not the operating rule.
 
-- **Operating rule (in force now):** the criteria in this file, including the 50% anchor-based harvest.
+- **Operating rule (in force now):** the criteria in this file, including the anchor-based harvest of section 2 (150% of the gain from 1 January 2027).
 - **Research direction:** information- or Fourier-driven triggers may replace the anchor rule **only after** passing an out-of-sample, fee-inclusive backtest recorded in the repo and approved by the operator.
 
 If any other file appears to contradict this one, this file wins until it is explicitly amended.
@@ -51,17 +51,18 @@ If any other file appears to contradict this one, this file wins until it is exp
 
 ## 2. SELL / HARVEST criteria
 
-**Reference:** each strategy lot's material anchor (amount actually materialised at buy). Lots are never blended.
+**Reference:** each lot's anchor. It starts as the amount paid and, from 1 January 2027, becomes what is left after each harvest. Lots harvested together become one lot; other lots are never blended.
 
 **Trigger:** lot value (units × live price) above anchor.
 
-**Size (50% rule):** H = (U × P − A) / (2P), rounded down to venue precision. From 1 January 2027 the amount is (U × P − A)/2 rounded down to an easy angle of π (sixths, quarters, thirds and halves of a dollar) ([harvest protocol](../../protocols/harvest-ladder.md)).
+**Size (150% rule, from 1 January 2027):** in USD, 3 × (U × P − A) / 2, rounded down to an easy angle of π; in units, 3 × (U × P − A) / (2P). At most half of the position. New anchor = U × P − harvest ([harvest protocol](../../protocols/harvest-ladder.md)). Until 31 December 2026 it was half of the gain with a fixed anchor.
 
 **Which lot:** highest active rung per market swing; lower rungs deferred.
 
 **Hard stops:**
 - A lot at or below its anchor is NOT harvested (buying more is allowed).
-- A harvest that leaves a lot below anchor blocks further harvest until it is back above.
+- A harvest never takes more than half of the position.
+- After a harvest the new anchor is what is left, so the same price never harvests twice.
 - Harvests settle into USDT.
 
 **Forced/crisis harvest:** smallest dollar gap below threshold; forced = 50% of anchor, crisis = 90%.

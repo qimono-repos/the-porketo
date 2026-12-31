@@ -31,7 +31,7 @@ A **couple** is two assets: one that is **held**, and one **outsider** that is n
 6. An outsider can only be invested in until some of it is held.
 7. Each app spends only its own cash, so the picks must also fit the app.
 
-*Invest* means buy. *Harvest* means sell part of a gain.
+*Invest* means buy. *Harvest* means sell when a position is worth more than its anchor: 150% of the gain, and what is left becomes the new anchor.
 
 ## The voice
 
@@ -76,11 +76,11 @@ At 11:30 US stocks have just opened, so stock trades wait until the 15 minutes a
 
 Stop at the first line that is possible:
 
-1. **Harvest the held asset**, if a lot is worth more than was paid for it and the [harvest formula](harvest-ladder.md) reaches the app's minimum.
+1. **Harvest the held asset**, if it is worth more than its anchor and the [harvest formula](harvest-ladder.md) reaches the app's minimum: 150% of the gain, at most half of the position.
 2. **Harvest the outsider**, if some is held and it passes the same test.
 3. **Invest in one of the two**, whichever scores better on the [buy criteria](../DECISIONS/strategy/2026-10-16-buy-and-harvest-decision-criteria.md): the fall from the 2-month high and the news.
 
-Never harvest at or below the price paid just to avoid holding. Invest instead. If one market is closed, choose the other asset. If both are closed, give the order for the next opening. If the app has no cash and nothing can be harvested, say so and name the order that comes first once cash is back.
+Never harvest at or below the anchor just to avoid holding. Invest instead. If one market is closed, choose the other asset. If both are closed, give the order for the next opening. If the app has no cash and nothing can be harvested, say so and name the order that comes first once cash is back.
 
 ## When a model leaves
 
@@ -99,7 +99,7 @@ If you cannot open them, say so and I will paste them. Never answer from memory 
 
 At every slot all six couples speak, then the asset holder picks.
 Give one final order, invest or harvest, in the voice format of the protocol, at most 100 output tokens.
-Hold or wait is not allowed. Never harvest at or below the price paid: invest instead.
+Hold or wait is not allowed. A harvest is 150% of the gain above the anchor, and what is left is the new anchor. Never harvest at or below the anchor: invest instead.
 Call me the asset holder, never by name. British English, short plain sentences.
 Take your first turn now.
 ```

@@ -28,7 +28,7 @@ https://raw.githubusercontent.com/qimono-repos/the-porketo/trunk/HANDOFF-2026-12
 https://raw.githubusercontent.com/qimono-repos/the-porketo/trunk/the-porketo/protocols/six-voices-daily.md
 https://raw.githubusercontent.com/qimono-repos/the-porketo/trunk/the-porketo/JOURNAL/2027-01-six-voices-log.md
 2. Look up the live price and latest news for both assets.
-3. Decide one final order, invest or harvest. No "if". Hold is not allowed. Never harvest at or below the price paid.
+3. Decide one final order, invest or harvest. No "if". Hold is not allowed. A harvest is 150% of the gain above the anchor, at most half of the position. Never harvest at or below the anchor.
 4. Send me the voice. Do not ask questions or wait for an answer.
 
 THE VOICE, at most 100 output tokens:

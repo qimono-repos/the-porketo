@@ -10,7 +10,7 @@
 
 ## Suggestions by Claude
 
-1. **Harvested cash pays first.** Cut a winner only if the pot is too small. With the [150% rule](2026-12-31-harvest-150-moving-anchor.md) the winners are already being cut all month, so a second cut would hit the same ones twice. A sixth is about 48 USD today. In the [January simulation](../../BACKTESTS/harvest-150/README.md) with flat prices, the pot reaches that in 57% of the months, against 28% with the rule now.
+1. **Harvested cash pays first.** Cut a winner only if the pot is too small. With the [150% rule](2026-12-31-harvest-150-moving-anchor.md) the winners are already being cut all month, so a second cut would hit the same ones twice. A sixth is about 48 USD today. In the [January simulation](../../BACKTESTS/harvest-150/README.md) with flat prices, the pot reaches that in 57% of the months, against 28% with the old rule.
 2. **A good performer is worth more than was paid for it.** Do not use the anchor here, because the anchor moves.
 3. **One vote per seat, and never for your own outsider.** Kimi and Meta share a seat, so they share a vote.
 4. **Fix the questions now, before anyone knows the winner:**

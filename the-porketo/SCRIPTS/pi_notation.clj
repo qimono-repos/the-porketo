@@ -8,7 +8,7 @@
   Terminal, from the SCRIPTS folder:
     bb pi_notation.clj                    demo, a Markdown report
     bb pi_notation.clj \"(46 + 1/2)π\"      one expression
-    bb pi_notation.clj harvest 89 80      worth 89, paid 80
+    bb pi_notation.clj harvest 89 80      worth 89, anchor 80
     bb test                               tests
 
   REPL: start `bb repl` (or `clojure`) in this folder, then
@@ -172,15 +172,22 @@
 ;; ---- the harvest
 
 (defn harvest
-  "Half of the gain, rounded down to an easy angle. In USD.
-  worth: quantity × price now. paid: the anchor of the lot.
-  Keep the whole dollars, then the largest of 5/6 3/4 2/3 1/2 1/3 1/4 1/6 that fits."
-  [worth paid]
-  (let [half (/ (- (exact worth) (exact paid)) 2)]
-    (if (pos? half)
-      (let [[whole rest] (parts half)]
+  "150% of the gain above the anchor, rounded down to an easy angle. In USD.
+  worth: quantity × price now. anchor: what was paid, or what was left after the last harvest.
+  Never more than half of the position. Keep the whole dollars, then the largest of
+  5/6 3/4 2/3 1/2 1/3 1/4 1/6 that fits."
+  [worth anchor]
+  (let [worth (exact worth), gain (- worth (exact anchor))]
+    (if (pos? gain)
+      (let [[whole rest] (parts (min (* 3/2 gain) (/ worth 2)))]
         (+ whole (first (filter #(<= % rest) friendly))))
       0)))
+
+(defn new-anchor
+  "What is left after the harvest. Without a harvest the anchor stays."
+  [worth anchor]
+  (let [h (harvest worth anchor)]
+    (if (pos? h) (- (exact worth) h) (exact anchor))))
 
 ;; ---- reports
 
@@ -194,8 +201,8 @@
             (concat ["| What | Stored text | Formula | USD | Units |" "|---|---|---|---|---|"]
                     (for [[what v] [["One unit" unit] ["One slot" 3/4] ["One day" 3/2] ["January, 62 slots" 93/2]
                                     ["Eighty dollars" 80] ["Fee of 1/200 on one unit" (/ unit 200)]
-                                    ["Harvest: worth 89, paid 80" (harvest 89 80)]
-                                    ["Harvest: worth 88.90, paid 80" (harvest "88.90" 80)]]]
+                                    ["Harvest: worth 89, anchor 80" (harvest 89 80)]
+                                    ["Harvest: worth 88.90, anchor 80" (harvest "88.90" 80)]]]
                       (str "| " what " | `" (angle v) "` | $" (latex v) "$ | " (number v) " | " (number (/ v unit)) " |")))))
 
 (defn table
@@ -211,7 +218,7 @@
     (= ["table"] args) (table)
     (= "harvest" (first args)) (if (= 3 (count args))
                                  (show (harvest (nth args 1) (nth args 2)))
-                                 (refuse "use: harvest WORTH PAID"))
+                                 (refuse "use: harvest WORTH ANCHOR"))
     :else (show (usd (str/join " " args)))))
 
 (defn -main [& args]
@@ -226,8 +233,9 @@
 
 (comment ; put the cursor on a line and evaluate it
   (+ 1/4 1/2)                  ; 3/4, one unit and two units are a slot
-  (harvest 89 80)              ; 9/2
-  (angle (harvest 89 80))      ; "(4 + 1/2)π"
+  (harvest 89 80)              ; 27/2
+  (new-anchor 89 80)           ; 151/2
+  (angle (harvest 89 80))      ; "(13 + 1/2)π"
   (record 9/2)                 ; {:usd {:num 9N, :den 2N}, :theta "(4 + 1/2)π"}
   (latex 9/2)
   (usd "(46 + 1/2)π")          ; 93/2

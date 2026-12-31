@@ -1,10 +1,18 @@
-# Proposal: harvest 150% of the gain, and move the anchor
+# Decision: harvest 150% of the gain, and move the anchor
 
-**Status: proposed, NOT in force.** Idea of the asset holder, 31 December 2026, worked out and tested by Claude. Until the asset holder approves this page, the rule stays [half of the gain, with a fixed anchor](../../protocols/harvest-ladder.md).
+**Status: approved by the asset holder on 31 December 2026, in force from slot 1, 1 January 2027.** Worked out and tested by Claude. How to apply it: [harvest protocol](../../protocols/harvest-ladder.md).
 
 ## Why
 
 The budget is very small, so harvests matter more than the size of a position. Half of the gain on a small lot is often too little to sell: in October, IBM was harvested five times for 1.65 USD in all.
+
+**Pay sooner.** On the way up nobody knows how the story ends. A gain that is not harvested can disappear, and then there was no harvest at all. The rule gives up some of the best case to make that less likely.
+
+## Case study: Anthropic
+
+![Never sold: 153. Half of the gain: 100 plus 45 in cash. 150% of the gain: 77 plus 63 in cash](../../BACKTESTS/harvest-150/anthropic-exercise.png)
+
+100 USD on the day of the IPO, one move a day. Anthropic was a special case, because it kept rising. There the rule cost 13 USD against never selling (140 instead of 153). If the last close had been 80 instead, never selling would have left 80, and this rule 103 ([the rollercoaster](../../BACKTESTS/harvest-150/README.md#what-if-it-had-been-a-rollercoaster)).
 
 ## The rule
 
@@ -27,7 +35,7 @@ The price **divides**. The first draft multiplied by 3P/2, which would have aske
 
 | New anchor | What happens |
 |---|---|
-| **What is left** (this proposal) | The same price never harvests twice |
+| **What is left** (this rule) | The same price never harvests twice |
 | Old anchor minus the harvest | Harvests again at the same price. In the Anthropic exercise, everything is sold in six trading days |
 | Average cost of what is left | The same mistake, slower: everything is sold in about three weeks |
 
@@ -47,11 +55,11 @@ Until now the anchor was also what was paid. With this rule it only says **when 
 
 ## Smaller gains become possible
 
-| App | Smallest order | Gain needed now | Gain needed with 150% |
+| App | Smallest order | Gain needed before | Gain needed now |
 |---|---|---|---|
 | Robinhood | 0.50 | 1.00 | 0.34 |
 | Lemon (not confirmed) | about 1 | 2.00 | 0.67 |
 
-## If it is approved
+## Where it applies
 
-The opening anchors of 1 January stay as they are. These pages change together, so that all six experts read the same rule: the harvest protocol, the buy and harvest criteria, the daily protocol and its prompts, the catch-up page, the January page, the handoff, the harvest calculator in `SCRIPTS/`, and the calendar notes.
+The opening anchors of 1 January stay as they are. These pages were changed together on 31 December, so that all six experts read the same rule: the harvest protocol, the buy and harvest criteria, the daily protocol and its prompts, the catch-up page, the January page, the handoff, the harvest calculator in `SCRIPTS/`, and the calendar notes.

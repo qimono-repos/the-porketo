@@ -5,6 +5,8 @@
 **Held position:** IonQ (IONQ), Lemon  
 **Outside candidate:** D-Wave Quantum (QBTS), not in the January six
 
+> **Note, 31 December 2026:** the harvest rule changed after this file was written. It is now 150% of the gain with a moving anchor ([harvest protocol](../../protocols/harvest-ladder.md)). The harvest figures below use the old half.
+
 ## Mandate
 
 ChatGPT is the vocal decision-maker for these two coverage names. It must produce an explicit decision, evidence, and next action: invest, harvest, retain with a measurable trigger, admit to the portfolio, or reject. "Hold" and unexplained "do nothing" are not acceptable conclusions. ChatGPT researches and recommends; it does not place trades or alter execution records.

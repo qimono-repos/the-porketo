@@ -15,7 +15,7 @@
 4. **Everything outside the six is sold, accepting the losses.** This breaks the October rule of selling only at the anchor, for this clean-up only. The rule stands for the six.
 5. **Stuck Binance positions** (value below the order minimum, such as OKLO) may be topped up above the minimum and then sold whole. DOT has a similar problem.
 6. **Each app holds its own players** (20:48). Robinhood: SOL. Binance: ALGO. Lemon: ANT, IONQ, FSLR and JKS. This replaces the earlier decision to close Robinhood.
-7. **Anthropic harvest rule:** anchor 80 USD (agreed by Albert, 20:19; in force since the cut on 30 December); harvest half of the value above it. Examples: 86 gives 3.00; 89 gives 4.50. At or below 80, no harvest.
+7. **Anthropic harvest rule:** anchor 80 USD (agreed by Albert, 20:19; in force since the cut on 30 December); the harvest follows decision 21: 86 gives 9.00; 89 gives 13.50. At or below the anchor, no harvest.
 8. **The split, approved 20:26, without Ronin since 20:44:** ANT 80, IONQ 80, ALGO 30, FSLR 15 (now 12, see 17) and, since the 20:48 layout, SOL about 29, now about 25 (see 11). Reserve about 74, now about 50 (see 17 and section 4). Schedule in section 5a.
 9. **Two slots a day,** 0.75 USD each (3 units since decision 13), at 11:30 and 23:30 Paramaribo ([calendar file](../../calendar/porketo-january-2027.ics)).
 10. **No special rule for Anthropic below 80** (Albert, 20:34). It is treated like the others: the slots may buy it lower, and harvesting waits until a lot is back above its anchor. There is no exit rule. The slots limit what can be added to 0.75 at a time.
@@ -32,11 +32,12 @@
     - The angle is stored in full (80 USD is 80π). Reducing it to one turn is data loss, done only when needed.
 14. **Slots can borrow units from each other** to reach an app's minimum order (Albert, 2026-12-30, 00:24). One running [balance](../../protocols/catch-up-process.md#borrowing-between-slots) keeps count, with a calculator and the calendar.
 15. **No decimals in our own notation** (same message): (46 + 1/2)π, never 46.5π, stored as plain Unicode text. Decimals stay at the edge, for what an app asks you to type and what a receipt prints.
-16. **Harvest half of the gain, rounded down to an easy angle of π** (Albert, 2026-12-30, 00:39 and 00:53). The steps of 0.30, 0.45 and so on are dropped. Keep the whole dollars, then use π/6, π/4, π/3, π/2, 2π/3, 3π/4 or 5π/6 for the rest: 89 against 80 gives 4 + 1/2, and 88.90 gives 4 + 1/3. The first harvest is possible at a gain of 1/3 USD, if the app accepts the size. Same rule for all the assets ([harvest protocol](../../protocols/harvest-ladder.md)).
+16. *(Replaced by decision 21 before it started.)* **Harvest half of the gain, rounded down to an easy angle of π** (Albert, 2026-12-30, 00:39 and 00:53). The steps of 0.30, 0.45 and so on are dropped. Keep the whole dollars, then use π/6, π/4, π/3, π/2, 2π/3, 3π/4 or 5π/6 for the rest: 89 against 80 gives 4 + 1/2, and 88.90 gives 4 + 1/3. The first harvest is possible at a gain of 1/3 USD, if the app accepts the size. Same rule for all the assets ([harvest protocol](../../protocols/harvest-ladder.md)).
 17. **A solar pair, 12 USD each** (Albert, 2026-12-30, 17:15): First Solar and Jinko start even, so that the two can be compared day by day. Following Jinko is also a reason to learn about politics in Asia. Solar is 24 in total instead of 15, and Lemon's reserve, planned at about 45, came to 34.63 after all the sales, then 25.63 after 9.00 was withdrawn from Lemon. Albert ruled out fossil fuels, so not Chevron or Duke. Claude had suggested 9 and 6, because Jinko is losing money and is down about 75% in a year.
 18. **Oklo is sold, and may come back in small pieces** (Albert, 2026-12-30, 17:30). Albert sells the whole position (about 6.35, cost about 12.19) to start January with more cash. From 1 January, if OKLO trades below 19 USD, a slot may buy it one unit (0.25 USD) at a time, as a new lot with its own anchor. The app showed 19.07 when Albert decided. US markets are closed on 1 January, so the first normal session is Monday 4 January. *Claude's suggestion, not confirmed by Albert:* at most 3 USD of OKLO during January.
 19. **Anchors for IonQ and First Solar** (Albert, 2026-12-30, 17:44): IonQ keeps two lots, 4.23 and 75.33; First Solar is one lot at 12.94. All the anchors for 1 January are in section 4a.
 20. **One expert per couple** (2026-12-31): each model covers one held asset and one outsider, and every turn ends in one order, invest or harvest. At every slot all six couples speak, then the asset holder picks, within 0.75 USD a slot or 1.50 a day. Outsiders on the [couples list](../../AI/coverage/README.md) may be bought, as an exception to decision 1. Rules: [daily protocol](../../protocols/six-voices-daily.md).
+21. **Harvest 150% of the gain, and move the anchor** (31 December, 03:08). What is left after a harvest is the new anchor. Never more than half of a position at once. The opening anchors in section 4a stay. [Decision and case study](2026-12-31-harvest-150-moving-anchor.md).
 
 ## 2. Leans from the first call
 
@@ -175,7 +176,7 @@ What applies, unchanged:
 - **Every slot:** harvest first, then invest ([catch-up process](../../protocols/catch-up-process.md)). Missed slots carry forward.
 - **Teams A, B, C** weigh 3, 2 and 1 units (0.75, 0.50 and 0.25 USD), by conviction and survival risk ([tiers](three-units-per-slot-fibonacci-tiers.md)).
 - **What to buy:** the scoring in [buy and harvest criteria](2026-10-16-buy-and-harvest-decision-criteria.md), limited to the six assets.
-- **How much to harvest:** half of the gain rounded down to an easy angle, never more than half ([harvest protocol](../../protocols/harvest-ladder.md), decision 16).
+- **How much to harvest:** 150% of the gain rounded down to an easy angle, at most half of the position; what is left is the new anchor ([harvest protocol](../../protocols/harvest-ladder.md), decision 21).
 - **Recording:** ["Everything is a number"](../architecture/2026-10-04-everything-is-a-number-and-formulas-over-truncated-literals.md), 4 October. Store how a fee is derived, not the rounded 0.00.
 
 **Pace, decided by Albert, 20:25, in the unit of 2026 (0.75):** 1 unit a slot, 2 slots a day, at 11:30 and 23:30 Paramaribo (the second is 11:30 in Seoul, to watch the KOSPI).

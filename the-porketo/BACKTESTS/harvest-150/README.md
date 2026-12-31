@@ -2,7 +2,7 @@
 
 **31 December 2026.** The asset holder asked: what if we take 150% of the gain instead of half, and update the anchor after every harvest? Built by Claude.
 
-**This is a test, not a rule.** The rule in force is still [half of the gain, fixed anchor](../../protocols/harvest-ladder.md). The proposal that came out of this test: [harvest 150% with a moving anchor](../../DECISIONS/strategy/2026-12-31-harvest-150-moving-anchor.md).
+**Outcome:** the asset holder approved the proposal on 31 December ([decision](../../DECISIONS/strategy/2026-12-31-harvest-150-moving-anchor.md), [rule](../../protocols/harvest-ladder.md)). This page keeps the words of the test: "rule now" is the old rule, half of the gain with a fixed anchor.
 
 ## Short answer
 
@@ -30,6 +30,19 @@
 - **Today's real position** is about 0.52 share, after the cut of 30 December. That is already close to where the proposal would have ended.
 - The proposal would end ahead of the rule now only if the price fell below about 120.
 - At the opening price instead of the close, the proposal gives 140.02. The time of day hardly matters.
+
+### What if it had been a rollercoaster?
+
+Anthropic kept rising, and we know that only now. On the day of the IPO nobody could know. Take the same path, with the same harvests, but let the last close be 80 instead of 153.37:
+
+| Last close | Never sold | Half of the gain | 150% of the gain |
+|---|---|---|---|
+| 153.37 (what happened) | 153.37 | 145.34 | 140.31 |
+| 80 (invented) | 80.00 | 97.31 | 103.25 |
+
+- With 150%, Anthropic could fall to about 74 before the 100 invested was at risk. With half, to about 84. Without harvests, to 100.
+- So the 13 USD given up against never selling is the price of that protection.
+- It protects only gains that were there to harvest. A price that falls from the first day gives no harvest under any rule.
 
 ## 2. A year of prices
 

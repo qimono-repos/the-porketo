@@ -1,7 +1,7 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
 **For:** any language model (Claude, ChatGPT, DeepSeek, Grok, Kimi, Meta, Mistral, Qwen) or person continuing this work with the asset holder.
-**Written by:** Claude, 29 December 2026. **Last updated:** 31 December, 03:10 Paramaribo time (GMT-3).
+**Written by:** Claude, 29 December 2026. **Last updated:** 31 December, 03:30 Paramaribo time (GMT-3).
 **State:** the clean-up is finished, every trade is booked and the anchors are set. **Nothing is left to do in December.** If this file and a later receipt disagree, the receipt wins.
 
 **Next step: slot 1, Friday 1 January 2027, 11:30 Paramaribo time.** Only crypto trades that day. US stock markets reopen on Monday 4 January.
@@ -47,7 +47,7 @@ Six couples since 31 December. Each one is a held asset plus an outsider that is
 
 - **October and November:** a wider group of crypto and tokenised stocks, traded in 0.75 USD units, up to 6 slots a day, recorded in a Google Sheet.
 - **29 and 30 December:** a clean-up from 22 assets to six (section 3). ZEC was one of the assets sold.
-- **From 1 January:** two slots a day, a unit of 0.25 USD, a new harvest formula, the trade book in MongoDB, and the six couples above.
+- **From 1 January:** two slots a day, a unit of 0.25 USD, a new harvest formula (150% of the gain, and the anchor moves), the trade book in MongoDB, and the six couples above.
 
 **If you remember this project from before:** your memory may be older than these decisions. Where the two differ, this file wins. The usual differences are the assets (now six), the pace (now 2 slots a day of 0.75 USD), the unit (now 0.25 USD, it was 0.75) and the trade book (now MongoDB, not the Google Sheet).
 
@@ -118,7 +118,7 @@ The steps in detail, and the opening position of 29 December, are in the [Januar
 ## 4. What to do next
 
 1. **On 1 January, before the first slot,** ask the asset holder for one screenshot from each app and confirm the opening numbers. The asset holder said cleaner cash numbers may come that day.
-2. **At 11:30, check Algorand for the first harvest.** Its older lot is 194.84922631 ALGO with an anchor of 20.69. It breaks even at about 0.1062 USD. At about 0.1165 the gain is 2 USD, so the harvest is 1 USD. The newer lot (62.26658017 ALGO, anchor 7.30) breaks even at about 0.1172. On 30 December, 17:34, the price was 0.1175.
+2. **At 11:30, check Algorand for the first harvest.** Two lots: 194.84922631 ALGO with an anchor of 20.69 (breaks even at about 0.1062 USD) and 62.26658017 ALGO with an anchor of 7.30 (about 0.1172). Example at 0.1175: the gains are 2.20 and 0.02, together 2.22; 150% is 3.33, so harvest 3.25. What is left, 26.96, becomes one lot with that anchor. Use the live price on the day.
 3. **Then hear the six voices and pick,** up to 3 units (0.75 USD), following section 5. Only crypto trades that day, so the possible investments are ALGO, SOL and ZEC.
 4. **From Monday 4 January,** the four stocks can be harvested and bought too.
 
@@ -133,7 +133,7 @@ Two slots a day, 1 to 31 January, 62 in all. Each slot is 3 units (0.75 USD); th
 
 At each slot:
 
-1. **Harvest first.** Compare each lot with its anchor, which is the amount really paid for it. **Take half of the gain, rounded down to an easy angle of π:** keep the whole dollars, then use 1/6, 1/4, 1/3, 1/2, 2/3, 3/4 or 5/6 for the rest. Value now is quantity × price. Examples: 89 against 80 gives 4 + 1/2 (type 4.50); 88.90 gives 4 + 1/3 (type 4.33). No gain, no harvest. The app may need a minimum: 0.50 on Robinhood, perhaps 1 USD on Lemon (not confirmed). [Full rule and calculator table](the-porketo/protocols/harvest-ladder.md). The steps of 0.30, 0.45 and so on are no longer used.
+1. **Harvest first.** Compare each lot with its anchor. **Take 150% of the gain, rounded down to an easy angle of π:** keep the whole dollars, then use 1/6, 1/4, 1/3, 1/2, 2/3, 3/4 or 5/6 for the rest. Worth now is quantity × price. **What is left becomes the new anchor.** Never take more than half of a position at once. Example: worth 89, anchor 80: harvest 13.50, new anchor 75.50. No gain, no harvest. The app may need a minimum: 0.50 on Robinhood (a gain of about 0.34), perhaps 1 USD on Lemon (a gain of about 0.67, not confirmed). [Full rule and calculator table](the-porketo/protocols/harvest-ladder.md). "Half of the gain" is no longer used.
 2. **Then the asset holder picks from the six voices** and invests up to 3 units (0.75 USD) from the reserve, only in the six assets and the named outsiders.
    - Score: dip from the 2-month high 40%, upside 20%, news 25%, volatility 10%, momentum 5%.
    - Team A (strong conviction and low risk of disappearing) takes 3 units, Team B takes 2, Team C takes 1. So a slot is one A, or one B and one C, or three Cs. ALGO is capped lower, because a protocol can be hacked.
@@ -152,9 +152,9 @@ At each slot:
 | Algorand | 20.69 and 7.30 | two lots, harvested separately |
 | Solana | 8.91, 8.21 and 7.64 | three lots: 0.14996892, 0.13778632 and 0.12829162 SOL |
 
-**Do not mix the two yardsticks.** To buy, look at the market's 2-month high and the news. To harvest, look at the lot's own anchor.
+**Do not mix the two yardsticks.** To buy, look at the market's 2-month high and the news. To harvest, look at the lot's own anchor. To know whether a position is in profit, look at what was paid.
 
-**Anthropic:** the anchor is 80 since the cut of 30 December. It follows the same harvest rule as the others: 86 gives 3.00 and 89 gives 4.50.
+**Anthropic:** the anchor is 80 since the cut of 30 December. It follows the same harvest rule as the others: 86 gives 9.00 (new anchor 77) and 89 gives 13.50 (new anchor 75.50).
 
 **If Anthropic falls below 80,** nothing special happens. The asset holder decided on 29 December to treat it like the others: the slots may buy it lower, and harvesting waits until it is back above its anchor. There is no exit rule.
 
@@ -178,7 +178,6 @@ EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | quantity
 
 | Question | Recommendation |
 |---|---|
-| Harvest 150% of the gain and move the anchor? | **Proposed on 31 December, not in force.** Until the asset holder approves it, harvest half of the gain and keep the anchor. [Proposal](the-porketo/DECISIONS/strategy/2026-12-31-harvest-150-moving-anchor.md), [test](the-porketo/BACKTESTS/harvest-150/README.md) |
 | An outsider becomes a holding on 1 February? | The experts vote from 25 January. [Proposal](the-porketo/DECISIONS/strategy/2026-12-31-february-newcomer-survey.md) |
 | Who writes the decision log when Claude has no tokens? | Name a deputy. Suggestion: ChatGPT, whose own coverage file is already in this repository. |
 | Which app buys each outsider? | Not checked. ZEC was held on Robinhood until 29 December. Look at the app's preview before the first purchase. |
@@ -200,7 +199,7 @@ EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | quantity
 | Teams A, B and C | [three-units-per-slot-fibonacci-tiers.md](the-porketo/DECISIONS/strategy/three-units-per-slot-fibonacci-tiers.md) (3 units per slot, now of 0.25 USD each) |
 | Money unit: 1 unit = 0.25 USD = π/4 | [pi-radian-monetary-unit.md](the-porketo/protocols/pi-radian-monetary-unit.md) with [examples](the-porketo/protocols/pi-radian-monetary-unit-examples.md) and a [cheat sheet](the-porketo/protocols/pi-cheatsheet.md) |
 | January simulation: how often the month ends in profit | [BACKTESTS/january-2027](the-porketo/BACKTESTS/january-2027/README.md) |
-| Harvest rule | [harvest-ladder.md](the-porketo/protocols/harvest-ladder.md) |
+| Harvest rule: 150%, moving anchor ([why](the-porketo/DECISIONS/strategy/2026-12-31-harvest-150-moving-anchor.md)) | [harvest-ladder.md](the-porketo/protocols/harvest-ladder.md) |
 | Catching up on missed slots | [catch-up-process.md](the-porketo/protocols/catch-up-process.md) |
 | "Everything is a number" | [2026-10-04-everything-is-a-number…](the-porketo/DECISIONS/architecture/2026-10-04-everything-is-a-number-and-formulas-over-truncated-literals.md) |
 | Gaming assets followed but not held (Ronin, Take-Two, Gala) | [gaming-bench.md](the-porketo/WATCHLISTS/gaming-bench.md) |
