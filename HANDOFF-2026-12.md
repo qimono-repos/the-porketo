@@ -1,7 +1,7 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
 **For:** any language model (ChatGPT, Mistral, Gemini, Grok, Claude) or person continuing this work with Albert.
-**Written by:** Claude, 29 December 2026. **Last updated:** 30 December, 21:15 Paramaribo time (GMT-3).
+**Written by:** Claude, 29 December 2026. **Last updated:** 31 December, 01:20 Paramaribo time (GMT-3).
 **State:** the clean-up is finished, every trade is booked and the anchors are set. **Nothing is left to do in December.** If this file and a later receipt disagree, the receipt wins.
 
 **Next step: slot 1, Friday 1 January 2027, 11:30 Paramaribo time.** Only crypto trades that day. US stock markets reopen on Monday 4 January.
@@ -34,6 +34,8 @@ Never guess a missing number. Use British English and short, plain sentences, be
 | ChatGPT | Decisions, in short conversations. Knows the project already. | Sections 2, 4 and 5 only. Open the rest when a question needs it. |
 | Grok | Decisions, from 1 January 2027. Knows the project already. | This whole file, then ask Albert what has changed since 30 December |
 | Mistral | Second opinion. New to the team. | This whole file, then the buy and harvest criteria and the harvest rule (section 8) |
+
+**New on 31 December: couples.** Each model is the expert for one held asset and one outsider, and every turn ends in one order: invest or harvest. Hold is not allowed. **Read the [couples protocol](the-porketo/AI/coverage/README.md) before your first turn.** Named outsiders may be bought, as an exception to "only the six assets" below. The rota there still waits for Albert's yes; until then section 5 applies. Jinko is the one holding still without an expert.
 
 **If you remember this project from before:** your memory may be older than these decisions. Where the two differ, this file wins. The usual differences are the assets (now six), the pace (now 2 slots a day of 0.75 USD), the unit (now 0.25 USD, it was 0.75) and the trade book (now MongoDB, not the Google Sheet).
 

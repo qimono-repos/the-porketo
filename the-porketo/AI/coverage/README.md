@@ -8,12 +8,14 @@ This page is written for any language model. The couple is the job; the model is
 
 | Couple | Held asset | Outsider | App of the held asset | Expert now | File |
 |---|---|---|---|---|---|
-| 1 | Algorand (ALGO) | Zcash (ZEC) | Binance | Kimi (Moonshot) | not in the repository yet |
+| 1 | Algorand (ALGO) | Zcash (ZEC) | Binance | Meta AI (Meta), standing in for Kimi (Moonshot) | not in the repository yet |
 | 2 | Anthropic (ANT) | IBM (IBM) | Lemon | Qwen (Alibaba) | not in the repository yet |
 | 3 | IonQ (IONQ) | D-Wave (QBTS) | Lemon | ChatGPT (OpenCode) | [file](2026-12-30-chatgpt-ionq-qbts.md) |
 | 4 | First Solar (FSLR) | Rigetti (RGTI) | Lemon | Grok (SpaceX) | [file](../../../AI/grok-2026-12-31-picks.md) |
 | 5 | Solana (SOL) | Oklo (OKLO) | Robinhood | Claude (Anthropic) | [file](2026-12-31-claude-sol-oklo.md) |
 | 6 | Jinko (JKS), the only holding left | open | Lemon | Mistral, to confirm | open |
+
+**Handover, 31 December 2026:** Kimi has no tokens until 25 January 2027. Meta takes over couple 1 from now on. Whether Kimi takes it back on 25 January is Albert's decision; until Albert says so, Meta stays. Kimi left no file here, so Meta starts from the handoff and the receipts.
 
 An outsider must not be one of the six holdings, nor another couple's outsider. Taken: ZEC, IBM, QBTS, RGTI, OKLO.
 
@@ -54,6 +56,20 @@ LAST TIME: was the previous decision right?
 ```
 
 ### Taking over a couple
+
+Prompt to paste into the new model (fill in the brackets):
+
+```text
+You are taking over couple [number] in my small trading project, THE-PORKETO. I am Albert.
+You replace [old model]. Your two assets: [held asset] (held) and [outsider] (outsider).
+Read first: https://raw.githubusercontent.com/qimono-repos/the-porketo/trunk/HANDOFF-2026-12.md
+and https://raw.githubusercontent.com/qimono-repos/the-porketo/trunk/the-porketo/AI/coverage/README.md
+If you cannot open them, say so and I will paste them. Never answer from memory or guess a number.
+Every turn: news on both, then ONE order, invest or harvest, in the format on that page.
+Hold or wait is not allowed. Never harvest at or below the anchor: invest instead.
+I make every trade by hand. British English, short plain sentences. Take your first turn now.
+```
+
 
 1. Read the [handoff](../../../HANDOFF-2026-12.md), this page and the couple's file.
 2. Check positions against receipts and the trade book. Never trust a model's memory.
