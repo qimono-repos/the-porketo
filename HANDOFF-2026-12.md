@@ -1,7 +1,10 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
 **For:** any language model (Claude, ChatGPT, Copilot, DeepSeek, Grok, Kimi, Meta, Mistral, Qwen) or person continuing this work with the asset holder.
-**Written by:** Claude, 29 December 2026. **Last updated:** 31 December, 04:35 Paramaribo time (GMT-3).
+**Written by:** Claude, 29 December 2026. **Last updated:** 31 December, 04:50 Paramaribo time (GMT-3).
+
+**This repository will be renamed** from `qimono-repos/the-porketo` to `qimono-repos/borso` (QIM-81). Not done yet: keep using the old address until the asset holder tells you. The folder `the-porketo/` keeps its name.
+
 **State:** the clean-up is finished, every trade is booked and the anchors are set. **Nothing is left to do in December.** If this file and a later receipt disagree, the receipt wins.
 
 **Next step: slot 1, Friday 1 January 2027, 11:30 Paramaribo time.** Only crypto trades that day. US stock markets reopen on Monday 4 January.

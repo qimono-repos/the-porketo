@@ -2,6 +2,8 @@
 
 **Status: idea of the asset holder, 31 December 2026. Details still open.** Suggestions by Claude are marked.
 
+**Tracked in Linear as QIM-80.** The decision is expected on Monday 25 January 2027. The voting dates below are older and still have to be moved forward.
+
 ## The idea
 
 - From **Monday 25 January**, the experts vote on which outsider becomes a holding on **Monday 1 February**.
