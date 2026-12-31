@@ -39,7 +39,7 @@ Go down this list and stop at the first line that is possible:
 
 Never harvest at or below the anchor just to avoid holding. In that case, invest.
 
-If the market is closed, give the order for the next opening, with its price limit. If the app has no cash left and nothing can be harvested, name that blocker and give the order that would come first once cash is back.
+If the market of one asset is closed, order the other one. If both are closed, give the order for the next opening. If the app has no cash left and nothing can be harvested, name that blocker and give the order that would come first once cash is back.
 
 ### What a turn looks like
 
@@ -98,6 +98,8 @@ Because: one reason, with price, source and time
 Against: the strongest reason not to
 Conviction: 1 to 5
 ```
+
+**One order, no "if" (Albert, 31 December 2026).** Look up the live price first, decide, then say only the result: "Invest 0.50 USDC in Solana" or "Harvest 0.50 dollars of Solana". Never both. Triggers stay in the couple's file. Always give the amount in dollars: "0.50 SOL" would be about 30 dollars.
 
 Conviction 5 on every turn says nothing. Use the full scale. The longer format in section 3 is for the written record.
 
