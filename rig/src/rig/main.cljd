@@ -1,0 +1,13 @@
+(ns rig.main
+  (:require ["package:flutter/material.dart" :as m]
+            [cljd.flutter :as f]))
+
+(defn main []
+  (f/run
+    (m/MaterialApp
+      .title "Rig"
+      .home
+      (m/Scaffold
+        .body
+        (m/Center
+          .child (m/Text "Say hello to Qimono"))))))
