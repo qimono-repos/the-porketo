@@ -47,5 +47,5 @@ LAST TIME: was the previous decision right?
 
 - Claude is made by Anthropic, so Claude does not cover couple 2.
 - The file for couple 3 ends in "retain" for IONQ and "reject" for QBTS. Its next turn must be an order.
-- All five outsiders so far were sold in the December clean-up. Buying one back opens a new lot; the old loss is not undone.
+- ZEC, IBM, QBTS, RGTI and OKLO were sold in the December clean-up; PAXG was not part of it. Buying one back opens a new lot; the old loss is not undone.
 - A small order can fall under an app's minimum (0.50 USD on Robinhood, perhaps 1 USD on Lemon). Then borrow units from the next slot.
