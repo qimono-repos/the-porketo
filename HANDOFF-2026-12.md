@@ -1,7 +1,7 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
-**For:** any language model (ChatGPT, Mistral, Gemini, Grok, Claude) or person continuing this work with the asset holder.
-**Written by:** Claude, 29 December 2026. **Last updated:** 31 December, 01:20 Paramaribo time (GMT-3).
+**For:** any language model (Claude, ChatGPT, Grok, Kimi, Meta, Mistral, Qwen) or person continuing this work with the asset holder.
+**Written by:** Claude, 29 December 2026. **Last updated:** 31 December, 01:35 Paramaribo time (GMT-3).
 **State:** the clean-up is finished, every trade is booked and the anchors are set. **Nothing is left to do in December.** If this file and a later receipt disagree, the receipt wins.
 
 **Next step: slot 1, Friday 1 January 2027, 11:30 Paramaribo time.** Only crypto trades that day. US stock markets reopen on Monday 4 January.
@@ -28,14 +28,26 @@ Never guess a missing number. Use British English and short, plain sentences, be
 
 ## The team
 
-| Model | Part in January | Where to start |
-|---|---|---|
-| Claude | Decisions, records and this repository | This file, then the January decision page |
-| ChatGPT | Decisions, in short conversations. Knows the project already. | Sections 2, 4 and 5 only. Open the rest when a question needs it. |
-| Grok | Decisions, from 1 January 2027. Knows the project already. | This whole file, then ask the asset holder what has changed since 30 December |
-| Mistral | Second opinion. New to the team. | This whole file, then the buy and harvest criteria and the harvest rule (section 8) |
+Six couples since 31 December. Each one is a held asset plus an outsider that is not held yet.
 
-**New on 31 December: couples.** Each model is the expert for one held asset and one outsider, and every turn ends in one order: invest or harvest. Hold is not allowed. **Read the [daily protocol](the-porketo/protocols/six-voices-daily.md) before your first turn.** The [couples list](the-porketo/AI/coverage/README.md) says who covers what. Named outsiders may be bought, as an exception to "only the six assets" below. At every slot all six couples speak, then the asset holder picks one move or several within the limit of 0.75 USD a slot, or 1.50 a day. Jinko is the one holding still without an expert.
+| Couple | Held | Outsider | Expert |
+|---|---|---|---|
+| 1 | Algorand (ALGO) | Zcash (ZEC) | Meta and Kimi share the seat. Meta takes the turns until Kimi has tokens again, on 25 January |
+| 2 | Anthropic (ANT) | IBM | Qwen |
+| 3 | IonQ (IONQ) | D-Wave (QBTS) | ChatGPT |
+| 4 | First Solar (FSLR) | Rigetti (RGTI) | Grok |
+| 5 | Solana (SOL) | Oklo (OKLO) | Claude, who also keeps the records and this repository |
+| 6 | Jinko (JKS) | not chosen yet | Mistral, to confirm |
+
+**The rule: at every slot all six couples speak, then the asset holder picks.** Each expert gives one final order, invest or harvest, in at most 100 output tokens. Hold is not allowed for an expert. The picks stay within 0.75 USD of investment a slot, or 1.50 a day. **Read the [daily protocol](the-porketo/protocols/six-voices-daily.md) before your first turn.** The [couples list](the-porketo/AI/coverage/README.md) has the details.
+
+**Where to start:** this whole file, then the daily protocol, then the buy and harvest criteria and the harvest rule (section 8).
+
+**Been away for months?** Treat everything you remember as out of date. What changed:
+
+- **October and November:** a wider group of crypto and tokenised stocks, traded in 0.75 USD units, up to 6 slots a day, recorded in a Google Sheet.
+- **29 and 30 December:** a clean-up from 22 assets to six (section 3). ZEC was one of the assets sold.
+- **From 1 January:** two slots a day, a unit of 0.25 USD, a new harvest formula, the trade book in MongoDB, and the six couples above.
 
 **If you remember this project from before:** your memory may be older than these decisions. Where the two differ, this file wins. The usual differences are the assets (now six), the pace (now 2 slots a day of 0.75 USD), the unit (now 0.25 USD, it was 0.75) and the trade book (now MongoDB, not the Google Sheet).
 
@@ -107,7 +119,7 @@ The steps in detail, and the opening position of 29 December, are in the [Januar
 
 1. **On 1 January, before the first slot,** ask the asset holder for one screenshot from each app and confirm the opening numbers. The asset holder said cleaner cash numbers may come that day.
 2. **At 11:30, check Algorand for the first harvest.** Its older lot is 194.84922631 ALGO with an anchor of 20.69. It breaks even at about 0.1062 USD. At about 0.1165 the gain is 2 USD, so the harvest is 1 USD. The newer lot (62.26658017 ALGO, anchor 7.30) breaks even at about 0.1172. On 30 December, 17:34, the price was 0.1175.
-3. **Then invest 3 units (0.75 USD),** following section 5.
+3. **Then hear the six voices and pick,** up to 3 units (0.75 USD), following section 5. Only crypto trades that day, so the possible investments are ALGO, SOL and ZEC.
 4. **From Monday 4 January,** the four stocks can be harvested and bought too.
 
 ## 5. The daily routine in January
@@ -122,11 +134,11 @@ Two slots a day, 1 to 31 January, 62 in all. Each slot is 3 units (0.75 USD); th
 At each slot:
 
 1. **Harvest first.** Compare each lot with its anchor, which is the amount really paid for it. **Take half of the gain, rounded down to an easy angle of π:** keep the whole dollars, then use 1/6, 1/4, 1/3, 1/2, 2/3, 3/4 or 5/6 for the rest. Value now is quantity × price. Examples: 89 against 80 gives 4 + 1/2 (type 4.50); 88.90 gives 4 + 1/3 (type 4.33). No gain, no harvest. The app may need a minimum: 0.50 on Robinhood, perhaps 1 USD on Lemon (not confirmed). [Full rule and calculator table](the-porketo/protocols/harvest-ladder.md). The steps of 0.30, 0.45 and so on are no longer used.
-2. **Then invest 3 units (0.75 USD)** from the reserve, only in the six assets.
+2. **Then the asset holder picks from the six voices** and invests up to 3 units (0.75 USD) from the reserve, only in the six assets and the named outsiders.
    - Score: dip from the 2-month high 40%, upside 20%, news 25%, volatility 10%, momentum 5%.
    - Team A (strong conviction and low risk of disappearing) takes 3 units, Team B takes 2, Team C takes 1. So a slot is one A, or one B and one C, or three Cs. ALGO is capped lower, because a protocol can be hacked.
 3. **Missed slots carry forward, and slots can borrow from each other** to reach an app's minimum order. Keep one number: balance = 3 × slots due − units invested. Below 0 means borrowed. [Table and example](the-porketo/protocols/catch-up-process.md#the-one-number-to-keep).
-4. **Each reserve stays in its app.** Binance's 10.20 buys only ALGO, through Convert. Lemon's 25.63 buys ANT, IONQ, FSLR and JKS; Lemon may need about 1 USD an order, 4 units (not confirmed), so borrow or save units there. Robinhood's 14 buys only SOL, at least 2 units (0.50) at a time.
+4. **Each reserve stays in its app.** Binance's 10.20 buys only ALGO, through Convert. Lemon's 25.63 buys ANT, IONQ, FSLR and JKS; Lemon may need about 1 USD an order, 4 units (not confirmed), so borrow or save units there. Robinhood's 14 buys only SOL, at least 2 units (0.50) at a time. Outsiders are the exception: which app buys each one is not decided yet.
 5. **Two pockets in every app.** USDC is the money to invest; USDT is where harvests land. Never swap one into the other. Clean-up sales are not harvests, so their proceeds go to USDC where the app allows it. Lemon holds one digital dollar balance, shown as USDt, so its harvested part is tracked as a number in MongoDB. Claude's reading, not confirmed by the asset holder: once an app's USDC is used up, slots there buy directly from its USDT.
 
 **Anchors on 1 January** (IonQ and First Solar approved by the asset holder, 30 December, 17:44):
@@ -166,6 +178,8 @@ EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | quantity
 
 | Question | Recommendation |
 |---|---|
+| Which app buys each outsider? | Not checked. ZEC was held on Robinhood until 29 December. Look at the app's preview before the first purchase. |
+| Mistral's outsider | Any asset not yet taken. |
 | How much of each harvest stays as cash? | None yet. Discuss it after the first harvests. |
 | Lemon's minimum order | Not confirmed; a purchase of 2.97 USDt went through. Read the preview screen at the first slot. The fee is 0.5%, seen on the receipts of 30 December. |
 | A limit for Oklo in January | At most 3 USD. |
