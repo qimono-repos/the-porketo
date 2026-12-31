@@ -1,8 +1,8 @@
 # Couple 5: Solana (held) and Oklo (outsider)
 
-**Expert now:** Claude, since 31 December 2026. Rules: [couples protocol](README.md).
+**Expert now:** Claude, since 31 December 2026. Rules: [daily protocol](../../protocols/six-voices-daily.md).
 
-**Why this couple:** Solana was free. Oklo already has a buying rule from Albert (January page, decision 18), and nuclear power is a different bet from AI, quantum and solar.
+**Why this couple:** Solana was free. Oklo already has a buying rule from the asset holder (January page, decision 18), and nuclear power is a different bet from AI, quantum and solar.
 
 ## Facts
 
@@ -19,7 +19,7 @@ SOL was about 36% below its 2-month high of about 96 (CoinGecko series, points a
 ## Harvest and buy triggers
 
 - **SOL harvest:** at 61.23 the three lots are worth 25.47, a gain of 0.71. Half is 0.36, under Robinhood's 0.50. **From 61.92 USD the gain is 1.00 and the harvest is 0.50.**
-- **OKLO buy:** below 19 USD (Albert's rule). First chance: Monday 4 January.
+- **OKLO buy:** below 19 USD (standing rule). First chance: Monday 4 January.
 
 ## Preparation for slot 1, Friday 1 January, 11:30
 

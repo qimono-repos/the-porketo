@@ -1,6 +1,6 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
-**For:** any language model (ChatGPT, Mistral, Gemini, Grok, Claude) or person continuing this work with Albert.
+**For:** any language model (ChatGPT, Mistral, Gemini, Grok, Claude) or person continuing this work with the asset holder.
 **Written by:** Claude, 29 December 2026. **Last updated:** 31 December, 01:20 Paramaribo time (GMT-3).
 **State:** the clean-up is finished, every trade is booked and the anchors are set. **Nothing is left to do in December.** If this file and a later receipt disagree, the receipt wins.
 
@@ -8,12 +8,12 @@
 
 **Calendar file for January:** [porketo-january-2027.ics](the-porketo/calendar/porketo-january-2027.ics) ([download page](https://github.com/qimono-repos/the-porketo/blob/trunk/the-porketo/calendar/porketo-january-2027.ics)), in the folder `the-porketo/calendar/`. It holds the two daily slots, 11:30 and 23:30.
 
-This file stands on its own. The links are for detail. Albert is moving to a new Claude project; the working notes of the old one were copied into this repository on 30 December, and section 8 lists them.
+This file stands on its own. The links are for detail. The asset holder is moving to a new Claude project; the working notes of the old one were copied into this repository on 30 December, and section 8 lists them.
 
 ## Prompt to paste into the other model
 
 ```text
-You are continuing a small trading project with me, Albert. Read this handoff first:
+You are continuing a small trading project with me, the asset holder. Read this handoff first:
 https://github.com/qimono-repos/the-porketo/blob/trunk/HANDOFF-2026-12.md
 (plain text: https://raw.githubusercontent.com/qimono-repos/the-porketo/trunk/HANDOFF-2026-12.md)
 
@@ -32,28 +32,28 @@ Never guess a missing number. Use British English and short, plain sentences, be
 |---|---|---|
 | Claude | Decisions, records and this repository | This file, then the January decision page |
 | ChatGPT | Decisions, in short conversations. Knows the project already. | Sections 2, 4 and 5 only. Open the rest when a question needs it. |
-| Grok | Decisions, from 1 January 2027. Knows the project already. | This whole file, then ask Albert what has changed since 30 December |
+| Grok | Decisions, from 1 January 2027. Knows the project already. | This whole file, then ask the asset holder what has changed since 30 December |
 | Mistral | Second opinion. New to the team. | This whole file, then the buy and harvest criteria and the harvest rule (section 8) |
 
-**New on 31 December: couples.** Each model is the expert for one held asset and one outsider, and every turn ends in one order: invest or harvest. Hold is not allowed. **Read the [couples protocol](the-porketo/AI/coverage/README.md) before your first turn.** Named outsiders may be bought, as an exception to "only the six assets" below. At every slot all six couples speak, then Albert picks one move or several within the limit of 0.75 USD a slot, or 1.50 a day. Jinko is the one holding still without an expert.
+**New on 31 December: couples.** Each model is the expert for one held asset and one outsider, and every turn ends in one order: invest or harvest. Hold is not allowed. **Read the [daily protocol](the-porketo/protocols/six-voices-daily.md) before your first turn.** The [couples list](the-porketo/AI/coverage/README.md) says who covers what. Named outsiders may be bought, as an exception to "only the six assets" below. At every slot all six couples speak, then the asset holder picks one move or several within the limit of 0.75 USD a slot, or 1.50 a day. Jinko is the one holding still without an expert.
 
 **If you remember this project from before:** your memory may be older than these decisions. Where the two differ, this file wins. The usual differences are the assets (now six), the pace (now 2 slots a day of 0.75 USD), the unit (now 0.25 USD, it was 0.75) and the trade book (now MongoDB, not the Google Sheet).
 
-**Before you finish a conversation,** give Albert a short note to save here: what was decided, what was traded (with the receipt), and what is still open. The next model may not see your conversation.
+**Before you finish a conversation,** give the asset holder a short note to save here: what was decided, what was traded (with the receipt), and what is still open. The next model may not see your conversation.
 
-## 1. How to work with Albert
+## 1. How to work with the asset holder
 
-- Albert makes every trade by hand. The assistant never trades and never says a trade happened without a receipt.
-- Albert wants to rely on the assistant for most of the decision-making, while doing the technical work personally. So give one clear recommendation and the reason, not a list of options.
+- The asset holder makes every trade by hand. The assistant never trades and never says a trade happened without a receipt.
+- The asset holder wants to rely on the assistant for most of the decision-making, while doing the technical work personally. So give one clear recommendation and the reason, not a list of options.
 - Never guess a missing number that could change a decision. Say what is missing.
 - Give the time and source of every price. Look prices up again: the ones here are from 30 December.
-- **Use the system already in this repository before proposing new rules.** Claude proposed a new buying rule on 29 December and Albert rejected it for this reason.
+- **Use the system already in this repository before proposing new rules.** Claude proposed a new buying rule on 29 December and the asset holder rejected it for this reason.
 - Buying is called *investment*. Selling at a profit is called *harvest*.
 - Many messages come by voice, so words can be misheard ("Ronin" often arrives as "running"). Check anything that looks odd.
-- **Be discreet, not secret.** Say "local currency" and "Paramaribo time". Record a withdrawal with its amount only, never a reason.
+- **Be discreet, not secret.** Write "the asset holder", never a name. Say "local currency" and "Paramaribo time". Record a withdrawal with its amount only, never a reason.
 - This repository is public. Do not write credentials, wallet addresses or private matters in it.
 
-## 2. What Albert holds now
+## 2. What is held now
 
 Six assets and cash, **287.07 USD** in total. **Each app holds its own players and its own reserve, with no transfers between apps.**
 
@@ -100,19 +100,19 @@ The steps in detail, and the opening position of 29 December, are in the [Januar
 **Decisions of 30 December to remember:**
 
 - No fossil fuels, so no Chevron or Duke.
-- **Oklo** may come back: if it trades below 19 USD, a slot may buy it one unit (0.25) at a time, as a new lot. Claude suggests at most 3 USD in January; Albert has not confirmed that limit.
+- **Oklo** may come back: if it trades below 19 USD, a slot may buy it one unit (0.25) at a time, as a new lot. Claude suggests at most 3 USD in January; the asset holder has not confirmed that limit.
 - Ronin, Take-Two and Gala are followed on the [gaming bench](the-porketo/WATCHLISTS/gaming-bench.md), not held.
 
 ## 4. What to do next
 
-1. **On 1 January, before the first slot,** ask Albert for one screenshot from each app and confirm the opening numbers. Albert said cleaner cash numbers may come that day.
+1. **On 1 January, before the first slot,** ask the asset holder for one screenshot from each app and confirm the opening numbers. The asset holder said cleaner cash numbers may come that day.
 2. **At 11:30, check Algorand for the first harvest.** Its older lot is 194.84922631 ALGO with an anchor of 20.69. It breaks even at about 0.1062 USD. At about 0.1165 the gain is 2 USD, so the harvest is 1 USD. The newer lot (62.26658017 ALGO, anchor 7.30) breaks even at about 0.1172. On 30 December, 17:34, the price was 0.1175.
 3. **Then invest 3 units (0.75 USD),** following section 5.
 4. **From Monday 4 January,** the four stocks can be harvested and bought too.
 
 ## 5. The daily routine in January
 
-**The unit (Albert, 30 December): 1 unit = 0.25 USD = π/4 radians, from 1 January 2027.** Before that, "unit" in this repository meant 0.75. By hand: dollars × 4 = units. Our own notation has no decimals: (46 + 1/2)π, never 46.5π. Decimals are only for what an app asks you to type and what a receipt prints. How amounts are written and stored: [π-radian protocol](the-porketo/protocols/pi-radian-monetary-unit.md).
+**The unit (the asset holder, 30 December): 1 unit = 0.25 USD = π/4 radians, from 1 January 2027.** Before that, "unit" in this repository meant 0.75. By hand: dollars × 4 = units. Our own notation has no decimals: (46 + 1/2)π, never 46.5π. Decimals are only for what an app asks you to type and what a receipt prints. How amounts are written and stored: [π-radian protocol](the-porketo/protocols/pi-radian-monetary-unit.md).
 
 Two slots a day, 1 to 31 January, 62 in all. Each slot is 3 units (0.75 USD); the month is 186 units (46.50 USD). Slot number = (day - 1) × 2 + 1 for the morning, + 2 for the night.
 
@@ -127,9 +127,9 @@ At each slot:
    - Team A (strong conviction and low risk of disappearing) takes 3 units, Team B takes 2, Team C takes 1. So a slot is one A, or one B and one C, or three Cs. ALGO is capped lower, because a protocol can be hacked.
 3. **Missed slots carry forward, and slots can borrow from each other** to reach an app's minimum order. Keep one number: balance = 3 × slots due − units invested. Below 0 means borrowed. [Table and example](the-porketo/protocols/catch-up-process.md#the-one-number-to-keep).
 4. **Each reserve stays in its app.** Binance's 10.20 buys only ALGO, through Convert. Lemon's 25.63 buys ANT, IONQ, FSLR and JKS; Lemon may need about 1 USD an order, 4 units (not confirmed), so borrow or save units there. Robinhood's 14 buys only SOL, at least 2 units (0.50) at a time.
-5. **Two pockets in every app.** USDC is the money to invest; USDT is where harvests land. Never swap one into the other. Clean-up sales are not harvests, so their proceeds go to USDC where the app allows it. Lemon holds one digital dollar balance, shown as USDt, so its harvested part is tracked as a number in MongoDB. Claude's reading, not confirmed by Albert: once an app's USDC is used up, slots there buy directly from its USDT.
+5. **Two pockets in every app.** USDC is the money to invest; USDT is where harvests land. Never swap one into the other. Clean-up sales are not harvests, so their proceeds go to USDC where the app allows it. Lemon holds one digital dollar balance, shown as USDt, so its harvested part is tracked as a number in MongoDB. Claude's reading, not confirmed by the asset holder: once an app's USDC is used up, slots there buy directly from its USDT.
 
-**Anchors on 1 January** (IonQ and First Solar approved by Albert, 30 December, 17:44):
+**Anchors on 1 January** (IonQ and First Solar approved by the asset holder, 30 December, 17:44):
 
 | Asset | Anchor, USD | Note |
 |---|---|---|
@@ -144,7 +144,7 @@ At each slot:
 
 **Anthropic:** the anchor is 80 since the cut of 30 December. It follows the same harvest rule as the others: 86 gives 3.00 and 89 gives 4.50.
 
-**If Anthropic falls below 80,** nothing special happens. Albert decided on 29 December to treat it like the others: the slots may buy it lower, and harvesting waits until it is back above its anchor. There is no exit rule.
+**If Anthropic falls below 80,** nothing special happens. The asset holder decided on 29 December to treat it like the others: the slots may buy it lower, and harvesting waits until it is back above its anchor. There is no exit rule.
 
 **Self-funding:** no new money comes in from outside. Harvests refill the reserve.
 
@@ -153,10 +153,10 @@ At each slot:
 - Since November the trade book is **MongoDB Atlas**: database `the_porketo_db`, collection `trades`. Some older pages still call a Google Sheet "the book". That sheet is now the archive.
 - **Everything up to 30 December is booked, EVT-0001 to EVT-0071. The next event is EVT-0072.** Check the last number in the database before using it.
 - EVT-0001 to EVT-0028 are the opening balances of 29 December. Section 3 lists what the others are.
-- Some Lemon sales of 30 December were booked as group totals from the cash balance, because Albert needs receipts for purchases only: 15.01 for Nextpower, Enphase and Albemarle, 41.39 for the six quantum stocks, 6.34 for Oklo. No receipts are missing.
+- Some Lemon sales of 30 December were booked as group totals from the cash balance, because the asset holder needs receipts for purchases only: 15.01 for Nextpower, Enphase and Albemarle, 41.39 for the six quantum stocks, 6.34 for Oklo. No receipts are missing.
 - The collection `sheet_history` holds 212 older trades. They do not count towards today's positions.
 - Book only from a receipt, with its exact figures and no rounding. Never book from a plan. Correct a mistake with a new `CORRECTION` event; never edit an old one.
-- **No access to MongoDB?** Write each trade in this form and ask Albert to save it for later booking:
+- **No access to MongoDB?** Write each trade in this form and ask the asset holder to save it for later booking:
 
 ```text
 EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | quantity | price | amount paid or received | fee and its currency | venue | method | order number | slot | amount decided, in units of 0.25
@@ -189,7 +189,7 @@ EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | quantity
 | "Everything is a number" | [2026-10-04-everything-is-a-number…](the-porketo/DECISIONS/architecture/2026-10-04-everything-is-a-number-and-formulas-over-truncated-literals.md) |
 | Gaming assets followed but not held (Ronin, Take-Two, Gala) | [gaming-bench.md](the-porketo/WATCHLISTS/gaming-bench.md) |
 | Exact taps in each app | [tutorials](the-porketo/tutorials/README.md): [Binance](the-porketo/tutorials/binance-iphone.md) in full, [Lemon](the-porketo/tutorials/lemon-iphone.md) as a short note |
-| Working with Albert, the longer version | [working-with-albert.md](the-porketo/AI/working-with-albert.md) |
+| Working with the asset holder, the longer version | [working-with-albert.md](the-porketo/AI/working-with-albert.md) |
 | Fees and minimum orders, and harvesting into US dollars (not decided) | [2026-12-30-app-fees-and-minimums.md](the-porketo/RESEARCH/market-structure/2026-12-30-app-fees-and-minimums.md) |
 | Research behind the first picks | [2026-12-29-four-picks.md](the-porketo/RESEARCH/fundamental/2026-12-29-four-picks.md) |
 | October reviews: harvests and checkpoints | [PORTFOLIO/reviews](the-porketo/PORTFOLIO/reviews/) |

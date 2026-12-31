@@ -18,6 +18,7 @@
 > ## ⏱ CHECKPOINT ROUTINE — every slot
 >
 > Slot status is one number: **balance = 3 × slots due − units invested**. A calculator and the calendar are enough.
+> At every slot, run the [six voices daily protocol](protocols/six-voices-daily.md) (from 1 January 2027).
 > Follow [`protocols/catch-up-process.md`](protocols/catch-up-process.md): time → latest move → harvest → invest → log the slot.
 > When ahead, follow [`protocols/ahead-wait-process.md`](protocols/ahead-wait-process.md).
 > To size a catch-up batch with any AI, paste [`AI/prompts/catch-up-investment-batch.md`](AI/prompts/catch-up-investment-batch.md). The owed number is **units** (× 0.25 = USD from 1 January 2027; × 0.75 before), never dollars.
