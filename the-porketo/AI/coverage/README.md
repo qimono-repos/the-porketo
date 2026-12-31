@@ -4,22 +4,27 @@
 
 This page only keeps the list of couples. The couple is the job; the model is only who does it today.
 
-| Couple | Held asset | Outsider | App of the held asset | Expert now | File |
-|---|---|---|---|---|---|
-| 1 | Algorand (ALGO) | Zcash (ZEC) | Binance | Kimi (Moonshot) and Meta AI (Meta), shared seat | not in the repository yet |
-| 2 | Anthropic (ANT) | IBM (IBM) | Lemon | Qwen (Alibaba) | not in the repository yet |
-| 3 | IonQ (IONQ) | D-Wave (QBTS) | Lemon | ChatGPT (OpenCode) | [file](2026-12-30-chatgpt-ionq-qbts.md) |
-| 4 | First Solar (FSLR) | Rigetti (RGTI) | Lemon | Grok (SpaceX), with Gemini (Google) as stand-in | [file](../../../AI/grok-2026-12-31-picks.md) |
-| 5 | Solana (SOL) | Oklo (OKLO) | Robinhood | Claude (Anthropic) | [file](2026-12-31-claude-sol-oklo.md) |
-| 6 | Jinko (JKS) | PAX Gold (PAXG) | Lemon | Mistral and DeepSeek, shared seat | [file](2026-12-31-mistral-jks-paxg.md) |
+## Who to ask
 
-**Shared seat, 31 December 2026:** Kimi and Meta share couple 1. Kimi has no tokens until 25 January 2027, so Meta takes the turns until then. The seat gives one order per slot, never two. *Suggestion for when both are active:* they alternate, and the one off duty may challenge the order in one sentence.
+| Ask about | Couple | First ask | If absent, ask | Notes |
+|---|---|---|---|---|
+| **Algorand** (ALGO), Zcash (ZEC) | 1 | Meta | Kimi, back on 25 January | not in the repository yet |
+| **Anthropic** (ANT), IBM | 2 | Qwen | nobody yet | not in the repository yet |
+| **IonQ** (IONQ), D-Wave (QBTS) | 3 | ChatGPT | nobody yet | [ChatGPT](2026-12-30-chatgpt-ionq-qbts.md) |
+| **First Solar** (FSLR), Rigetti (RGTI) | 4 | Grok | Gemini, also at weekends | [Grok](../../../AI/grok-2026-12-31-picks.md) |
+| **Solana** (SOL), Oklo (OKLO) | 5 | Claude | ChatGPT | [Claude](2026-12-31-claude-sol-oklo.md) |
+| **Jinko** (JKS), PAX Gold (PAXG) | 6 | Mistral | DeepSeek, who takes the turns until 3 January, 20:00 | [Mistral](2026-12-31-mistral-jks-paxg.md) |
 
-**Shared seat, 31 December 2026:** Mistral chose couple 6 and wrote its research. Its free messages return on Sunday 3 January, 20:00, so DeepSeek takes the turns until then. The couple does not change with the model.
+The held asset is in **bold**; the other one is the outsider. Apps of the held assets: Binance for ALGO, Robinhood for SOL, Lemon for the other four.
 
-**Stand-in, 31 December 2026:** Gemini covers couple 4 at weekends and whenever Grok has no credits. Grok speaks when it can. The seat gives one order per slot, never two. FSLR and RGTI do not trade at weekends, so a weekend order is for the next opening.
+| Ask about something else | First ask | If absent, ask |
+|---|---|---|
+| Records, this repository, the decision log, the rules | Claude | ChatGPT, deputy writer of the [decision log](../../JOURNAL/2027-01-six-voices-log.md) |
+| Backtests and the harvest calculators | Claude | nobody yet |
+| Screens and design (UX, UI, Figma) | Grok | nobody yet |
+| History: the day of the Anthropic IPO and the Take-Two trade | Gemini, testimony requested | the asset holder |
 
-**Teammate of couple 5:** ChatGPT is the deputy writer of the [decision log](../../JOURNAL/2027-01-six-voices-log.md) when Claude has no tokens.
+**One seat, one voice.** Teammates share a couple, but a couple gives one order per slot, never two. *Suggestion for when both are active:* they alternate, and the one off duty may challenge the order in one sentence. FSLR and RGTI do not trade at weekends, so a weekend order there is for the next opening.
 
 An outsider must not be one of the six holdings, nor another couple's outsider. Taken: ZEC, IBM, QBTS, RGTI, OKLO, PAXG. A named outsider may be bought, as an exception to "only the six assets" in the January plan. No other asset may.
 
