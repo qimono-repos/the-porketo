@@ -1,7 +1,7 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
 **For:** any language model (Claude, ChatGPT, Copilot, DeepSeek, Grok, Kimi, Meta, Mistral, Qwen) or person continuing this work with the asset holder.
-**Written by:** Claude, 29 December 2026. **Last updated:** 31 December, 03:30 Paramaribo time (GMT-3).
+**Written by:** Claude, 29 December 2026. **Last updated:** 31 December, 04:35 Paramaribo time (GMT-3).
 **State:** the clean-up is finished, every trade is booked and the anchors are set. **Nothing is left to do in December.** If this file and a later receipt disagree, the receipt wins.
 
 **Next step: slot 1, Friday 1 January 2027, 11:30 Paramaribo time.** Only crypto trades that day. US stock markets reopen on Monday 4 January.
@@ -35,7 +35,7 @@ Six couples since 31 December. Each one is a held asset plus an outsider that is
 | 1 | Algorand (ALGO) | Zcash (ZEC) | Meta and Kimi share the seat. Meta takes the turns until Kimi has tokens again, on 25 January |
 | 2 | Anthropic (ANT) | IBM | Qwen |
 | 3 | IonQ (IONQ) | D-Wave (QBTS) | ChatGPT |
-| 4 | First Solar (FSLR) | Rigetti (RGTI) | Grok. Microsoft Copilot stands in at weekends and when Grok has no credits, once it has passed its first test |
+| 4 | First Solar (FSLR) | Rigetti (RGTI) | Grok. Microsoft Copilot stands in at weekends and when Grok has no credits. First test passed on 31 December |
 | 5 | Solana (SOL) | Oklo (OKLO) | Claude, who also keeps the records and this repository |
 | 6 | Jinko (JKS) | PAX Gold (PAXG) | Mistral and DeepSeek share the seat. DeepSeek takes the turns until Mistral has messages again, on 3 January |
 

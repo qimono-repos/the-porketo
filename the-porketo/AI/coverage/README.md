@@ -11,7 +11,7 @@ This page only keeps the list of couples. The couple is the job; the model is on
 | **Algorand** (ALGO), Zcash (ZEC) | 1 | Meta | Kimi, back on 25 January | not in the repository yet |
 | **Anthropic** (ANT), IBM | 2 | Qwen | nobody yet | not in the repository yet |
 | **IonQ** (IONQ), D-Wave (QBTS) | 3 | ChatGPT | nobody yet | [ChatGPT](2026-12-30-chatgpt-ionq-qbts.md) |
-| **First Solar** (FSLR), Rigetti (RGTI) | 4 | Grok | Microsoft Copilot, also at weekends (being tried) | [Grok](../../../AI/grok-2026-12-31-picks.md) |
+| **First Solar** (FSLR), Rigetti (RGTI) | 4 | Grok | Microsoft Copilot, also at weekends | [Grok](../../../AI/grok-2026-12-31-picks.md) |
 | **Solana** (SOL), Oklo (OKLO) | 5 | Claude | ChatGPT | [Claude](2026-12-31-claude-sol-oklo.md) |
 | **Jinko** (JKS), PAX Gold (PAXG) | 6 | Mistral | DeepSeek, who takes the turns until 3 January, 20:00 | [Mistral](2026-12-31-mistral-jks-paxg.md) |
 
