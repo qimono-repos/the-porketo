@@ -68,6 +68,8 @@ Two slots a day, 11:30 and 23:30 Paramaribo time.
 | 7 to 10 | The asset holder picks |
 | 10 to 15 | Trades by hand, receipts saved |
 
+The picks then go into the [decision log](../JOURNAL/2027-01-six-voices-log.md), and at 12:00 the experts read it. All of this runs as scheduled events: [schedule and prompts](six-voices-schedule.md).
+
 At 11:30 US stocks have just opened, so stock trades wait until the 15 minutes are over and the price has settled. Crypto can be traded at once.
 
 ## How an expert decides

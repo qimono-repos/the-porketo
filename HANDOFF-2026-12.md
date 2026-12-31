@@ -39,7 +39,7 @@ Six couples since 31 December. Each one is a held asset plus an outsider that is
 | 5 | Solana (SOL) | Oklo (OKLO) | Claude, who also keeps the records and this repository |
 | 6 | Jinko (JKS) | not chosen yet | Mistral, to confirm |
 
-**The rule: at every slot all six couples speak, then the asset holder picks.** Each expert gives one final order, invest or harvest, in at most 100 output tokens. Hold is not allowed for an expert. The picks stay within 0.75 USD of investment a slot, or 1.50 a day. **Read the [daily protocol](the-porketo/protocols/six-voices-daily.md) before your first turn.** The [couples list](the-porketo/AI/coverage/README.md) has the details.
+**The rule: at every slot all six couples speak, then the asset holder picks.** Each expert gives one final order, invest or harvest, in at most 100 output tokens. Hold is not allowed for an expert. The picks stay within 0.75 USD of investment a slot, or 1.50 a day. **Read the [daily protocol](the-porketo/protocols/six-voices-daily.md) before your first turn.** The [couples list](the-porketo/AI/coverage/README.md) has the details, the [schedule](the-porketo/protocols/six-voices-schedule.md) has the prompts for scheduled events, and the [decision log](the-porketo/JOURNAL/2027-01-six-voices-log.md) shows what was picked.
 
 **Where to start:** this whole file, then the daily protocol, then the buy and harvest criteria and the harvest rule (section 8).
 
