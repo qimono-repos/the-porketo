@@ -1,0 +1,16 @@
+# Flutter / Dart generated files
+.dart_tool/
+.packages
+.pub/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+
+# ClojureDart generated Dart
+lib/cljd-out/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
