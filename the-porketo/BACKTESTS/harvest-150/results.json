@@ -1,0 +1,216 @@
+{
+ "paths": 20000,
+ "seed": 2027,
+ "prices_on_average": {
+  "flat": {
+   "No moves at all": {
+    "ends_in_profit": 0.457,
+    "middle_result": -4.84,
+    "nine_in_ten_between": [
+     -65.2,
+     79.4
+    ],
+    "harvest_pot_middle": 0.0,
+    "harvest_pot_middle_by_app": {
+     "Lemon": 0.0,
+     "Robinhood": 0.0,
+     "Binance": 0.0
+    },
+    "pot_pays_a_sixth": 0.0,
+    "left_in_the_six_middle": 233.3,
+    "harvest_orders": 0.0
+   },
+   "Rule now: half, fixed anchor": {
+    "ends_in_profit": 0.471,
+    "middle_result": -3.18,
+    "nine_in_ten_between": [
+     -67.0,
+     73.9
+    ],
+    "harvest_pot_middle": 31.5,
+    "harvest_pot_middle_by_app": {
+     "Lemon": 18.7,
+     "Robinhood": 3.6,
+     "Binance": 7.0
+    },
+    "pot_pays_a_sixth": 0.28,
+    "left_in_the_six_middle": 242.4,
+    "harvest_orders": 27.0
+   },
+   "150%, fixed anchor": {
+    "ends_in_profit": 0.475,
+    "middle_result": -2.66,
+    "nine_in_ten_between": [
+     -65.3,
+     70.3
+    ],
+    "harvest_pot_middle": 42.5,
+    "harvest_pot_middle_by_app": {
+     "Lemon": 27.7,
+     "Robinhood": 4.6,
+     "Binance": 8.1
+    },
+    "pot_pays_a_sixth": 0.424,
+    "left_in_the_six_middle": 232.3,
+    "harvest_orders": 17.9
+   },
+   "Proposal: 150%, moving anchor, at most half": {
+    "ends_in_profit": 0.481,
+    "middle_result": -1.96,
+    "nine_in_ten_between": [
+     -64.6,
+     66.9
+    ],
+    "harvest_pot_middle": 54.3,
+    "harvest_pot_middle_by_app": {
+     "Lemon": 35.1,
+     "Robinhood": 5.9,
+     "Binance": 10.7
+    },
+    "pot_pays_a_sixth": 0.571,
+    "left_in_the_six_middle": 218.3,
+    "harvest_orders": 23.0
+   }
+  },
+  "up 10%": {
+   "No moves at all": {
+    "ends_in_profit": 0.658,
+    "middle_result": 18.49,
+    "nine_in_ten_between": [
+     -47.9,
+     111.2
+    ],
+    "harvest_pot_middle": 0.0,
+    "harvest_pot_middle_by_app": {
+     "Lemon": 0.0,
+     "Robinhood": 0.0,
+     "Binance": 0.0
+    },
+    "pot_pays_a_sixth": 0.0,
+    "left_in_the_six_middle": 256.6,
+    "harvest_orders": 0.0
+   },
+   "Rule now: half, fixed anchor": {
+    "ends_in_profit": 0.675,
+    "middle_result": 20.45,
+    "nine_in_ten_between": [
+     -48.1,
+     99.9
+    ],
+    "harvest_pot_middle": 43.9,
+    "harvest_pot_middle_by_app": {
+     "Lemon": 27.6,
+     "Robinhood": 5.5,
+     "Binance": 8.8
+    },
+    "pot_pays_a_sixth": 0.448,
+    "left_in_the_six_middle": 254.0,
+    "harvest_orders": 34.5
+   },
+   "150%, fixed anchor": {
+    "ends_in_profit": 0.679,
+    "middle_result": 20.0,
+    "nine_in_ten_between": [
+     -46.6,
+     94.7
+    ],
+    "harvest_pot_middle": 55.9,
+    "harvest_pot_middle_by_app": {
+     "Lemon": 37.5,
+     "Robinhood": 6.4,
+     "Binance": 9.9
+    },
+    "pot_pays_a_sixth": 0.603,
+    "left_in_the_six_middle": 242.0,
+    "harvest_orders": 22.4
+   },
+   "Proposal: 150%, moving anchor, at most half": {
+    "ends_in_profit": 0.685,
+    "middle_result": 20.03,
+    "nine_in_ten_between": [
+     -45.7,
+     88.3
+    ],
+    "harvest_pot_middle": 72.1,
+    "harvest_pot_middle_by_app": {
+     "Lemon": 48.5,
+     "Robinhood": 8.5,
+     "Binance": 13.1
+    },
+    "pot_pays_a_sixth": 0.741,
+    "left_in_the_six_middle": 222.4,
+    "harvest_orders": 29.2
+   }
+  },
+  "down 10%": {
+   "No moves at all": {
+    "ends_in_profit": 0.251,
+    "middle_result": -28.17,
+    "nine_in_ten_between": [
+     -82.5,
+     47.7
+    ],
+    "harvest_pot_middle": 0.0,
+    "harvest_pot_middle_by_app": {
+     "Lemon": 0.0,
+     "Robinhood": 0.0,
+     "Binance": 0.0
+    },
+    "pot_pays_a_sixth": 0.0,
+    "left_in_the_six_middle": 210.0,
+    "harvest_orders": 0.0
+   },
+   "Rule now: half, fixed anchor": {
+    "ends_in_profit": 0.259,
+    "middle_result": -27.7,
+    "nine_in_ten_between": [
+     -86.3,
+     45.8
+    ],
+    "harvest_pot_middle": 21.4,
+    "harvest_pot_middle_by_app": {
+     "Lemon": 11.5,
+     "Robinhood": 2.0,
+     "Binance": 5.4
+    },
+    "pot_pays_a_sixth": 0.146,
+    "left_in_the_six_middle": 227.5,
+    "harvest_orders": 20.4
+   },
+   "150%, fixed anchor": {
+    "ends_in_profit": 0.26,
+    "middle_result": -26.4,
+    "nine_in_ten_between": [
+     -84.4,
+     43.9
+    ],
+    "harvest_pot_middle": 31.2,
+    "harvest_pot_middle_by_app": {
+     "Lemon": 19.2,
+     "Robinhood": 3.1,
+     "Binance": 6.6
+    },
+    "pot_pays_a_sixth": 0.257,
+    "left_in_the_six_middle": 219.3,
+    "harvest_orders": 13.9
+   },
+   "Proposal: 150%, moving anchor, at most half": {
+    "ends_in_profit": 0.266,
+    "middle_result": -25.4,
+    "nine_in_ten_between": [
+     -83.7,
+     42.6
+    ],
+    "harvest_pot_middle": 39.1,
+    "harvest_pot_middle_by_app": {
+     "Lemon": 23.8,
+     "Robinhood": 4.0,
+     "Binance": 8.6
+    },
+    "pot_pays_a_sixth": 0.391,
+    "left_in_the_six_middle": 210.2,
+    "harvest_orders": 17.7
+   }
+  }
+ }
+}

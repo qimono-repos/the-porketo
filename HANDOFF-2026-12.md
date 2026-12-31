@@ -1,7 +1,7 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
 **For:** any language model (Claude, ChatGPT, Grok, Kimi, Meta, Mistral, Qwen) or person continuing this work with the asset holder.
-**Written by:** Claude, 29 December 2026. **Last updated:** 31 December, 01:35 Paramaribo time (GMT-3).
+**Written by:** Claude, 29 December 2026. **Last updated:** 31 December, 03:10 Paramaribo time (GMT-3).
 **State:** the clean-up is finished, every trade is booked and the anchors are set. **Nothing is left to do in December.** If this file and a later receipt disagree, the receipt wins.
 
 **Next step: slot 1, Friday 1 January 2027, 11:30 Paramaribo time.** Only crypto trades that day. US stock markets reopen on Monday 4 January.
@@ -178,6 +178,9 @@ EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | quantity
 
 | Question | Recommendation |
 |---|---|
+| Harvest 150% of the gain and move the anchor? | **Proposed on 31 December, not in force.** Until the asset holder approves it, harvest half of the gain and keep the anchor. [Proposal](the-porketo/DECISIONS/strategy/2026-12-31-harvest-150-moving-anchor.md), [test](the-porketo/BACKTESTS/harvest-150/README.md) |
+| An outsider becomes a holding on 1 February? | The experts vote from 25 January. [Proposal](the-porketo/DECISIONS/strategy/2026-12-31-february-newcomer-survey.md) |
+| Who writes the decision log when Claude has no tokens? | Name a deputy. Suggestion: ChatGPT, whose own coverage file is already in this repository. |
 | Which app buys each outsider? | Not checked. ZEC was held on Robinhood until 29 December. Look at the app's preview before the first purchase. |
 | Mistral's outsider | Any asset not yet taken. |
 | How much of each harvest stays as cash? | None yet. Discuss it after the first harvests. |

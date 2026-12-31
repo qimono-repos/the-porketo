@@ -1,0 +1,69 @@
+{
+ "assets": [
+  "ANT",
+  "IONQ",
+  "FSLR",
+  "JKS",
+  "SOL",
+  "ALGO"
+ ],
+ "vol": {
+  "ANT": 0.061,
+  "IONQ": 0.07066,
+  "FSLR": 0.03015,
+  "JKS": 0.04197,
+  "SOL": 0.03646,
+  "ALGO": 0.05293
+ },
+ "corr": [
+  [
+   1.0,
+   0.3906,
+   0.285,
+   0.3094,
+   0.2437,
+   0.1575
+  ],
+  [
+   0.3906,
+   1.0,
+   0.3774,
+   0.3994,
+   0.3677,
+   0.3486
+  ],
+  [
+   0.285,
+   0.3774,
+   1.0,
+   0.495,
+   0.4002,
+   0.2889
+  ],
+  [
+   0.3094,
+   0.3994,
+   0.495,
+   1.0,
+   0.3481,
+   0.1697
+  ],
+  [
+   0.2437,
+   0.3677,
+   0.4002,
+   0.3481,
+   1.0,
+   0.3477
+  ],
+  [
+   0.1575,
+   0.3486,
+   0.2889,
+   0.1697,
+   0.3477,
+   1.0
+  ]
+ ],
+ "note": "Measured 31 December 2026: last 60 trading days for IONQ, FSLR and JKS, 27 for ANT (listed 19 November), 90 calendar days for SOL and ALGO. vol = log return per trading day (stocks) or calendar day (crypto). Correlations pulled halfway to their average."
+}
