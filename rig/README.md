@@ -2,11 +2,19 @@
 
 **Rig** is short for Esperanto **rigardi**, “to glance” or “to look at”. The name is deliberately compact for a wrist-sized app: a quick look at the Borso portfolio.
 
-Rig is the wrist companion in the BORSO group. Its first screen is intentionally tiny: **Say hello to Qimono**.
+Rig is the wrist companion in the BORSO group. Its home screen says **Say hello to Qimono**.
 
-## First screen
+## Swipe prototype
 
-This is a bare ClojureDart + Flutter scaffold. The first screen is static. It has no portfolio data, MCP client, navigation, authentication, or device-specific behavior yet. Those will be added after the MongoDB model and the watch snapshot contract meet in the middle.
+The scaffold now has a two-axis swipe shell:
+
+- Home: Say hello to Qimono.
+- Swipe right: Screen 2 right.
+- Swipe left: Screen 2 left.
+- Swipe up: Screen 2 up.
+- Swipe down: Screen 2 down.
+
+These are navigation placeholders for testing gesture recognition and page transitions. They contain no portfolio data or actions yet. The horizontal and vertical Flutter PageViews are nested on separate axes.
 
 ## Toolchain
 
@@ -37,12 +45,13 @@ Generated Dart output is kept under lib/cljd-out/ and is not committed.
 - pubspec.yaml: Flutter package metadata.
 - src/rig/main.cljd: ClojureDart application entry point.
 - AGENTS.md: local development boundaries.
+- docs/portfolio-snapshot-contract.md: draft GraphQL-first data contract.
 
 ## Architecture boundary
 
-The watch will communicate with a Borso MCP server. It will **not** connect directly to MongoDB. MongoDB remains behind the server boundary.
+MongoDB remains the canonical event store. The Borso domain layer derives positions and valuations. GraphQL is the preferred API; the Borso MCP server is the watch-facing boundary and must reuse the same domain service.
 
-The current scaffold intentionally contains no guessed portfolio schema or snapshot model. Those will be defined from the live MongoDB inspection and then implemented on the device side.
+The watch will not connect directly to MongoDB. The app-facing integration boundary is Borso MCP. No server endpoint or live market-price feed is claimed to exist yet.
 
 ## Upstream
 
