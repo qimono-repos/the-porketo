@@ -317,7 +317,7 @@ The harvest columns assume 15 USD, exactly half of the gain, a smallest harvest 
 
 ## 6. Research behind the picks
 
-Full version with links: [January 2027 portfolio: four picks](https://claude.ai/artifact/9pEso42S7J9CSKveauAch1) (private to Albert). It predates the call, so it still shows Axie Infinity for gaming.
+Full version with links: [Four picks for January 2027](../../RESEARCH/fundamental/2026-12-29-four-picks.md). It predates the call, so it still shows Axie Infinity for gaming.
 
 | Asset | Price, 2026-12-29 | For | Against |
 |---|---|---|---|

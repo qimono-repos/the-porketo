@@ -13,7 +13,7 @@
 
 > ## 📌 CURRENT PLAN, January 2027
 >
-> Five assets, self-funding, two slots a day at 11:30 and 23:30 Paramaribo, 0.75 USD each (3 units; [1 unit = 0.25 USD = π/4](protocols/pi-radian-monetary-unit.md) from 1 January). Split approved on 29 December. Read [`DECISIONS/strategy/2026-12-29-january-2027-portfolio.md`](DECISIONS/strategy/2026-12-29-january-2027-portfolio.md) first. It replaces the slot routine below for January.
+> Six assets, self-funding, two slots a day at 11:30 and 23:30 Paramaribo, 0.75 USD each (3 units; [1 unit = 0.25 USD = π/4](protocols/pi-radian-monetary-unit.md) from 1 January). Split approved on 29 December, six assets since 30 December. Read [`DECISIONS/strategy/2026-12-29-january-2027-portfolio.md`](DECISIONS/strategy/2026-12-29-january-2027-portfolio.md) first. It replaces the slot routine below for January.
 
 > ## ⏱ CHECKPOINT ROUTINE — every slot
 >

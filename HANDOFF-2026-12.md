@@ -1,14 +1,14 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
 **For:** any language model (ChatGPT, Mistral, Gemini, Grok, Claude) or person continuing this work with Albert.
-**Written by:** Claude, 29 December 2026. **Last updated:** 30 December, 20:20 Paramaribo time (GMT-3).
+**Written by:** Claude, 29 December 2026. **Last updated:** 30 December, 21:15 Paramaribo time (GMT-3).
 **State:** the clean-up is finished, every trade is booked and the anchors are set. **Nothing is left to do in December.** If this file and a later receipt disagree, the receipt wins.
 
 **Next step: slot 1, Friday 1 January 2027, 11:30 Paramaribo time.** Only crypto trades that day. US stock markets reopen on Monday 4 January.
 
 **Calendar file for January:** [porketo-january-2027.ics](the-porketo/calendar/porketo-january-2027.ics) ([download page](https://github.com/qimono-repos/the-porketo/blob/trunk/the-porketo/calendar/porketo-january-2027.ics)), in the folder `the-porketo/calendar/`. It holds the two daily slots, 11:30 and 23:30.
 
-This file stands on its own. The links are for detail.
+This file stands on its own. The links are for detail. Albert is moving to a new Claude project; the working notes of the old one were copied into this repository on 30 December, and section 8 lists them.
 
 ## Prompt to paste into the other model
 
@@ -186,7 +186,12 @@ EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | quantity
 | Catching up on missed slots | [catch-up-process.md](the-porketo/protocols/catch-up-process.md) |
 | "Everything is a number" | [2026-10-04-everything-is-a-number…](the-porketo/DECISIONS/architecture/2026-10-04-everything-is-a-number-and-formulas-over-truncated-literals.md) |
 | Gaming assets followed but not held (Ronin, Take-Two, Gala) | [gaming-bench.md](the-porketo/WATCHLISTS/gaming-bench.md) |
-| Exact taps in each app (Binance on the iPhone so far) | [tutorials](the-porketo/tutorials/README.md) |
+| Exact taps in each app | [tutorials](the-porketo/tutorials/README.md): [Binance](the-porketo/tutorials/binance-iphone.md) in full, [Lemon](the-porketo/tutorials/lemon-iphone.md) as a short note |
+| Working with Albert, the longer version | [working-with-albert.md](the-porketo/AI/working-with-albert.md) |
+| Fees and minimum orders, and harvesting into US dollars (not decided) | [2026-12-30-app-fees-and-minimums.md](the-porketo/RESEARCH/market-structure/2026-12-30-app-fees-and-minimums.md) |
+| Research behind the first picks | [2026-12-29-four-picks.md](the-porketo/RESEARCH/fundamental/2026-12-29-four-picks.md) |
+| October reviews: harvests and checkpoints | [PORTFOLIO/reviews](the-porketo/PORTFOLIO/reviews/) |
+| The original project instructions | [original-project-instructions-2026.md](the-porketo/AI/prompts/original-project-instructions-2026.md) |
 | January calendar file | [porketo-january-2027.ics](the-porketo/calendar/porketo-january-2027.ics) |
 | Trade book: fields and rules | [no-sql/the_porketo_db](the-porketo/no-sql/the_porketo_db/README.md) |
 | Opening balances | [opening-2026-12-29](the-porketo/no-sql/the_porketo_db/opening-2026-12-29/README.md) |

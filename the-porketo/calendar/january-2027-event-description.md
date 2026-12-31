@@ -31,10 +31,6 @@ Repo (the-porketo)
 
 https://github.com/qimono-repos/the-porketo
 
-Claude project (trading)
-
-https://claude.ai/project/01a0f176-9461-7388-85aa-cf9990c1f158
-
 ChatGPT project (trading)
 
 https://chatgpt.com/g/g-p-6abc2892f6f48191b4f9922cc0627e68/project

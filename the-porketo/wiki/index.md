@@ -8,7 +8,9 @@ Read this first, then open only what you need. How the wiki works: [README](READ
 - [PROJECT_STATE](../PROJECT_STATE.md): purpose, the book, recent decisions.
 - [Buy and harvest criteria](../DECISIONS/strategy/2026-10-16-buy-and-harvest-decision-criteria.md): the single source of truth for decisions.
 - [Catch-up process](../protocols/catch-up-process.md) and [ahead/wait process](../protocols/ahead-wait-process.md)
-- [App tutorials](../tutorials/README.md): exact taps, screen by screen, dated. Binance on the iPhone so far.
+- [App tutorials](../tutorials/README.md): exact taps, screen by screen, dated. Binance on the iPhone, and a short note on Lemon.
+- [Working with Albert](../AI/working-with-albert.md): how answers, trades and files should be done.
+- [App fees and minimums](../RESEARCH/market-structure/2026-12-30-app-fees-and-minimums.md), checked in December 2026.
 - [project-links](../project-links.md): canonical links and labels.
 - [RANKING_ENGINE](../RANKING_ENGINE.md)
 
