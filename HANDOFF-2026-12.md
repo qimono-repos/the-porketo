@@ -35,7 +35,7 @@ Never guess a missing number. Use British English and short, plain sentences, be
 | Grok | Decisions, from 1 January 2027. Knows the project already. | This whole file, then ask Albert what has changed since 30 December |
 | Mistral | Second opinion. New to the team. | This whole file, then the buy and harvest criteria and the harvest rule (section 8) |
 
-**New on 31 December: couples.** Each model is the expert for one held asset and one outsider, and every turn ends in one order: invest or harvest. Hold is not allowed. **Read the [couples protocol](the-porketo/AI/coverage/README.md) before your first turn.** Named outsiders may be bought, as an exception to "only the six assets" below. The rota there still waits for Albert's yes; until then section 5 applies. Jinko is the one holding still without an expert.
+**New on 31 December: couples.** Each model is the expert for one held asset and one outsider, and every turn ends in one order: invest or harvest. Hold is not allowed. **Read the [couples protocol](the-porketo/AI/coverage/README.md) before your first turn.** Named outsiders may be bought, as an exception to "only the six assets" below. At every slot all six couples speak, then Albert picks one move or several within the limit of 0.75 USD a slot, or 1.50 a day. Jinko is the one holding still without an expert.
 
 **If you remember this project from before:** your memory may be older than these decisions. Where the two differ, this file wins. The usual differences are the assets (now six), the pace (now 2 slots a day of 0.75 USD), the unit (now 0.25 USD, it was 0.75) and the trade book (now MongoDB, not the Google Sheet).
 

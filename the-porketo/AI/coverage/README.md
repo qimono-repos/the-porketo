@@ -1,6 +1,6 @@
 # Couples: one expert for one holding and one outsider
 
-**Asked for by Albert, 31 December 2026.** Written by Claude. The rules in section 2 are Albert's. Section 4, the takt, is a proposal and waits for Albert's yes.
+**Asked for by Albert, 31 December 2026.** Written by Claude. The rules in section 2 and the takt in section 4 are Albert's. Suggestions by Claude are marked.
 
 This page is written for any language model. The couple is the job; the model is only who does it today. If a model leaves, the next one takes over the couple by reading this page and the couple's file.
 
@@ -39,7 +39,7 @@ Go down this list and stop at the first line that is possible:
 
 Never harvest at or below the anchor just to avoid holding. In that case, invest.
 
-If the market is closed, give the order for the next opening, with its price limit. If the app has no cash left and nothing can be harvested, name that blocker and pass the turn to the next couple. That is a handover, not a hold.
+If the market is closed, give the order for the next opening, with its price limit. If the app has no cash left and nothing can be harvested, name that blocker and give the order that would come first once cash is back.
 
 ### What a turn looks like
 
@@ -78,48 +78,33 @@ I make every trade by hand. British English, short plain sentences. Take your fi
 
 A model that covers its own maker or owner says so every turn. Claude is made by Anthropic, so Claude does not cover couple 2.
 
-## 4. The takt (proposal, waiting for Albert)
+## 4. The takt: six voices, one decider (Albert, 31 December 2026)
 
-**The problem:** six experts who all order at every slot would ask for six orders, and a slot has 0.75 USD. The whole reserve is 49.99 USD.
+1. **Every slot, all six couples speak.** Each gives one order: invest or harvest.
+2. **Albert listens to the six, then picks** one move or several, and has the last word.
+3. **The limit is on Albert's picks, not on the voices:** 3 units (0.75 USD) of investment a slot, or 6 units (1.50 USD) a day over the two slots. The [balance](../../protocols/catch-up-process.md) keeps count. Harvests do not use the limit.
+4. An order that is not picked is not a debt. It expires, and the couple speaks again at the next slot.
+5. Each app spends only its own cash, so Albert's picks must also fit the app.
 
-**The proposal: one couple on duty at each slot.** Every expert may be asked for news at any time, but only the couple on duty orders an investment. Harvests are checked for all holdings at every slot, as now.
+The "no hold" rule binds the experts. Albert may pick none.
 
-- **Stock mornings** (11:30 on days when US markets are open, 19 in January): ANT, IONQ, FSLR, JKS, in that order, then again.
-- **All other slots** (nights, weekends, 1 and 18 January, 43 in all): SOL, ALGO, in turn.
-- An outsider trades on its couple's turn. If its market is closed then, that couple swaps with the next couple whose turn fits.
+### The voice (Claude's suggestion)
 
-| Day | 11:30 | 23:30 | | Day | 11:30 | 23:30 |
-|---|---|---|---|---|---|---|
-| 1 | SOL | ALGO | | 17 | SOL | ALGO |
-| 2 | SOL | ALGO | | 18 | SOL | ALGO |
-| 3 | SOL | ALGO | | 19 | FSLR | SOL |
-| 4 | ANT | SOL | | 20 | JKS | ALGO |
-| 5 | IONQ | ALGO | | 21 | ANT | SOL |
-| 6 | FSLR | SOL | | 22 | IONQ | ALGO |
-| 7 | JKS | ALGO | | 23 | SOL | ALGO |
-| 8 | ANT | SOL | | 24 | SOL | ALGO |
-| 9 | ALGO | SOL | | 25 | FSLR | SOL |
-| 10 | ALGO | SOL | | 26 | JKS | ALGO |
-| 11 | IONQ | ALGO | | 27 | ANT | SOL |
-| 12 | FSLR | SOL | | 28 | IONQ | ALGO |
-| 13 | JKS | ALGO | | 29 | FSLR | SOL |
-| 14 | ANT | SOL | | 30 | ALGO | SOL |
-| 15 | IONQ | ALGO | | 31 | ALGO | SOL |
-| 16 | SOL | ALGO | | | | |
+Albert often listens, so a voice is at most 60 words:
 
-Turns: SOL 22, ALGO 21, ANT 5, IONQ 5, FSLR 5, JKS 4.
+```text
+[Couple] · INVEST or HARVEST · asset · amount · app
+Because: one reason, with price, source and time
+Against: the strongest reason not to
+Conviction: 1 to 5
+```
 
-**Size of an order.** At 0.75 each, SOL would need 16.50 and Robinhood has 14.16; ALGO would need 15.75 and Binance has 10.20. So the proposal is:
-
-- Crypto turn: 2 units (0.50 USD). 43 turns = 86 units.
-- Stock turn: 5 units (1.25 USD), above the 1 USD that Lemon may need. 19 turns = 95 units.
-- Together 181 of the 186 units of the month. The [balance](../../protocols/catch-up-process.md) carries the other 5.
-- Binance still falls about 0.30 short by the end of the month (21 x 0.50 = 10.50), so one ALGO harvest or one smaller order is needed.
-
-**Limit per outsider (proposal):** at most 3 USD in January, the figure already suggested for Oklo.
+Conviction 5 on every turn says nothing. Use the full scale. The longer format in section 3 is for the written record.
 
 ## 5. Known tensions
 
 - The older ChatGPT file ends in "retain" for IONQ and "reject" for QBTS. Under rule 3 its next turn must be an order.
 - Four of the outsiders (IBM, QBTS, RGTI, OKLO) and ZEC were sold in the December clean-up. Buying one back opens a new lot with its own anchor; the old loss is not undone.
-- A rule that forbids waiting raises the number of orders, so fees matter more. Compare each month's result with a simple even split of the same money.
+- A small order can fall under an app's minimum (0.50 USD on Robinhood, perhaps 1 USD on Lemon). Then borrow units from the next slot.
+- A limit per outsider is not decided. Claude suggests 3 USD each in January.
+- Compare each month's result with a simple even split of the same money.
