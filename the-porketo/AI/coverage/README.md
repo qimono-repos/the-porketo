@@ -11,11 +11,13 @@ This page only keeps the list of couples. The couple is the job; the model is on
 | 3 | IonQ (IONQ) | D-Wave (QBTS) | Lemon | ChatGPT (OpenCode) | [file](2026-12-30-chatgpt-ionq-qbts.md) |
 | 4 | First Solar (FSLR) | Rigetti (RGTI) | Lemon | Grok (SpaceX) | [file](../../../AI/grok-2026-12-31-picks.md) |
 | 5 | Solana (SOL) | Oklo (OKLO) | Robinhood | Claude (Anthropic) | [file](2026-12-31-claude-sol-oklo.md) |
-| 6 | Jinko (JKS), the only holding left | open | Lemon | Mistral, to confirm | open |
+| 6 | Jinko (JKS) | PAX Gold (PAXG) | Lemon | Mistral and DeepSeek, shared seat | [file](2026-12-31-mistral-jks-paxg.md) |
 
 **Shared seat, 31 December 2026:** Kimi and Meta share couple 1. Kimi has no tokens until 25 January 2027, so Meta takes the turns until then. The seat gives one order per slot, never two. *Suggestion for when both are active:* they alternate, and the one off duty may challenge the order in one sentence.
 
-An outsider must not be one of the six holdings, nor another couple's outsider. Taken: ZEC, IBM, QBTS, RGTI, OKLO. A named outsider may be bought, as an exception to "only the six assets" in the January plan. No other asset may.
+**Shared seat, 31 December 2026:** Mistral chose couple 6 and wrote its research. Its free messages return on Sunday 3 January, 20:00, so DeepSeek takes the turns until then. The couple does not change with the model.
+
+An outsider must not be one of the six holdings, nor another couple's outsider. Taken: ZEC, IBM, QBTS, RGTI, OKLO, PAXG. A named outsider may be bought, as an exception to "only the six assets" in the January plan. No other asset may.
 
 ## Written record of a turn
 

@@ -1,6 +1,6 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
-**For:** any language model (Claude, ChatGPT, Grok, Kimi, Meta, Mistral, Qwen) or person continuing this work with the asset holder.
+**For:** any language model (Claude, ChatGPT, DeepSeek, Grok, Kimi, Meta, Mistral, Qwen) or person continuing this work with the asset holder.
 **Written by:** Claude, 29 December 2026. **Last updated:** 31 December, 03:10 Paramaribo time (GMT-3).
 **State:** the clean-up is finished, every trade is booked and the anchors are set. **Nothing is left to do in December.** If this file and a later receipt disagree, the receipt wins.
 
@@ -37,7 +37,7 @@ Six couples since 31 December. Each one is a held asset plus an outsider that is
 | 3 | IonQ (IONQ) | D-Wave (QBTS) | ChatGPT |
 | 4 | First Solar (FSLR) | Rigetti (RGTI) | Grok |
 | 5 | Solana (SOL) | Oklo (OKLO) | Claude, who also keeps the records and this repository |
-| 6 | Jinko (JKS) | not chosen yet | Mistral, to confirm |
+| 6 | Jinko (JKS) | PAX Gold (PAXG) | Mistral and DeepSeek share the seat. DeepSeek takes the turns until Mistral has messages again, on 3 January |
 
 **The rule: at every slot all six couples speak, then the asset holder picks.** Each expert gives one final order, invest or harvest, in at most 100 output tokens. Hold is not allowed for an expert. The picks stay within 0.75 USD of investment a slot, or 1.50 a day. **Read the [daily protocol](the-porketo/protocols/six-voices-daily.md) before your first turn.** The [couples list](the-porketo/AI/coverage/README.md) has the details, the [schedule](the-porketo/protocols/six-voices-schedule.md) has the prompts for scheduled events, and the [decision log](the-porketo/JOURNAL/2027-01-six-voices-log.md) shows what was picked.
 
@@ -182,7 +182,6 @@ EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | quantity
 | An outsider becomes a holding on 1 February? | The experts vote from 25 January. [Proposal](the-porketo/DECISIONS/strategy/2026-12-31-february-newcomer-survey.md) |
 | Who writes the decision log when Claude has no tokens? | Name a deputy. Suggestion: ChatGPT, whose own coverage file is already in this repository. |
 | Which app buys each outsider? | Not checked. ZEC was held on Robinhood until 29 December. Look at the app's preview before the first purchase. |
-| Mistral's outsider | Any asset not yet taken. |
 | How much of each harvest stays as cash? | None yet. Discuss it after the first harvests. |
 | Lemon's minimum order | Not confirmed; a purchase of 2.97 USDt went through. Read the preview screen at the first slot. The fee is 0.5%, seen on the receipts of 30 December. |
 | A limit for Oklo in January | At most 3 USD. |

@@ -6,7 +6,7 @@ Every slot gets one row, also when nothing is picked. Rules: [daily protocol](..
 
 **How to write a voice:** I (invest) or H (harvest), asset, dollars, conviction. Example: `I SOL 0.50 (3)`. A missing voice is `absent`.
 
-| Slot | Date and time | 1 ALGO/ZEC | 2 ANT/IBM | 3 IONQ/QBTS | 4 FSLR/RGTI | 5 SOL/OKLO | 6 JKS/open | Picked | Done (receipt) |
+| Slot | Date and time | 1 ALGO/ZEC | 2 ANT/IBM | 3 IONQ/QBTS | 4 FSLR/RGTI | 5 SOL/OKLO | 6 JKS/PAXG | Picked | Done (receipt) |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 1 Jan, 11:30 | | | | | | | | |
 | 2 | 1 Jan, 23:30 | | | | | | | | |
