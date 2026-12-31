@@ -90,7 +90,7 @@ The "no hold" rule binds the experts. Albert may pick none.
 
 ### The voice (Claude's suggestion)
 
-Albert often listens, so a voice is at most 60 words:
+Albert often listens, so a voice is **at most 100 output tokens**, as counted in OpenCode (Albert chose tokens, 31 December 2026; the number 100 is Claude's suggestion). Only the visible answer counts, not the model's reasoning. Each model splits text differently, so the same sentence can cost a few tokens more or less:
 
 ```text
 [Couple] · INVEST or HARVEST · asset · amount · app
