@@ -2,51 +2,55 @@
   (:require ["package:flutter/material.dart" :as m]
             [cljd.flutter :as f]))
 
-(defn placeholder-screen [title detail]
-  (m/Scaffold
-    .backgroundColor m.Colors/black
-    .body
-    (m/Center
-      .child
-      (m/Column
-        .mainAxisAlignment m.MainAxisAlignment/center
-        .children
-        [(m/Text title
-           .textAlign m.TextAlign/center
-           .style (m/TextStyle
-                    .color m.Colors/white
-                    .fontSize 24.0
-                    .fontWeight m.FontWeight/bold))
-         (m/SizedBox .height 12.0)
-         (m/Text detail
-           .textAlign m.TextAlign/center
-           .style (m/TextStyle
-                    .color m.Colors/white70
-                    .fontSize 13.0))]))))
+;; Follow the reactive f/widget + atom pattern used by fidi/baza.
+(def screen-index (atom 0))
 
-(defn home-screen []
-  (placeholder-screen
-    "Say hello to Qimono"
-    "Rig · swipe left, right, up or down"))
+(def screens
+  [{:title "Say hello to Qimono" :subtitle "Rig · swipe in any direction"}
+   {:title "Screen 2 right" :subtitle "Horizontal swipe placeholder"}
+   {:title "Screen 2 left" :subtitle "Horizontal swipe placeholder"}
+   {:title "Screen 2 up" :subtitle "Vertical swipe placeholder"}
+   {:title "Screen 2 down" :subtitle "Vertical swipe placeholder"}])
+
+(defn screen-for [index]
+  (let [{:keys [title subtitle]} (nth screens index)]
+    (m/Column
+      .mainAxisAlignment m/MainAxisAlignment/center
+      .crossAxisAlignment m/CrossAxisAlignment/center
+      .children
+      [(m/Text title
+         .textAlign m/TextAlign/center
+         .style (m/TextStyle .color m/Colors/white .fontSize 20.0
+                             .fontWeight m/FontWeight/w600))
+       (m/SizedBox .height 8.0)
+       (m/Text subtitle
+         .textAlign m/TextAlign/center
+         .style (m/TextStyle .color m/Colors/white70 .fontSize 11.0))])))
+
+(defn move-to [index]
+  (reset! screen-index index)
+  nil)
 
 (defn main []
-  (let [vertical-pages (m/PageController .initialPage 1)
-        horizontal-pages (m/PageController .initialPage 1)]
-    (f/run
-      (m/MaterialApp
-        .title "Rig"
-        .debugShowCheckedModeBanner false
-        .home
-        (m/PageView
-          .controller vertical-pages
-          .scrollDirection m.Axis/vertical
-          .children
-          [(placeholder-screen "Screen 2 up" "Placeholder · vertical swipe")
-           (m/PageView
-             .controller horizontal-pages
-             .scrollDirection m.Axis/horizontal
-             .children
-             [(placeholder-screen "Screen 2 left" "Placeholder · horizontal swipe")
-              (home-screen)
-              (placeholder-screen "Screen 2 right" "Placeholder · horizontal swipe")])
-           (placeholder-screen "Screen 2 down" "Placeholder · vertical swipe")])))))
+  (f/run
+    (m/MaterialApp
+      .title "Rig"
+      .debugShowCheckedModeBanner false
+      .theme (m/ThemeData .brightness m/Brightness/dark))
+    .home
+    (m/Scaffold .backgroundColor m/Colors/black)
+    .body
+    (f/widget
+      (m/GestureDetector
+        .behavior m/HitTestBehavior.opaque
+        .onHorizontalDragEnd
+        (fn [details]
+          (let [dx (.-dx (.-pixelsPerSecond (.-velocity details)))]
+            (move-to (if (pos? dx) 1 2))))
+        .onVerticalDragEnd
+        (fn [details]
+          (let [dy (.-dy (.-pixelsPerSecond (.-velocity details)))]
+            (move-to (if (neg? dy) 3 4)))))
+      m/Center
+      :watch [index screen-index]
+      (screen-for index))))
