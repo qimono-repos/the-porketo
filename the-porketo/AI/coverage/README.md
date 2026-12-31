@@ -8,14 +8,14 @@ This page is written for any language model. The couple is the job; the model is
 
 | Couple | Held asset | Outsider | App of the held asset | Expert now | File |
 |---|---|---|---|---|---|
-| 1 | Algorand (ALGO) | Zcash (ZEC) | Binance | Meta AI (Meta), standing in for Kimi (Moonshot) | not in the repository yet |
+| 1 | Algorand (ALGO) | Zcash (ZEC) | Binance | Kimi (Moonshot) and Meta AI (Meta), shared seat | not in the repository yet |
 | 2 | Anthropic (ANT) | IBM (IBM) | Lemon | Qwen (Alibaba) | not in the repository yet |
 | 3 | IonQ (IONQ) | D-Wave (QBTS) | Lemon | ChatGPT (OpenCode) | [file](2026-12-30-chatgpt-ionq-qbts.md) |
 | 4 | First Solar (FSLR) | Rigetti (RGTI) | Lemon | Grok (SpaceX) | [file](../../../AI/grok-2026-12-31-picks.md) |
 | 5 | Solana (SOL) | Oklo (OKLO) | Robinhood | Claude (Anthropic) | [file](2026-12-31-claude-sol-oklo.md) |
 | 6 | Jinko (JKS), the only holding left | open | Lemon | Mistral, to confirm | open |
 
-**Handover, 31 December 2026:** Kimi has no tokens until 25 January 2027. Meta takes over couple 1 from now on. Whether Kimi takes it back on 25 January is Albert's decision; until Albert says so, Meta stays. Kimi left no file here, so Meta starts from the handoff and the receipts.
+**Shared seat, 31 December 2026 (Albert):** Kimi and Meta share couple 1. Kimi is not out; it has no tokens until 25 January 2027, so Meta takes the turns until Kimi is back. The seat still gives one order per turn, never two. *Claude's suggestion for when both are active:* they alternate turns, and the one off duty may challenge the order in one sentence.
 
 An outsider must not be one of the six holdings, nor another couple's outsider. Taken: ZEC, IBM, QBTS, RGTI, OKLO.
 
