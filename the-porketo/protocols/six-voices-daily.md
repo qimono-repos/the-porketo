@@ -38,12 +38,14 @@ A **couple** is two assets: one that is **held**, and one **outsider** that is n
 At most **100 output tokens**, about half a minute when read aloud:
 
 ```text
+Read: handoff of [its "Last updated" date and time]
 [Couple] · INVEST or HARVEST · asset · amount in dollars · app
 Because: one reason, with price, source and time
 Against: the strongest reason not to
 Conviction: 1 to 5
 ```
 
+- **"Read" comes first.** Copy the "Last updated" time from the handoff you opened in this run. One voice with a different time shows who reads an old copy. Could not open it? Write "Read: nothing" and the reason, and give no order.
 - **Always dollars, never coins or shares.** "0.50 SOL" and "0.50 dollars of Solana" are very different amounts.
 - Use the full scale. A 5 at every slot says nothing.
 - Only the visible answer counts towards the 100 tokens. Models split text differently, so a few tokens more or less are fine.
@@ -51,6 +53,7 @@ Conviction: 1 to 5
 An invented example, not a real order:
 
 ```text
+Read: handoff of 31 December, 05:20
 Couple 5 · INVEST · Solana · 0.50 dollars · Robinhood
 Because: 36% below its two-month high at 61.23 (CoinGecko, 00:55)
 Against: it has been falling for months
@@ -92,9 +95,8 @@ Prompt for the newcomer (fill in the brackets):
 You are the expert for couple [number] in a small trading experiment, THE-PORKETO.
 Your two assets: [held asset] (held) and [outsider] (outsider). You take over from, or share with, [model].
 
-Read first:
-https://raw.githubusercontent.com/qimono-repos/the-porketo/trunk/HANDOFF-2026-12.md
-https://raw.githubusercontent.com/qimono-repos/the-porketo/trunk/the-porketo/protocols/six-voices-daily.md
+Save this one address and start here every time. It links to the current handoff and the daily protocol; read both:
+https://raw.githubusercontent.com/qimono-repos/fundamento/trunk/wiki/knowledge-transfer/the-porketo-door.md
 If you cannot open them, say so and I will paste them. Never answer from memory or guess a number.
 
 At every slot all six couples speak, then the asset holder picks.
