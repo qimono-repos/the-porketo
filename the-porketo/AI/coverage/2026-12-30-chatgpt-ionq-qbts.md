@@ -22,9 +22,9 @@ Evidence available at the checkpoint:
 - The January portfolio records approximately USD 79.29 of IONQ, around 27.6% of the total portfolio.
 - MongoDB `EVT-0013` records the old Lemon lot anchor as USD 4.23. Its unit count is unknown in the opening record.
 - MongoDB `EVT-0064` records the new lot as 2.196483516 shares, bought at USD 34.13, with USD 75.33 debited including the fee. Its anchor is USD 75.33.
-- The 30 December regular close was USD 33.92. At that close the new lot's indicative value is about USD 74.49, below its USD 75.33 anchor. This is a calculation from the recorded quantity and the published close, not an execution quote.
-- Subtracting that indicative new-lot value from the handoff's USD 79.29 total position snapshot implies roughly USD 4.80 for the old lot. Compared with its USD 4.23 anchor, that suggests a gain of about USD 0.57, but the residual is approximate because the total-position snapshot and close are not perfectly time-aligned.
-- Half of that indicative gain is about USD 0.285, rounded down under the π harvest ladder to USD 0.25. Lemon's documented stock minimum is about USD 1, so this indicative harvest is not presently executable.
+- The 30 December regular close was USD 33.92. At that close the new lot's indicative value is about USD 74.50, below its USD 75.33 anchor. This is a calculation from the recorded quantity and the published close, not an execution quote.
+- Subtracting that indicative new-lot value from the handoff's USD 79.29 total position snapshot implies roughly USD 4.80 for the old lot. Compared with its USD 4.23 anchor, that suggests a gain of about USD 0.56, but the residual is approximate because the total-position snapshot and close are not perfectly time-aligned.
+- Half of that indicative gain is about USD 0.28, rounded down under the π harvest ladder to USD 0.25. Lemon's documented stock minimum is about USD 1, so this indicative harvest is not presently executable.
 - IonQ's 3Q26 release reported USD 173.8m revenue, up 336% year over year, raised FY2026 revenue guidance to USD 505–515m, and reported USD 1.7bn cash and investments at 30 September, or USD 3.7bn pro forma for the October equity offering. The quarter's adjusted EBITDA loss was USD 133.6m. The revenue includes acquired SkyWater operations, so headline growth should not be read as organic quantum-computing growth.
 - IonQ closed at USD 33.92 on 30 December, up 5.83% that day, after the S&P MidCap 400 inclusion announcement. This creates a near-term index-flow catalyst, but not proof of durable demand.
 
