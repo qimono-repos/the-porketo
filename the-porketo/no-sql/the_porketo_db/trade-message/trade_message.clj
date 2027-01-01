@@ -11,6 +11,7 @@
     1 USD = π, so 0.50 USD is (1/2)π. Units of an asset are a plain fraction.
     price × units = amount, or (e^(i·price))^units = e^(i·amount)."
   (:require [cheshire.core :as json]
+            [clojure.java.io :as io]
             [clojure.string :as str]
             [pi-notation :as p])
   (:import (java.time OffsetDateTime ZoneOffset Instant)
@@ -18,9 +19,11 @@
            (java.time.temporal ChronoUnit)))
 
 (def here (or (some-> *file* java.io.File. .getAbsoluteFile .getParent) "."))
-(defn- load-json [f] (json/parse-string (slurp (str here "/" f)) true))
+(defn- text-of "From the classpath (a server), else from this folder (the terminal)." [f]
+  (slurp (or (io/resource f) (io/file here f))))
+(defn- load-json [f] (json/parse-string (text-of f) true))
 (def schema  (delay (load-json "trade-message.schema.json")))
-(def tickers (delay (json/parse-string (slurp (str here "/tickers.json")))))
+(def tickers (delay (json/parse-string (text-of "tickers.json"))))
 
 (def dollars #{"USD" "USDT" "USDC"})
 

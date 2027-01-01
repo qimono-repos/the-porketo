@@ -1,0 +1,78 @@
+# borsou: GraphQL contract, version 2 of the trade book. Draft for the builder.
+# Formula is exact text. Money carries π (1 USD = π): "(1/2)π". Quantities do not: "25837/3125000".
+# Decimal is text, never a JSON number. null means unknown, never zero.
+
+scalar DateTime
+scalar Decimal
+scalar Formula
+
+enum Action { BUY SELL FUND WITHDRAW RECON CORRECTION PENALTY FX }
+
+type Fee { ticker: String!  qty: Formula }
+
+type Printed {
+  units: Decimal
+  amount: Decimal
+  executionPrice: Decimal
+  markPrice: Decimal
+  anchorBefore: Decimal
+  anchorAfter: Decimal
+  lotUnitsBefore: Decimal
+  fee: Decimal
+}
+
+type Trade {
+  id: ID!
+  agent: String
+  transactionType: String
+  executionType: String
+  action: Action!
+  harvest: Boolean!
+  ticker: String!
+  assetName: String!
+  assetClass: String!
+  venue: String!
+  method: String
+  quoteTicker: String
+  executedAt: DateTime!
+  executedAtPrecision: String
+  decided: Formula
+  amount: Formula
+  executionPrice: Formula
+  markPrice: Formula
+  anchorBefore: Formula
+  anchorAfter: Formula
+  units: Formula
+  lotUnitsBefore: Formula
+  fee: Fee
+  printed: Printed!
+  slot: Int
+  lots: [ID!]!
+  notes: String
+}
+
+"Sum of flows.units for one ticker in one venue."
+type Position {
+  ticker: String!
+  assetName: String!
+  venue: String!
+  units: Decimal
+  "known, or unknown when an opening event has no units. Then units is null."
+  unitsStatus: String!
+  lastEvent: ID!
+}
+
+type CheckResult { good: Boolean!  problems: [String!]! }
+
+type Query {
+  "Newest first. At most 100."
+  trades(ticker: String, venue: String, harvest: Boolean, first: Int = 20): [Trade!]!
+  trade(id: ID!): Trade
+  positions: [Position!]!
+  "The same check as trade_message.clj. message is the trade message as JSON text. Nothing is saved."
+  checkTradeMessage(message: String!): CheckResult!
+  summarizeThisProject: String!
+}
+
+# Milestone 4 only, after the asset holder says yes:
+# type Mutation { submitTradeMessage(message: String!): SubmitResult! }
