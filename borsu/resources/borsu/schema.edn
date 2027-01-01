@@ -1,0 +1,85 @@
+{:scalars
+ {:DateTime {:parse :scalar/parse-string
+             :serialize :scalar/serialize-string}
+  :Decimal {:parse :scalar/parse-string
+            :serialize :scalar/serialize-string}
+  :Formula {:parse :scalar/parse-string
+            :serialize :scalar/serialize-string}}
+
+ :enums
+ {:Action {:values [:BUY :SELL :FUND :WITHDRAW :RECON :CORRECTION :PENALTY :FX]}}
+
+ :objects
+ {:Fee
+  {:fields {:ticker {:type String}
+            :qty {:type :Formula}}}
+
+  :Printed
+  {:fields {:units {:type :Decimal}
+            :amount {:type :Decimal}
+            :executionPrice {:type :Decimal}
+            :markPrice {:type :Decimal}
+            :anchorBefore {:type :Decimal}
+            :anchorAfter {:type :Decimal}
+            :lotUnitsBefore {:type :Decimal}
+            :fee {:type :Decimal}}}
+
+  :Trade
+  {:fields {:id {:type (non-null ID)}
+            :agent {:type String}
+            :transactionType {:type String}
+            :executionType {:type String}
+            :action {:type (non-null :Action)}
+            :harvest {:type (non-null Boolean)}
+            :ticker {:type (non-null String)}
+            :assetName {:type (non-null String)}
+            :assetClass {:type (non-null String)}
+            :venue {:type (non-null String)}
+            :method {:type String}
+            :quoteTicker {:type String}
+            :executedAt {:type (non-null :DateTime)}
+            :executedAtPrecision {:type String}
+            :decided {:type :Formula}
+            :amount {:type :Formula}
+            :executionPrice {:type :Formula}
+            :markPrice {:type :Formula}
+            :anchorBefore {:type :Formula}
+            :anchorAfter {:type :Formula}
+            :units {:type :Formula}
+            :lotUnitsBefore {:type :Formula}
+            :fee {:type :Fee}
+            :printed {:type (non-null :Printed)}
+            :slot {:type Int}
+            :lots {:type (non-null (list (non-null ID)))}
+            :notes {:type String}}}
+
+  :Position
+  {:fields {:ticker {:type (non-null String)}
+            :assetName {:type (non-null String)}
+            :venue {:type (non-null String)}
+            :units {:type :Decimal}
+            :unitsStatus {:type (non-null String)}
+            :lastEvent {:type (non-null ID)}}}
+
+  :CheckResult
+  {:fields {:good {:type (non-null Boolean)}
+            :problems {:type (non-null (list (non-null String)))}}}
+
+  :Query
+  {:fields
+   {:trades {:type (non-null (list (non-null :Trade)))
+             :args {:ticker {:type String}
+                    :venue {:type String}
+                    :harvest {:type Boolean}
+                    :first {:type Int :default-value 20}}
+             :resolve :query/trades}
+    :trade {:type :Trade
+            :args {:id {:type (non-null ID)}}
+            :resolve :query/trade}
+    :positions {:type (non-null (list (non-null :Position)))
+                :resolve :query/positions}
+    :checkTradeMessage {:type (non-null :CheckResult)
+                        :args {:message {:type (non-null String)}}
+                        :resolve :query/check-trade-message}
+    :summarizeThisProject {:type (non-null String)
+                           :resolve :query/summarize-this-project}}}}}

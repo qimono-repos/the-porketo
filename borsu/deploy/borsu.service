@@ -1,0 +1,30 @@
+# Managed by borsu/deploy/install.sh
+[Unit]
+Description=borsu MCP and GraphQL server
+After=network.target
+StartLimitIntervalSec=60s
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=borsu
+Group=borsu
+WorkingDirectory=/opt/borsu/current
+EnvironmentFile=/etc/borsu/borsu.env
+Environment=BORSU_HOME=/opt/borsu/current
+ExecStart=/opt/borsu/current/bin/borsu
+Restart=on-failure
+RestartSec=5s
+CPUQuota=75%
+MemoryMax=512M
+TasksMax=64
+TimeoutStopSec=30s
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/borsu
+
+[Install]
+WantedBy=multi-user.target

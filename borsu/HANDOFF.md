@@ -140,6 +140,6 @@ Update this table in the same commit, then give the asset holder three sentences
 
 | Milestone | Agent | Date and time | Evidence | Open |
 |---|---|---|---|---|
-| 0 | | | | |
-| 1 | | | | |
-| 2 | | | | |
+| 0 | xai/grok | 1 January 2027, 18:50 Paramaribo time | Looked, changed nothing. Ubuntu 26.10, 2.9 GiB free, Java 21 and Guix Java 25, Clojure 1.12.6, Babashka 1.13.226. `porketo-api` on 8080, nginx on 80 and 443, UFW inactive. Untracked leftover `no-sql/` kept. | |
+| 1 | xai/grok | 1 January 2027, 19:18 Paramaribo time | Loopback `127.0.0.1:8090`. `/health` ok. JVM tests of `trade_message.clj` passed. `check_trade_message` good on the Solana example, and not good with `"0,49"`. Claude MCP connected. | Live book tests wait for the read-only login in `/etc/borsu/borsu.env`. |
+| 2 | xai/grok | 1 January 2027, 19:22 Paramaribo time | `borsu.service` as user `borsu`, restart, second install, rollback. Memory in `deploy/MEMORY.md`. | `/ready` waits for the same login. Milestone 3 needs a decision. |

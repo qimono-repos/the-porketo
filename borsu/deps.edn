@@ -1,0 +1,12 @@
+{:paths ["src" "resources"
+         "../the-porketo/no-sql/the_porketo_db/trade-message"
+         "../the-porketo/SCRIPTS"]
+ :deps {org.clojure/clojure {:mvn/version "1.12.5"}
+        org.mongodb/mongodb-driver-sync {:mvn/version "5.17.0"}
+        com.walmartlabs/lacinia {:mvn/version "1.3.0"}
+        http-kit/http-kit {:mvn/version "2.9.0"}
+        cheshire/cheshire {:mvn/version "6.2.1"}}
+ :aliases
+ {:run {:main-opts ["-m" "borsu.core"]}
+  :test {:extra-paths ["test"]
+         :main-opts ["-m" "borsu.test-runner"]}}}
