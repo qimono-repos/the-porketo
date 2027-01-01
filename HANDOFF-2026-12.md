@@ -1,7 +1,7 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
 **For:** any language model (Claude, ChatGPT, Copilot, DeepSeek, Grok, Kimi, Meta, Mistral, Qwen) or person continuing this work with the asset holder.
-**Written by:** Claude, 29 December 2026. **Last updated:** 31 December, 05:20 Paramaribo time (GMT-3).
+**Written by:** Claude, 29 December 2026. **Last updated:** 1 January 2027, 17:10 Paramaribo time (GMT-3).
 
 **Save one address only, the front door:** <https://raw.githubusercontent.com/qimono-repos/fundamento/trunk/wiki/knowledge-transfer/the-porketo-door.md>. It never changes and always points to the current handoff. **Start every voice with "Read: handoff of" and the "Last updated" time above.**
 
@@ -9,7 +9,9 @@
 
 **State:** the clean-up is finished, every trade is booked and the anchors are set. **Nothing is left to do in December.** If this file and a later receipt disagree, the receipt wins.
 
-**Next step: slot 1, Friday 1 January 2027, 11:30 Paramaribo time.** Only crypto trades that day. US stock markets reopen on Monday 4 January.
+**Done on 1 January, 16:48: the first harvest of 2027.** 15.72948691 ALGO became 1.75 USDT in Binance, at 0.111256, from the big lot. ALGO left: 241.38631957 by calculation (big lot 179.11973940, small lot 62.26658017). **Not booked yet, on purpose:** it is the test case for the new [trade message](the-porketo/no-sql/the_porketo_db/trade-message/README.md) and will be EVT-0072. **Do not harvest the big lot again until its new anchor is set:** the market price seen before the sale is missing. The tables below are still those of 30 December.
+
+**Next step: Solana,** still open from slot 1, then slot 2 at 23:30. Look up live prices first. Only crypto trades on 1 January. US stock markets reopen on Monday 4 January.
 
 **Calendar file for January:** [porketo-january-2027.ics](the-porketo/calendar/porketo-january-2027.ics) ([download page](https://github.com/qimono-repos/the-porketo/blob/trunk/the-porketo/calendar/porketo-january-2027.ics)), in the folder `the-porketo/calendar/`. It holds the two daily slots, 11:30 and 23:30.
 
@@ -173,16 +175,13 @@ At each slot:
 - Some Lemon sales of 30 December were booked as group totals from the cash balance, because the asset holder needs receipts for purchases only: 15.01 for Nextpower, Enphase and Albemarle, 41.39 for the six quantum stocks, 6.34 for Oklo. No receipts are missing.
 - The collection `sheet_history` holds 212 older trades. They do not count towards today's positions.
 - Book only from a receipt, with its exact figures and no rounding. Never book from a plan. Correct a mistake with a new `CORRECTION` event; never edit an old one.
-- **No access to MongoDB?** Write each trade in this form and ask the asset holder to save it for later booking:
-
-```text
-EVT-____ | local date and time | BUY or SELL | harvest yes/no | asset | quantity | price | amount paid or received | fee and its currency | venue | method | order number | slot | amount decided, in units of 0.25
-```
+- **No access to MongoDB?** Hand over each trade as a [trade message](the-porketo/no-sql/the_porketo_db/trade-message/README.md): one JSON block, with the format, a real example and the rules on one page. Plain text: <https://raw.githubusercontent.com/qimono-repos/the-porketo/trunk/the-porketo/no-sql/the_porketo_db/trade-message/README.md>. The booker (Claude today) checks it and books it.
 
 ## 7. Still open
 
 | Question | Recommendation |
 |---|---|
+| New anchor of the big ALGO lot after the harvest of 1 January | Needs the market price Binance showed just before the sale. Anchor = 194.84922631 × that price − 1.75. Do not use the receipt price: it is about 0.8% lower, so the lot would show a gain at once although nothing moved. |
 | An outsider becomes a holding on 1 February? | The experts vote from 25 January. [Proposal](the-porketo/DECISIONS/strategy/2026-12-31-february-newcomer-survey.md) |
 | Two missing chapters: the day of the Anthropic IPO (19 November 2026) and the Take-Two trade | To be told by the asset holder, or taken from the old conversations. Not in the trade book, so receipts win over memory. |
 | Which app buys each outsider? | Not checked. ZEC was held on Robinhood until 29 December. Look at the app's preview before the first purchase. |

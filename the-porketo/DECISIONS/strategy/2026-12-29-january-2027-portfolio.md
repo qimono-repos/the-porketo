@@ -4,6 +4,7 @@
 **Decided by:** Albert (operator), in writing and on a voice call, 2026-12-29 between 19:33 and 20:48 Paramaribo time (GMT-3). Voice transcripts may contain mishearings.
 **Written by:** Claude, so that any person or model can continue from here.
 **Trades done so far (30 December):** all of them, and all are booked (up to EVT-0071). See "Now" in section 4. No receipts are missing.
+**1 January 2027, 16:48:** first harvest, 15.72948691 ALGO for 1.75 USDT (receipt seen). Booking waits, by choice, for the new [trade message](../../no-sql/the_porketo_db/trade-message/README.md). The new anchor of the big lot is open.
 **Supersedes, for January:** November's cadence of 6 slots a day at 1.50 USDC. January runs 2 slots a day at 0.75 USD (section 5a).
 **Unit:** from 1 January 2027, 1 unit = 0.25 USD = π/4, so a slot is 3 units (decision 13). Where a dated note below says "1 unit of 0.75", it uses the unit of 2026.
 

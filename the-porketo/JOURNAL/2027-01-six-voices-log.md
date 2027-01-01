@@ -1,6 +1,6 @@
 # Six voices: decision log, January 2027
 
-**Last updated:** 31 December 2026, 01:50 Paramaribo time (UTC-3). No slot has run yet.
+**Last updated:** 1 January 2027, 17:10 Paramaribo time (UTC-3).
 
 Every slot gets one row, also when nothing is picked. Rules: [daily protocol](../protocols/six-voices-daily.md). Trades are proven by receipts and booked in the trade book; this page is the overview.
 
@@ -8,11 +8,12 @@ Every slot gets one row, also when nothing is picked. Rules: [daily protocol](..
 
 | Slot | Date and time | 1 ALGO/ZEC | 2 ANT/IBM | 3 IONQ/QBTS | 4 FSLR/RGTI | 5 SOL/OKLO | 6 JKS/PAXG | Picked | Done (receipt) |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 1 Jan, 11:30 | | | | | | | | |
+| 1 | 1 Jan, 11:30 (ran late, from 16:13) | H ALGO 1.75 (Meta) | | | | H SOL 0.50 (Claude) | | H ALGO 1.75 | 16:48, 15.72948691 ALGO for 1.75 USDT at 0.111256, fee 0; receipt seen, not booked yet |
 | 2 | 1 Jan, 23:30 | | | | | | | | |
 
 ## Notes for all couples
 
 Newest first: cash per app, new decisions, corrections, questions.
 
+- 1 January, 17:10: trades are handed over as a [trade message](../no-sql/the_porketo_db/trade-message/README.md). Before a harvest, write down the market price: the new anchor needs it. Binance now also holds the 1.75 USDT of the harvest. The 0.75 USD of slot 1 is not invested yet and carries forward.
 - 31 December: cash is Lemon 25.63, Binance 10.20, Robinhood 14.16 (read from the apps on 30 December).

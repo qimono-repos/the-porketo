@@ -18,6 +18,7 @@ columns. `trades` keeps those columns and merges the two books with `assetClass`
 
 - `trades.validator.json` — the `$jsonSchema` validator (strict, rejects bad inserts).
 - `setup.mongosh.js` — creates or updates the collection, validator and indexes. Idempotent.
+- [`trade-message/`](trade-message/README.md) — how an AI teammate without MongoDB access hands over a trade, and the script that turns it into a document.
 - `example-trade.json` — one illustrative document (not a real fill).
 
 ## Setup state (2026-10-31)
