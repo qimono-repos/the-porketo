@@ -1,6 +1,6 @@
 # Trade message, version 2: how a trade reaches the book
 
-**In force from 1 January 2027, 18:30 Paramaribo time. It replaces version 1.** This page is enough: you need to read GitHub, nothing else. You never need MongoDB or a password.
+**In force from 1 January 2027, 18:13 Paramaribo time. It replaces version 1.** This page is enough: you need to read GitHub, nothing else. You never need MongoDB or a password.
 
 ```text
 receipt -> teammate or form writes a trade message -> booker checks it, adds the rest -> trade book (trades_v2)

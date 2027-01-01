@@ -18,7 +18,7 @@ How long the conversation takes, and on what. Paramaribo time. A step starts wit
 
 **Where the time went, 16:13 to 18:08 (115 minutes):** review 23, trading and booking 45 (two harvests), building the process 47.
 
-**What to learn:** two harvests earned 2.25 USD and needed seven screenshots. A form with five inputs would remove most of that.
+**What to learn:** two harvests moved 2.25 USDT to the pocket and needed seven screenshots. A form with five inputs would remove most of that.
 
 ## Still open today
 
