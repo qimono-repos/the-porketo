@@ -1,7 +1,7 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
 **For:** any language model (Claude, ChatGPT, Copilot, DeepSeek, Grok, Kimi, Meta, Mistral, Qwen) or person continuing this work with the asset holder.
-**Written by:** Claude, 29 December 2026. **Last updated:** 1 January 2027, 17:10 Paramaribo time (GMT-3).
+**Written by:** Claude, 29 December 2026. **Last updated:** 1 January 2027, 17:20 Paramaribo time (GMT-3).
 
 **Save one address only, the front door:** <https://raw.githubusercontent.com/qimono-repos/fundamento/trunk/wiki/knowledge-transfer/the-porketo-door.md>. It never changes and always points to the current handoff. **Start every voice with "Read: handoff of" and the "Last updated" time above.**
 
@@ -9,7 +9,7 @@
 
 **State:** the clean-up is finished, every trade is booked and the anchors are set. **Nothing is left to do in December.** If this file and a later receipt disagree, the receipt wins.
 
-**Done on 1 January, 16:48: the first harvest of 2027.** 15.72948691 ALGO became 1.75 USDT in Binance, at 0.111256, from the big lot. ALGO left: 241.38631957 by calculation (big lot 179.11973940, small lot 62.26658017). **Not booked yet, on purpose:** it is the test case for the new [trade message](the-porketo/no-sql/the_porketo_db/trade-message/README.md) and will be EVT-0072. **Do not harvest the big lot again until its new anchor is set:** the market price seen before the sale is missing. The tables below are still those of 30 December.
+**Done on 1 January, 16:48: the first harvest of 2027.** 15.72948691 ALGO became 1.75 USDT in Binance, at 0.111256, from the big lot. ALGO left: 241.38631957 by calculation (big lot 179.11973940, small lot 62.26658017). **Not booked yet, on purpose:** it is the test case for the new [trade message](the-porketo/no-sql/the_porketo_db/trade-message/README.md) and will be EVT-0072. **New anchor of the big lot: 20.11** (194.84922631 × 0.1122 − 1.75; market price read on the Binance screen at 16:47). The small lot keeps 7.30. For the next gain use the market price again, not the Convert price, which is about 0.8% lower. The tables below are still those of 30 December.
 
 **Next step: Solana,** still open from slot 1, then slot 2 at 23:30. Look up live prices first. Only crypto trades on 1 January. US stock markets reopen on Monday 4 January.
 
@@ -156,7 +156,7 @@ At each slot:
 | IonQ | 4.23 and 75.33 | two lots: the old one, and the 2.196483516 shares of 30 December. Harvested separately |
 | First Solar | 12.94 | one lot, everything paid (9.96 + 2.98) |
 | Jinko | 12.06 | the amount paid |
-| Algorand | 20.69 and 7.30 | two lots, harvested separately |
+| Algorand | 20.69 and 7.30 | two lots, harvested separately. The first is 20.11 since the harvest of 1 January |
 | Solana | 8.91, 8.21 and 7.64 | three lots: 0.14996892, 0.13778632 and 0.12829162 SOL |
 
 **Do not mix the two yardsticks.** To buy, look at the market's 2-month high and the news. To harvest, look at the lot's own anchor. To know whether a position is in profit, look at what was paid.
@@ -181,7 +181,6 @@ At each slot:
 
 | Question | Recommendation |
 |---|---|
-| New anchor of the big ALGO lot after the harvest of 1 January | Needs the market price Binance showed just before the sale. Anchor = 194.84922631 × that price − 1.75. Do not use the receipt price: it is about 0.8% lower, so the lot would show a gain at once although nothing moved. |
 | An outsider becomes a holding on 1 February? | The experts vote from 25 January. [Proposal](the-porketo/DECISIONS/strategy/2026-12-31-february-newcomer-survey.md) |
 | Two missing chapters: the day of the Anthropic IPO (19 November 2026) and the Take-Two trade | To be told by the asset holder, or taken from the old conversations. Not in the trade book, so receipts win over memory. |
 | Which app buys each outsider? | Not checked. ZEC was held on Robinhood until 29 December. Look at the app's preview before the first purchase. |
