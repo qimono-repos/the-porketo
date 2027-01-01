@@ -18,6 +18,7 @@
 - [Network fee covered](https://robinhood.com/us/en/support/articles/covered-network-fees-robinhood-wallet/) for swaps of 0.50 USD or more, when that fee is 5 USD or less. An October copy gave 31 December 2026 as the end. The page no longer shows a date, but Robinhood may stop without notice.
 - Not covered: transfers out, bridge fees, and opening a new Solana token account (about 0.00075 SOL, calculated).
 - Measured on 29 December: 10 USDT on Ethereum became 9.89565 USDC on Solana, without needing ETH.
+- Measured on 1 January 2027: a swap of 0.50 USD showed a network fee of "<0.01 USD" instead of 0.00, and the wallet fell 0.0000142 SOL (under 0.1 cent) more than the order. So the free network fee may have ended, at almost no cost. Receiving USDT on Solana for the first time added no visible account charge.
 
 ## Binance
 

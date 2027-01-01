@@ -1,6 +1,6 @@
 # Six voices: decision log, January 2027
 
-**Last updated:** 1 January 2027, 17:30 Paramaribo time (UTC-3).
+**Last updated:** 1 January 2027, 17:37 Paramaribo time (UTC-3).
 
 Every slot gets one row, also when nothing is picked. Rules: [daily protocol](../protocols/six-voices-daily.md). Trades are proven by receipts and booked in the trade book; this page is the overview.
 
@@ -8,7 +8,7 @@ Every slot gets one row, also when nothing is picked. Rules: [daily protocol](..
 
 | Slot | Date and time | 1 ALGO/ZEC | 2 ANT/IBM | 3 IONQ/QBTS | 4 FSLR/RGTI | 5 SOL/OKLO | 6 JKS/PAXG | Picked | Done (receipt) |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 1 Jan, 11:30 (ran late, from 16:13) | H ALGO 1.75 (Meta) | | | | H SOL 0.50 (Claude) | | H ALGO 1.75 | 16:48, 15.72948691 ALGO for 1.75 USDT at 0.111256, fee 0; new anchor 20.11 (market price 0.1122); EVT-0072 |
+| 1 | 1 Jan, 11:30 (ran late, from 16:13) | H ALGO 1.75 (Meta) | | | | H SOL 0.50 (Claude) | | H ALGO 1.75, H SOL 0.50 | 16:48, 15.72948691 ALGO for 1.75 USDT at 0.111256, fee 0; new anchor 20.11 (market price 0.1122); EVT-0072. 17:28, 0.00826784 SOL for 0.495927 USDT; new anchor 24.71 (market price 60.58); EVT-0073 |
 | 2 | 1 Jan, 23:30 | | | | | | | | |
 
 ## Notes for all couples

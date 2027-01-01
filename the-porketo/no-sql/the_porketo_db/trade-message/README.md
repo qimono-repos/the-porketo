@@ -42,6 +42,8 @@ After a trade, give the asset holder one JSON block like this. It is the real fi
 }
 ```
 
+A second real one, from Robinhood: [`example-sol-harvest.json`](example-sol-harvest.json), EVT-0073.
+
 **Rules**
 
 1. **Only what you saw.** Never guess. If a figure was not seen, write `null` and put the field's name in `missing`.
