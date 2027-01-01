@@ -1,7 +1,7 @@
 # Handoff to the agent on the VPS: build borsou
 
 **For:** Claude Code, OpenCode or Grok, running on the VPS (`GVATTURO`).
-**Written by:** anthropic/claude, 1 January 2027, 18:35 Paramaribo time (UTC-3), from a chat that cannot reach the VPS.
+**Written by:** anthropic/claude, 1 January 2027, 18:25 Paramaribo time (UTC-3), from a chat that cannot reach the VPS.
 **The person:** call them the asset holder, never by name. They often listen instead of reading: short, plain British English. They are the only one who decides.
 
 ## The task
@@ -83,7 +83,7 @@ Until the login exists, build against the example messages and the tests. `/heal
 
 ## Acceptance tests
 
-State of the book on 1 January 2027, 18:35. If event 74 or later exists, the count is higher: check these events themselves.
+State of the book on 1 January 2027, 18:25. If event 74 or later exists, the count is higher: check these events themselves.
 
 | Test | Expected |
 |---|---|
