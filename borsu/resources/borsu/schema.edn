@@ -7,7 +7,7 @@
             :serialize :scalar/serialize-string}}
 
  :enums
- {:Action {:values [:BUY :SELL :FUND :WITHDRAW :RECON :CORRECTION :PENALTY :FX]}}
+ {:Action {:values [:ORDER :BUY :SELL :CANCEL :FUND :WITHDRAW :RECON :CORRECTION :PENALTY :FX]}}
 
  :objects
  {:Fee

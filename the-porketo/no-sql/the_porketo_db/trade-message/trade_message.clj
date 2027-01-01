@@ -74,19 +74,25 @@
   [{:keys [printed harvest action missing agent transactionType executionType ticker] :as m}]
   (or
    (seq (against @schema "message" m))
-   (let [{:keys [units amount executionPrice fee markPrice]} printed
+   (let [{:keys [units amount executionPrice fee markPrice orderAmount]} printed
+         order? (= action "ORDER"), cancel? (= action "CANCEL"), waits? (or order? cancel?)
          [u a x] (map exact [units amount executionPrice])
-         nulls (cond-> #{} (nil? executionPrice) (conj "executionPrice") (nil? fee) (conj "fee")
+         nulls (cond-> #{} (and (not waits?) (nil? executionPrice)) (conj "executionPrice") (and (not waits?) (nil? fee)) (conj "fee")
                        (and harvest (nil? markPrice)) (conj "markPrice"))]
      (remove nil?
              [(when-not (try (OffsetDateTime/parse (:executedAt m)) (catch Exception _ nil)) "executedAt: not a real date")
               (when-not (@tickers ticker) (str "ticker: " ticker " is not in tickers.json"))
-              (when (and harvest (= action "BUY")) "harvest: a BUY is never a harvest")
+              (when (and harvest (not= action "SELL")) "harvest: only a SELL can be a harvest")
+              (when (and waits? units) "units: nothing was bought yet, so null")
+              (when (and (not waits?) (nil? units)) "units: needed for a BUY or a SELL")
+              (when (and cancel? (nil? (:order m))) "order: which ORDER does this close?")
+              (when (and (:order m) (not (#{"BUY" "CANCEL"} action))) "order: only for a BUY or a CANCEL")
+              (when (and orderAmount (nil? (:order m))) "orderAmount: only together with order")
               (when-let [n (seq (remove (set missing) nulls))] (str "missing: also list " (str/join ", " n)))
               (when-let [n (seq (filter #(some? (get printed (keyword %))) missing))] (str "missing: these have a value: " (str/join ", " n)))
-              (when (and x (> (abs (- (* u x) a)) (max (* a 15/1000) 1/100)))
+              (when (and x u (> (abs (- (* u x) a)) (max (* a 15/1000) 1/100)))
                 (str "units × price is " (plain (cents (* u x))) ", but the amount is " amount))
-              (when (and (:lotUnitsBefore printed) (> u (exact (:lotUnitsBefore printed)))) "units: more than the lot holds")
+              (when (and u (:lotUnitsBefore printed) (> u (exact (:lotUnitsBefore printed)))) "units: more than the lot holds")
               (when (not= (= transactionType "carbon") (= agent "human/asset-holder")) "agent: human/asset-holder goes with carbon, and only with carbon")
               (when (and (= transactionType "app-order") (not= executionType "limit")) "executionType: an app-order is a limit")
               (when (and (= transactionType "app-scheduled") (not (#{"scheduled" "recurring"} executionType))) "executionType: an app-scheduled trade is scheduled or recurring")]))))
@@ -103,14 +109,25 @@
   "A good message and its number -> the document for trades_v2."
   [{:keys [printed action harvest ticker quoteTicker] :as m} id]
   (when-let [p (seq (problems m))] (throw (ex-info (str/join "\n" p) {})))
-  (let [{:keys [units amount executionPrice markPrice lotUnitsBefore anchorBefore fee]} printed
+  (let [{:keys [units amount executionPrice markPrice lotUnitsBefore anchorBefore fee orderAmount]} printed
         buy?  (= action "BUY")
-        _     (when-not (or buy? anchorBefore) (throw (ex-info "printed.anchorBefore: look it up in the book first" {})))
+        sell? (= action "SELL")
+        _     (when (and sell? (nil? anchorBefore)) (throw (ex-info "printed.anchorBefore: look it up in the book first" {})))
+        _     (when (and (:order m) (nil? orderAmount)) (throw (ex-info "printed.orderAmount: look it up in the ORDER first" {})))
         after (cond buy? amount
                     (and harvest markPrice lotUnitsBefore) (plain (apply new-anchor (map exact [lotUnitsBefore markPrice amount]))))
         when* (OffsetDateTime/parse (:executedAt m))
         sign  (fn [out? s] (str (when out? "-") s))
-        usd   (sign buy? amount)]
+        ;; The two sides. cash: the free money. on-order: set aside for an order.
+        ;; In every event usd = cash + on-order, and a closed order adds up to 0.
+        a     (exact amount), o (or (exact orderAmount) 0)
+        [cash on-order] (case action
+                          "ORDER"  [(- a) a]
+                          "BUY"    [(- o a) (- o)]
+                          "CANCEL" [a (- o)]
+                          "SELL"   [a 0])
+        usd   (if (:order m) (plain (+ cash on-order)) (case action "ORDER" "0" "BUY" (str "-" amount) amount))
+        cash  (if (:order m) (plain cash) (sign (not sell?) amount))]
     (array-map
      :_id id :schema "trade/2"
      :agent (:agent m) :transactionType (:transactionType m) :executionType (:executionType m)
@@ -124,16 +141,18 @@
      :amount (formula true amount)
      :executionPrice (formula true executionPrice)
      :markPrice (formula true markPrice)
-     :anchorBefore (when-not buy? (formula true anchorBefore))
+     :anchorBefore (when sell? (formula true anchorBefore))
      :anchorAfter (formula true after)
      :units (formula false units)
      :lotUnitsBefore (formula false lotUnitsBefore)
      :fee (when fee {:ticker (:ticker fee) :qty (formula (dollars (:ticker fee)) (:qty fee))})
      :printed (some-vals (array-map :units (dec128 units) :amount (dec128 amount) :executionPrice (dec128 executionPrice)
-                                    :markPrice (dec128 markPrice) :anchorBefore (when-not buy? (dec128 anchorBefore)) :anchorAfter (dec128 after)
-                                    :lotUnitsBefore (dec128 lotUnitsBefore) :fee (dec128 (:qty fee))))
-     :flows {:units (dec128 (sign (not buy?) units)) :usd (dec128 usd)
-             :usdc (dec128 (if (= quoteTicker "USDC") usd "0")) :usdt (dec128 (if (= quoteTicker "USDT") usd "0"))}
+                                    :markPrice (dec128 markPrice) :anchorBefore (when sell? (dec128 anchorBefore)) :anchorAfter (dec128 after)
+                                    :lotUnitsBefore (dec128 lotUnitsBefore) :orderAmount (dec128 orderAmount) :fee (dec128 (:qty fee))))
+     :flows {:units (dec128 (if units (sign sell? units) "0")) :usd (dec128 usd)
+             :usdc (dec128 (if (= quoteTicker "USDC") cash "0")) :usdt (dec128 (if (= quoteTicker "USDT") cash "0"))
+             :onOrder (dec128 (plain on-order))}
+     :order (:order m) :runsAt (some-> (:runsAt m) OffsetDateTime/parse date)
      :slot (:slot m) :lots (:lots m []) :relatedEvents [] :venueOrderId (:venueOrderId m)
      :source (:source m) :missing (:missing m) :notes (:notes m "")
      :bookedAt (date (.atOffset (Instant/now) ZoneOffset/UTC)) :bookedBy "trade_message.clj")))

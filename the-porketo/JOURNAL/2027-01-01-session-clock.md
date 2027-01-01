@@ -17,7 +17,8 @@ How long the conversation takes, and on what. Paramaribo time. A step starts wit
 | 18:08 | 16 | Version 2 built, `trades_v2` filled and checked | 73 events, no differences |
 | 18:24 | 65 | borsu: handoff, name, then built on the VPS by Grok | milestones 1 and 2, live book still waits for its login |
 | 19:29 | 39 | What to invest | First Solar 1.50, scheduled for Monday |
-| 20:08 | open | Booking opened to every teammate | |
+| 20:08 | 7 | Booking opened to every teammate | no gatekeeper |
+| 20:15 | open | Orders get two sides in the book | EVT-0074 |
 
 **Where the time went, 16:13 to 18:08 (115 minutes):** review 23, trading and booking 45 (two harvests), building the process 47.
 

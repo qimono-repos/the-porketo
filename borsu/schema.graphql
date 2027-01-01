@@ -6,7 +6,7 @@ scalar DateTime
 scalar Decimal
 scalar Formula
 
-enum Action { BUY SELL FUND WITHDRAW RECON CORRECTION PENALTY FX }
+enum Action { ORDER BUY SELL CANCEL FUND WITHDRAW RECON CORRECTION PENALTY FX }
 
 type Fee { ticker: String!  qty: Formula }
 

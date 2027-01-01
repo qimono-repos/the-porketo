@@ -123,6 +123,8 @@ Suggested address: `https://qimono.online/borsu/`, with `/mcp` and `/graphql` be
 
 ## Booking through borsu (milestone 4)
 
+**New on 1 January 2027, 20:20:** two more actions, `ORDER` and `CANCEL`, and the field `flows.onOrder` ([two sides, two events](../the-porketo/no-sql/the_porketo_db/trade-message/README.md#orders-that-wait-two-sides-two-events)). Both are already in the GraphQL schemas; redeploy, because EVT-0074 is an `ORDER`. When `submit_trade_message` gets a `BUY` or `CANCEL` with `order`, it takes `orderAmount` from that event and refuses if the order is already closed. Please add `order`, `runsAt` and `flows` to the GraphQL type, and a tool that lists open orders.
+
 **Changed on 1 January 2027, 20:08, by the asset holder: any teammate may book.** So `submit_trade_message` writes straight into `trades_v2`. There is no inbox and no approval by another model. It may be built on loopback, without waiting for milestone 3.
 
 It does what [the booking steps](../the-porketo/no-sql/the_porketo_db/trade-message/README.md#booking-any-teammate-may-do-it) say: check the message, fill in the lot and the anchor of a sale from the book, take the next event number, insert, read back, and return the event. If the number is taken, try the next one. The same message sent twice must not make two events: compare ticker, venue, time, units and amount first, and return the existing event.

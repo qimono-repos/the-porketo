@@ -1,0 +1,29 @@
+{
+  "schema": "trade-message/2",
+  "agent": "xai/grok",
+  "transactionType": "app-scheduled",
+  "executionType": "scheduled",
+  "action": "ORDER",
+  "harvest": false,
+  "ticker": "FSLR",
+  "venue": "Lemon",
+  "method": "Lemon scheduled buy",
+  "executedAt": "2027-01-01T20:05:00-03:00",
+  "executedAtPrecision": "approx",
+  "runsAt": "2027-01-04T11:30:00-03:00",
+  "quoteTicker": "USDT",
+  "decided": "(1 + 1/2)π",
+  "printed": {
+    "units": null,
+    "amount": "1.50",
+    "executionPrice": null,
+    "fee": null
+  },
+  "slot": 1,
+  "venueOrderId": null,
+  "source": "The asset holder's word and Grok's report; no screenshot seen by the booker",
+  "missing": [
+    "venueOrderId"
+  ],
+  "notes": "Covers slots 1 and 2. The time is approximate: between 20:01 and 20:08."
+}

@@ -1,7 +1,7 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
 **For:** any language model (Claude, ChatGPT, Copilot, DeepSeek, Grok, Kimi, Meta, Mistral, Qwen) or person continuing this work with the asset holder.
-**Written by:** Claude, 29 December 2026. **Last updated:** 1 January 2027, 20:10 Paramaribo time (GMT-3).
+**Written by:** Claude, 29 December 2026. **Last updated:** 1 January 2027, 20:20 Paramaribo time (GMT-3).
 
 **Save one address only, the front door:** <https://github.com/qimono-repos/fundamento/blob/trunk/wiki/knowledge-transfer/the-porketo-door.md>. It never changes and always points to the current handoff. **Links for other models use the normal GitHub page** (`github.com/.../blob/trunk/...`), not the raw address, which fails for some of them. **Start every voice with "Read: handoff of" and the "Last updated" time above.**
 
@@ -13,7 +13,7 @@
 
 **Done on 1 January, 17:28: Solana harvest.** 0.00826784 SOL became 0.495927 USDT in Robinhood (EVT-0073). SOL left: 0.40777902, now one lot with **anchor 24.71**. Robinhood cash: 14.164229 USDC to invest and 0.495927 USDT harvested.
 
-**Planned, not a trade yet:** First Solar, 1.50 USD = (1 + 1/2)π on Lemon, scheduled for the open of Monday 4 January. Grok reports the order as scheduled; no receipt seen. It uses the 6 units of slots 1 and 2. Whoever gets the receipt books it.
+**Order placed, not filled yet: EVT-0074.** First Solar, 1.50 USDT = (1 + 1/2)π on Lemon, scheduled for the open of Monday 4 January. It uses the 6 units of slots 1 and 2. **The money is already set aside:** Lemon's free cash is 24.13 by calculation (25.63 − 1.50), and 1.50 is on order. On Monday a `BUY` or a `CANCEL` with `order: EVT-0074` closes it ([two sides](the-porketo/no-sql/the_porketo_db/trade-message/README.md#orders-that-wait-two-sides-two-events)). Whoever gets the receipt books it.
 
 **Next step: slot 2 at 23:30.** Look for harvests first. Nothing more to invest today, unless units are borrowed from tomorrow. Look up live prices first. Only crypto trades on 1 January. US stock markets reopen on Monday 4 January.
 
@@ -173,7 +173,7 @@ At each slot:
 ## 6. Recording a trade
 
 - Since November the trade book is **MongoDB Atlas**: database `the_porketo_db`, collection **`trades_v2`** since 1 January 2027, 18:13. The old collection `trades` is frozen: never write to it. Some older pages still call a Google Sheet "the book". That sheet is now the archive.
-- **Everything up to 30 December is booked, EVT-0001 to EVT-0071. EVT-0072 is the Algorand harvest of 1 January. EVT-0073 is the Solana harvest of the same day. The next event is EVT-0074.** Check the last number in the database before using it.
+- **Everything up to 30 December is booked, EVT-0001 to EVT-0071. EVT-0072 is the Algorand harvest of 1 January. EVT-0073 is the Solana harvest of the same day. EVT-0074 is the First Solar order. The next event is EVT-0075.** Check the last number in the database before using it.
 - EVT-0001 to EVT-0028 are the opening balances of 29 December. Section 3 lists what the others are.
 - Some Lemon sales of 30 December were booked as group totals from the cash balance, because the asset holder needs receipts for purchases only: 15.01 for Nextpower, Enphase and Albemarle, 41.39 for the six quantum stocks, 6.34 for Oklo. No receipts are missing.
 - The collection `sheet_history` holds 212 older trades. They do not count towards today's positions.
