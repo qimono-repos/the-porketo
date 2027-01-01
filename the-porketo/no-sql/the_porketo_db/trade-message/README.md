@@ -10,7 +10,7 @@ receipt -> teammate writes a trade message (JSON) -> asset holder pastes it to t
 
 ## If you are the teammate
 
-After a trade, give the asset holder one JSON block like this. It is the real first harvest of 2027:
+After a trade, give the asset holder one JSON block like this. It is the real first harvest of 2027, written by Meta and booked as EVT-0072:
 
 ```json
 {
@@ -34,10 +34,10 @@ After a trade, give the asset holder one JSON block like this. It is the real fi
   "lots": ["EVT-0017", "EVT-0030"],
   "lotUnitsBefore": "194.84922631",
   "anchorBefore": "20.69",
-  "markPrice": null,
+  "markPrice": "0.1122",
   "venueOrderId": null,
   "source": "Binance receipt screenshot, and the trade time read by Meta",
-  "missing": ["markPrice"],
+  "missing": [],
   "notes": "First harvest of 2027. Settled at 16:48:48."
 }
 ```

@@ -1,7 +1,7 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
 **For:** any language model (Claude, ChatGPT, Copilot, DeepSeek, Grok, Kimi, Meta, Mistral, Qwen) or person continuing this work with the asset holder.
-**Written by:** Claude, 29 December 2026. **Last updated:** 1 January 2027, 17:25 Paramaribo time (GMT-3).
+**Written by:** Claude, 29 December 2026. **Last updated:** 1 January 2027, 17:30 Paramaribo time (GMT-3).
 
 **Save one address only, the front door:** <https://github.com/qimono-repos/fundamento/blob/trunk/wiki/knowledge-transfer/the-porketo-door.md>. It never changes and always points to the current handoff. **Links for other models use the normal GitHub page** (`github.com/.../blob/trunk/...`), not the raw address, which fails for some of them. **Start every voice with "Read: handoff of" and the "Last updated" time above.**
 
@@ -9,7 +9,7 @@
 
 **State:** the clean-up is finished, every trade is booked and the anchors are set. **Nothing is left to do in December.** If this file and a later receipt disagree, the receipt wins.
 
-**Done on 1 January, 16:48: the first harvest of 2027.** 15.72948691 ALGO became 1.75 USDT in Binance, at 0.111256, from the big lot. ALGO left: 241.38631957 by calculation (big lot 179.11973940, small lot 62.26658017). **Not booked yet, on purpose:** it is the test case for the new [trade message](the-porketo/no-sql/the_porketo_db/trade-message/README.md) and will be EVT-0072. **New anchor of the big lot: 20.11** (194.84922631 × 0.1122 − 1.75; market price read on the Binance screen at 16:47). The small lot keeps 7.30. For the next gain use the market price again, not the Convert price, which is about 0.8% lower. The tables below are still those of 30 December.
+**Done on 1 January, 16:48: the first harvest of 2027.** 15.72948691 ALGO became 1.75 USDT in Binance, at 0.111256, from the big lot. ALGO left: 241.38631957 by calculation (big lot 179.11973940, small lot 62.26658017). **Booked as EVT-0072,** from the first [trade message](the-porketo/no-sql/the_porketo_db/trade-message/README.md), written by Meta. **New anchor of the big lot: 20.11** (194.84922631 × 0.1122 − 1.75; market price read on the Binance screen at 16:47). The small lot keeps 7.30. For the next gain use the market price again, not the Convert price, which is about 0.8% lower. The tables below are still those of 30 December.
 
 **Next step: Solana,** still open from slot 1, then slot 2 at 23:30. Look up live prices first. Only crypto trades on 1 January. US stock markets reopen on Monday 4 January.
 
@@ -169,7 +169,7 @@ At each slot:
 ## 6. Recording a trade
 
 - Since November the trade book is **MongoDB Atlas**: database `the_porketo_db`, collection `trades`. Some older pages still call a Google Sheet "the book". That sheet is now the archive.
-- **Everything up to 30 December is booked, EVT-0001 to EVT-0071. The next event is EVT-0072.** Check the last number in the database before using it.
+- **Everything up to 30 December is booked, EVT-0001 to EVT-0071. EVT-0072 is the Algorand harvest of 1 January. The next event is EVT-0073.** Check the last number in the database before using it.
 - EVT-0001 to EVT-0028 are the opening balances of 29 December. Section 3 lists what the others are.
 - Some Lemon sales of 30 December were booked as group totals from the cash balance, because the asset holder needs receipts for purchases only: 15.01 for Nextpower, Enphase and Albemarle, 41.39 for the six quantum stocks, 6.34 for Oklo. No receipts are missing.
 - The collection `sheet_history` holds 212 older trades. They do not count towards today's positions.
