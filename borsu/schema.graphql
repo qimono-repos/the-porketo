@@ -1,4 +1,4 @@
-# borsou: GraphQL contract, version 2 of the trade book. Draft for the builder.
+# borsu: GraphQL contract, version 2 of the trade book. Draft for the builder.
 # Formula is exact text. Money carries π (1 USD = π): "(1/2)π". Quantities do not: "25837/3125000".
 # Decimal is text, never a JSON number. null means unknown, never zero.
 

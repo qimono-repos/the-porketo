@@ -1,4 +1,4 @@
-# Handoff to the agent on the VPS: build borsou
+# Handoff to the agent on the VPS: build borsu
 
 **For:** Claude Code, OpenCode or Grok, running on the VPS (`GVATTURO`).
 **Written by:** anthropic/claude, 1 January 2027, 18:25 Paramaribo time (UTC-3), from a chat that cannot reach the VPS.
@@ -6,7 +6,7 @@
 
 ## The task
 
-Build and run **borsou**: one small Clojure server that reads the trade book and offers it as **MCP** and as **GraphQL**. The name and the language are set by [P14](https://github.com/qimono-repos/fundamento/blob/trunk/wiki/policies/P14-mcp-out-of-the-box.md) (group `borso` + `u`, written in a Lisp).
+Build and run **borsu**: one small Clojure server that reads the trade book and offers it as **MCP** and as **GraphQL**. The name is Esperanto: the root `bors-`, with `-o` for the noun (*borso*, the exchange) and `-u` for the command form (*borsu*, "do it!"). **The `-u` replaces the ending, it is not added to it.** [P14](https://github.com/qimono-repos/fundamento/blob/trunk/wiki/policies/P14-mcp-out-of-the-box.md) sets the rule and the language, a Lisp; its table still says `borsou`, which is a mistake.
 
 Work in milestones. **Stop after each one, show the evidence, and wait for a yes.**
 
@@ -55,12 +55,12 @@ Report: free memory and disk, `java -version`, `clojure --version`, `bb --versio
 
 - **One service layer, two doors.** MCP and GraphQL call the same functions. No calculation lives in a door.
 - **Suggested libraries:** the MongoDB Java sync driver, Lacinia for GraphQL, a small HTTP server such as http-kit, Cheshire for JSON. Look up current versions and pin them in `deps.edn`. Fewer is better.
-- **Files:** `borsou/deps.edn`, `borsou/src/borsou/`, `borsou/test/borsou/`, `borsou/README.md`, `borsou/deploy/`.
+- **Files:** `borsu/deps.edn`, `borsu/src/borsu/`, `borsu/test/borsu/`, `borsu/README.md`, `borsu/deploy/`.
 - **Routes:** `GET /health` (process only), `GET /ready` (MongoDB ping), `POST /graphql`, `POST /mcp` (streamable HTTP, without sessions). Read the current MCP specification before writing this: do not do it from memory.
 
 | MCP tool | Does |
 |---|---|
-| `borsou_howto` | answers topics; `summarize_this_project` comes first and works offline |
+| `borsu_howto` | answers topics; `summarize_this_project` comes first and works offline |
 | `list_trades` | filters: ticker, venue, harvest, first (at most 100) |
 | `get_trade` | one event by number |
 | `list_positions` | units per ticker and venue |
@@ -70,7 +70,7 @@ Also offer the MCP prompt `summarize_this_project`. `check_trade_message` uses [
 
 ## The database login
 
-The asset holder creates it in Atlas: a user for borsou with the built-in role **`read` on `the_porketo_db` only**. They type the connection string into the file themselves, with `sudoedit /etc/borsou/borsou.env`. **Never ask for it in the chat, print it, log it or commit it.** Network access in Atlas: the VPS address only, never `0.0.0.0/0`.
+The asset holder creates it in Atlas: a user for borsu with the built-in role **`read` on `the_porketo_db` only**. They type the connection string into the file themselves, with `sudoedit /etc/borsu/borsu.env`. **Never ask for it in the chat, print it, log it or commit it.** Network access in Atlas: the VPS address only, never `0.0.0.0/0`.
 
 ```text
 MONGODB_URI=
@@ -96,18 +96,18 @@ State of the book on 1 January 2027, 18:25. If event 74 or later exists, the cou
 | `check_trade_message` with `example-sol-harvest.json` | good, no problems |
 | The same with `"amount": "0,49"` | not good, and it says why |
 | GraphQL and MCP for the same trade | the same values |
-| `ss -ltnp` | borsou listens on `127.0.0.1` only |
-| A write with borsou's database login | refused by MongoDB |
+| `ss -ltnp` | borsu listens on `127.0.0.1` only |
+| A write with borsu's database login | refused by MongoDB |
 
 Try it with a real client on the VPS:
 
 ```bash
-claude mcp add --transport http borsou http://127.0.0.1:8090/mcp
+claude mcp add --transport http borsu http://127.0.0.1:8090/mcp
 ```
 
 ## The service (milestone 2)
 
-A systemd unit `borsou.service`, with its own user without a shell, `Restart=on-failure`, `MemoryMax=512M`, `CPUQuota=75%`, `NoNewPrivileges`, `ProtectSystem=strict`, `ProtectHome=true`. The environment file belongs to root, group borsou, mode 0640. Releases in a folder each, with a `current` link, so that rollback is one command. Put the install script in `borsou/deploy/` and make it safe to run twice. Measure memory before and after, and write it down.
+A systemd unit `borsu.service`, with its own user without a shell, `Restart=on-failure`, `MemoryMax=512M`, `CPUQuota=75%`, `NoNewPrivileges`, `ProtectSystem=strict`, `ProtectHome=true`. The environment file belongs to root, group borsu, mode 0640. Releases in a folder each, with a `current` link, so that rollback is one command. Put the install script in `borsu/deploy/` and make it safe to run twice. Measure memory before and after, and write it down.
 
 Leave `porketo-api` running. Whether to retire it is a decision for later.
 
@@ -115,11 +115,11 @@ Leave `porketo-api` running. Whether to retire it is a decision for later.
 
 Do not choose these yourself. Present them with a recommendation.
 
-1. **Is this VPS allowed to serve the book to the outside?** The decision of 3 October 2026 calls it the private vault, with no public web ports. Nginx has been public on it since 11 December. Opening borsou changes that decision, so it needs a clear yes and a note in `the-porketo/DECISIONS/`.
+1. **Is this VPS allowed to serve the book to the outside?** The decision of 3 October 2026 calls it the private vault, with no public web ports. Nginx has been public on it since 11 December. Opening borsu changes that decision, so it needs a clear yes and a note in `the-porketo/DECISIONS/`.
 2. **How do clients log in?** Suggestion: one long random token for each client, sent as a bearer token, so that one can be removed without touching the others. Some chat apps only accept OAuth for MCP. Check each client.
 3. **Who can connect at all?** Nginx accepts post-quantum key exchange only, and the policy forbids a classical fallback. Some phones and cloud chat services may fail. **Test each one and report. Never weaken TLS to make a client work.** An SSH tunnel works for the computers of the fleet.
 
-Suggested address: `https://qimono.online/borsou/`, with `/mcp` and `/graphql` behind it. Validate with `nginx -t` before a reload, and keep a copy of the working configuration.
+Suggested address: `https://qimono.online/borsu/`, with `/mcp` and `/graphql` behind it. Validate with `nginx -t` before a reload, and keep a copy of the working configuration.
 
 ## Later (milestone 4)
 
@@ -127,7 +127,7 @@ Suggested address: `https://qimono.online/borsou/`, with `/mcp` and `/graphql` b
 
 ## Rules
 
-- **Never trade, and never say that a trade happened.** borsou has no keys to any trading app and never gets one.
+- **Never trade, and never say that a trade happened.** borsu has no keys to any trading app and never gets one.
 - **The book is append-only.** You have read access, and you need no more.
 - **No secrets** in Git, logs, the chat or the shell history.
 - **Be discreet.** No name, place or local currency in the repository.

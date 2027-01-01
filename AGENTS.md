@@ -8,7 +8,7 @@ BORSO is a group monorepo of Qimono (TM). Finance at Qimono (TM): the trading la
 |---|---|---|
 | `the-porketo/` | THE-PORKETO | trading, investment and financial automation laboratory |
 | `QimonoPortfolio/` | QimonoPortfolio | native SwiftUI iPad app for the trading book |
-| `borsou/` | borsou | the group's MCP and GraphQL server (to be built: [handoff](borsou/HANDOFF.md)) |
+| `borsu/` | borsu | the group's MCP and GraphQL server (to be built: [handoff](borsu/HANDOFF.md)) |
 | `porketo76qimono76/` | porketo76qimono76 | watchlist dashboard built with Grok App Builder |
 
 Each member folder has its own `AGENTS.md` for local rules (how to build, test
