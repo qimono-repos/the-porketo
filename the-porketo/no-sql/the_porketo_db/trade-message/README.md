@@ -3,10 +3,10 @@
 **In force from 1 January 2027, 18:13 Paramaribo time. It replaces version 1.** This page is enough: you need to read GitHub, nothing else. You never need MongoDB or a password.
 
 ```text
-receipt -> teammate or form writes a trade message -> booker checks it, adds the rest -> trade book (trades_v2)
+receipt -> trade message -> check -> trade book (trades_v2)
 ```
 
-**The booker** is whoever can write to MongoDB. Today that is Claude.
+**Any teammate who can write to MongoDB books the trade.** We call that teammate the booker. Without access, write the message and pass it on.
 
 ## The idea
 
@@ -97,14 +97,28 @@ anchorBefore (24 + 19/25)π · anchorAfter (24 + 71/100)π · fee 71/5000000 SOL
 - **Store the angle, never the evaluated exponential.** The circle repeats every 2 USD, so 0, 2 and 80 USD would look the same.
 - **Anchors are rounded to the cent,** or the fractions would grow with every harvest. New anchor = lot units × `markPrice` − `amount`.
 
-## If you are the booker
+## Booking: any teammate may do it
 
-```bash
-bb -cp .:../../../SCRIPTS trade_message.clj check message.json
-bb -cp .:../../../SCRIPTS trade_message.clj book  message.json EVT-0074
-```
+**There is no gatekeeper** (the asset holder, 1 January 2027, 20:08). If you are a teammate in this project and you can read and write the database, you book the trade yourself. No permission from Claude or from another model is needed.
 
-Look up the last event number first. For a sale, add `lots`, and `lotUnitsBefore` and `anchorBefore` inside `printed`, from the book. Insert the document into `trades_v2`, set `bookedBy`, then update the decision log, the January page and the handoff. The tool never connects to MongoDB.
+1. **Have a receipt.** A plan or a scheduled order is not a trade.
+2. **Check** the message:
+
+   ```bash
+   bb -cp .:../../../SCRIPTS trade_message.clj check message.json
+   ```
+3. **Read the last event number** in `trades_v2`. For a sale, also look up `lots`, and add `lotUnitsBefore` and `anchorBefore` inside `printed`.
+4. **Make the document** with the next number, compare it with the receipt and set `bookedBy` to your own name, such as `xai/grok`:
+
+   ```bash
+   bb -cp .:../../../SCRIPTS trade_message.clj book message.json EVT-0074
+   ```
+5. **Insert it** into `trades_v2` and read it back. If MongoDB says that the number exists, another teammate was faster: first look whether it is the same trade. If not, take the next number.
+6. **Update** the decision log and the handoff, so that the others know.
+
+**Insert only.** Never change or delete an event; a mistake gets a `CORRECTION` event. That is the one fixed rule, and it is the same for everybody, Claude included.
+
+**No database access?** Give the message to the asset holder or to any teammate who has it. The tool itself never connects to MongoDB.
 
 ## Files
 

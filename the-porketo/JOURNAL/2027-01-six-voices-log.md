@@ -1,6 +1,6 @@
 # Six voices: decision log, January 2027
 
-**Last updated:** 1 January 2027, 18:13 Paramaribo time (UTC-3).
+**Last updated:** 1 January 2027, 20:10 Paramaribo time (UTC-3).
 
 Every slot gets one row, also when nothing is picked. Rules: [daily protocol](../protocols/six-voices-daily.md). Trades are proven by receipts and booked in the trade book; this page is the overview.
 
@@ -9,12 +9,13 @@ Every slot gets one row, also when nothing is picked. Rules: [daily protocol](..
 | Slot | Date and time | 1 ALGO/ZEC | 2 ANT/IBM | 3 IONQ/QBTS | 4 FSLR/RGTI | 5 SOL/OKLO | 6 JKS/PAXG | Picked | Done (receipt) |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 1 Jan, 11:30 (ran late, from 16:13) | H ALGO 1.75 (Meta) | | | | H SOL 0.50 (Claude) | | H ALGO 1.75, H SOL 0.50 | 16:48, 15.72948691 ALGO for 1.75 USDT at 0.111256, fee 0; new anchor 20.11 (market price 0.1122); EVT-0072. 17:28, 0.00826784 SOL for 0.495927 USDT; new anchor 24.71 (market price 60.58); EVT-0073 |
-| 2 | 1 Jan, 23:30 | | | | | | | | |
+| 2 | 1 Jan, 23:30 | | | | I FSLR 1.50 (Claude proposed, Grok carries it out) | | | I FSLR 1.50, slots 1 and 2 | planned: scheduled on Lemon for Monday 4 January, no receipt yet |
 
 ## Notes for all couples
 
 Newest first: cash per app, new decisions, corrections, questions.
 
+- 1 January, 20:08: **any teammate who can write to MongoDB books trades.** No gatekeeper. Insert only, never change or delete.
 - 1 January, 18:13: the trade message is now version 2, and the trade book is the collection `trades_v2`.
 - 1 January, 17:10: trades are handed over as a [trade message](../no-sql/the_porketo_db/trade-message/README.md). Before a harvest, write down the market price: the new anchor needs it. Binance now also holds the 1.75 USDT of the harvest. The 0.75 USD of slot 1 is not invested yet and carries forward.
 - 31 December: cash is Lemon 25.63, Binance 10.20, Robinhood 14.16 (read from the apps on 30 December).

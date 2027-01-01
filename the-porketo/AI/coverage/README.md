@@ -19,7 +19,8 @@ The held asset is in **bold**; the other one is the outsider. Apps of the held a
 
 | Ask about something else | First ask | If absent, ask |
 |---|---|---|
-| Records, this repository, the decision log, the rules | Claude | ChatGPT, deputy writer of the [decision log](../../JOURNAL/2027-01-six-voices-log.md) |
+| This repository and the rules | Claude | ChatGPT |
+| Booking a trade, the [decision log](../../JOURNAL/2027-01-six-voices-log.md) | **any teammate with write access** | pass the [trade message](../../no-sql/the_porketo_db/trade-message/README.md) to one who has it |
 | Backtests and the harvest calculators | Claude | nobody yet |
 | Screens and design (UX, UI, Figma) | Grok | nobody yet |
 | History: the day of the Anthropic IPO and the Take-Two trade | the asset holder | nobody yet |

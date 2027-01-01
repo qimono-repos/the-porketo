@@ -16,7 +16,7 @@ Work in milestones. **Stop after each one, show the evidence, and wait for a yes
 | 1 | Read-only server on loopback | The acceptance tests below pass on `127.0.0.1` |
 | 2 | A service | It runs under systemd as its own user, survives a restart and can be rolled back |
 | 3 | Reachable from outside, with a login | **Only after the asset holder decides**, see "Decisions" |
-| 4 | Receive trade messages | Only after milestone 3, see "Later" |
+| 4 | Book trades | `submit_trade_message` works on loopback, see "Booking through borsu" |
 
 Milestones 1 and 2 are tonight's goal, before the slot at 23:30 if possible. **If it is not ready, the slot goes ahead without it.** Trading never waits for this server.
 
@@ -121,14 +121,18 @@ Do not choose these yourself. Present them with a recommendation.
 
 Suggested address: `https://qimono.online/borsu/`, with `/mcp` and `/graphql` behind it. Validate with `nginx -t` before a reload, and keep a copy of the working configuration.
 
-## Later (milestone 4)
+## Booking through borsu (milestone 4)
 
-`submit_trade_message` must **not** write into `trades_v2`. It saves the checked message in a separate collection, `trade_inbox`. The asset holder confirms, and only then the booker gives the event number and books it. It needs a second database login that can only write to that collection.
+**Changed on 1 January 2027, 20:08, by the asset holder: any teammate may book.** So `submit_trade_message` writes straight into `trades_v2`. There is no inbox and no approval by another model. It may be built on loopback, without waiting for milestone 3.
+
+It does what [the booking steps](../the-porketo/no-sql/the_porketo_db/trade-message/README.md#booking-any-teammate-may-do-it) say: check the message, fill in the lot and the anchor of a sale from the book, take the next event number, insert, read back, and return the event. If the number is taken, try the next one. The same message sent twice must not make two events: compare ticker, venue, time, units and amount first, and return the existing event.
+
+**The database login:** a custom role in Atlas with only `find` and `insert` on `the_porketo_db.trades_v2`. Then the database itself guarantees that nobody, borsu included, changes or deletes an event. It replaces the read-only login, and the test becomes: an update and a delete are refused. Do not test with a real insert.
 
 ## Rules
 
 - **Never trade, and never say that a trade happened.** borsu has no keys to any trading app and never gets one.
-- **The book is append-only.** You have read access, and you need no more.
+- **The book is append-only.** Insert, never change or delete.
 - **No secrets** in Git, logs, the chat or the shell history.
 - **Be discreet.** No name, place or local currency in the repository.
 - **Do not** reboot, change SSH, change the firewall or touch other services. If one of these seems necessary, stop and ask.

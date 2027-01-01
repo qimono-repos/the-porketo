@@ -15,7 +15,9 @@ How long the conversation takes, and on what. Paramaribo time. A step starts wit
 | 17:34 | 10 | EVT-0073 booked | anchor 24.71 |
 | 17:44 | 24 | Design of version 2 | agreed at 18:08 |
 | 18:08 | 16 | Version 2 built, `trades_v2` filled and checked | 73 events, no differences |
-| 18:24 | open | Handoff for the agent on the VPS | [borsu/HANDOFF.md](../../borsu/HANDOFF.md) |
+| 18:24 | 65 | borsu: handoff, name, then built on the VPS by Grok | milestones 1 and 2, live book still waits for its login |
+| 19:29 | 39 | What to invest | First Solar 1.50, scheduled for Monday |
+| 20:08 | open | Booking opened to every teammate | |
 
 **Where the time went, 16:13 to 18:08 (115 minutes):** review 23, trading and booking 45 (two harvests), building the process 47.
 
@@ -23,6 +25,6 @@ How long the conversation takes, and on what. Paramaribo time. A step starts wit
 
 ## Still open today
 
-- Nothing is invested yet. Slots 1 and 2 together: up to 1.50 USD, at 23:30.
+- First Solar, 1.50 USD, waits for Monday's open. Solana is checked for a harvest at 23:30.
 - Goal of this session: a working MCP server and a GraphQL server on the VPS.
 - Then a phone app: a form with the bare minimum, and a circular control in radians.

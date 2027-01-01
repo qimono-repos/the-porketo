@@ -1,7 +1,7 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
 **For:** any language model (Claude, ChatGPT, Copilot, DeepSeek, Grok, Kimi, Meta, Mistral, Qwen) or person continuing this work with the asset holder.
-**Written by:** Claude, 29 December 2026. **Last updated:** 1 January 2027, 18:13 Paramaribo time (GMT-3).
+**Written by:** Claude, 29 December 2026. **Last updated:** 1 January 2027, 20:10 Paramaribo time (GMT-3).
 
 **Save one address only, the front door:** <https://github.com/qimono-repos/fundamento/blob/trunk/wiki/knowledge-transfer/the-porketo-door.md>. It never changes and always points to the current handoff. **Links for other models use the normal GitHub page** (`github.com/.../blob/trunk/...`), not the raw address, which fails for some of them. **Start every voice with "Read: handoff of" and the "Last updated" time above.**
 
@@ -13,7 +13,9 @@
 
 **Done on 1 January, 17:28: Solana harvest.** 0.00826784 SOL became 0.495927 USDT in Robinhood (EVT-0073). SOL left: 0.40777902, now one lot with **anchor 24.71**. Robinhood cash: 14.164229 USDC to invest and 0.495927 USDT harvested.
 
-**Next step: slot 2 at 23:30.** Harvests first, then investment: nothing was invested in slot 1, so up to 6 units (1.50 USD) are due. Look up live prices first. Only crypto trades on 1 January. US stock markets reopen on Monday 4 January.
+**Planned, not a trade yet:** First Solar, 1.50 USD = (1 + 1/2)π on Lemon, scheduled for the open of Monday 4 January. Grok reports the order as scheduled; no receipt seen. It uses the 6 units of slots 1 and 2. Whoever gets the receipt books it.
+
+**Next step: slot 2 at 23:30.** Look for harvests first. Nothing more to invest today, unless units are borrowed from tomorrow. Look up live prices first. Only crypto trades on 1 January. US stock markets reopen on Monday 4 January.
 
 **Calendar file for January:** [porketo-january-2027.ics](the-porketo/calendar/porketo-january-2027.ics) ([download page](https://github.com/qimono-repos/the-porketo/blob/trunk/the-porketo/calendar/porketo-january-2027.ics)), in the folder `the-porketo/calendar/`. It holds the two daily slots, 11:30 and 23:30.
 
@@ -176,7 +178,8 @@ At each slot:
 - Some Lemon sales of 30 December were booked as group totals from the cash balance, because the asset holder needs receipts for purchases only: 15.01 for Nextpower, Enphase and Albemarle, 41.39 for the six quantum stocks, 6.34 for Oklo. No receipts are missing.
 - The collection `sheet_history` holds 212 older trades. They do not count towards today's positions.
 - Book only from a receipt, with its exact figures and no rounding. Never book from a plan. Correct a mistake with a new `CORRECTION` event; never edit an old one.
-- **No access to MongoDB?** Hand over each trade as a version 2 [trade message](the-porketo/no-sql/the_porketo_db/trade-message/README.md): one JSON block, with the format, a real example and the rules on one page. Link for other models: <https://github.com/qimono-repos/the-porketo/blob/trunk/the-porketo/no-sql/the_porketo_db/trade-message/README.md>. The booker (Claude today) checks it and books it.
+- **Any teammate who can read and write MongoDB books the trade.** No gatekeeper, no permission from another model (the asset holder, 1 January 2027). Steps, format and a real example: [trade message, version 2](the-porketo/no-sql/the_porketo_db/trade-message/README.md). Insert only, never change or delete.
+- **No access to MongoDB?** Write the trade message and give it to the asset holder or to a teammate who has access. Link for other models: <https://github.com/qimono-repos/the-porketo/blob/trunk/the-porketo/no-sql/the_porketo_db/trade-message/README.md>.
 
 ## 7. Still open
 
