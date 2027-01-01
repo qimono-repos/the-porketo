@@ -8,8 +8,10 @@ MongoDB Atlas, not the Google Sheet.
 | Atlas org / project | Qimono / the-porketo |
 | Cluster | `the-porketo-nosql` |
 | Database | `the_porketo_db` |
-| Collection | `trades` (the only one for now) |
+| Collection | **`trades_v2`** since 1 January 2027. `trades` is frozen |
 | October and earlier | stays in the Google Sheet, now **archive / sample**. Not migrated. |
+
+> **Version 2 is in force.** Fields, rules and migration: [trade-message/README.md](trade-message/README.md). Everything below describes version 1, the frozen collection `trades`.
 
 The Sheet tabs `Trades-October` (stocks) and `Crypto Trades` (crypto) had almost the same
 columns. `trades` keeps those columns and merges the two books with `assetClass`.

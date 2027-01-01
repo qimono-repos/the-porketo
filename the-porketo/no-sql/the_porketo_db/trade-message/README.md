@@ -1,132 +1,131 @@
-# Trade message: how any AI teammate hands over a trade
+# Trade message, version 2: how a trade reaches the book
 
-**Version 1, 1 January 2027.** This one page is enough. You need to read GitHub, nothing else. You do not need MongoDB, and you never get a password.
+**In force from 1 January 2027, 18:30 Paramaribo time. It replaces version 1.** This page is enough: you need to read GitHub, nothing else. You never need MongoDB or a password.
 
 ```text
-receipt -> teammate writes a trade message (JSON) -> asset holder pastes it to the booker -> booker checks it -> trade book
+receipt -> teammate or form writes a trade message -> booker checks it, adds the rest -> trade book (trades_v2)
 ```
 
-**The booker** is a model that can write to MongoDB. Today that is Claude. The booker looks up the last event number, adds the calculated fields and saves it.
+**The booker** is whoever can write to MongoDB. Today that is Claude.
 
-## If you are the teammate
+## The idea
 
-After a trade, give the asset holder one JSON block like this. It is the real first harvest of 2027, written by Meta and booked as EVT-0072:
+**Money is an angle, a quantity is a count.** 1 USD = π, so half a dollar is `(1/2)π`. Units of an asset are a plain fraction, without π.
+
+> price × units = amount, or (e^(i·price))^units = e^(i·amount)
+
+**You do not calculate fractions.** Copy the printed decimals into `printed`. The Clojure converter writes the formulas.
+
+## What you send
+
+The real Solana harvest of 1 January 2027 (EVT-0073):
 
 ```json
 {
-  "schema": "trade-message/1",
-  "from": "Meta",
+  "schema": "trade-message/2",
+  "agent": "anthropic/claude",
+  "transactionType": "hybrid",
+  "executionType": "instant",
   "action": "SELL",
   "harvest": true,
-  "asset": "ALGO",
-  "assetClass": "crypto",
-  "venue": "Binance",
-  "method": "Binance Convert (Instant)",
-  "executedAt": "2027-01-01T16:48:34-03:00",
-  "executedAtPrecision": "second",
-  "units": "15.72948691",
-  "quoteAsset": "USDT",
-  "executionPrice": "0.111256",
-  "amount": "1.75",
-  "fee": { "asset": "USDT", "qty": "0" },
+  "ticker": "SOL",
+  "venue": "Robinhood",
+  "method": "Robinhood Wallet swap (Solana network, LI.FI)",
+  "executedAt": "2027-01-01T17:28:00-03:00",
+  "executedAtPrecision": "minute",
+  "quoteTicker": "USDT",
+  "decided": "(1/2)π",
+  "printed": {
+    "units": "0.00826784",
+    "amount": "0.495927",
+    "executionPrice": "60.11",
+    "fee": { "ticker": "SOL", "qty": "0.0000142" },
+    "markPrice": "60.58"
+  },
   "slot": 1,
-  "decidedUsd": "1 + 3/4",
-  "lots": ["EVT-0017", "EVT-0030"],
-  "lotUnitsBefore": "194.84922631",
-  "anchorBefore": "20.69",
-  "markPrice": "0.1122",
   "venueOrderId": null,
-  "source": "Binance receipt screenshot, and the trade time read by Meta",
-  "missing": [],
-  "notes": "First harvest of 2027. Settled at 16:48:48."
+  "source": "Robinhood screenshots: swap, review, submitted and Holdings",
+  "missing": []
 }
 ```
-
-A second real one, from Robinhood: [`example-sol-harvest.json`](example-sol-harvest.json), EVT-0073.
 
 **Rules**
 
-1. **Only what you saw.** Never guess. If a figure was not seen, write `null` and put the field's name in `missing`.
-2. **Figures are text with a decimal point,** every digit as on the receipt: `"1.75"`, not `1.75` and not `"1,75"`.
-3. **`units` is the quantity of the asset, `amount` is money.** Both are always positive.
-4. **`amount`:** for a BUY, everything paid, fee included. For a SELL, what was really received.
-5. **`markPrice`** is the market price used to work out the gain, read in the app just before the sale. It is not the price on the receipt. **Write it down before you tap Confirm.**
-6. **No event number.** Only the booker gives one.
-7. **For a BUY,** leave out `lots`, `lotUnitsBefore`, `anchorBefore` and `markPrice`.
+1. **Only what you saw.** Never guess. Not seen? Write `null` and list the name in `missing`. `units` and `amount` can never be missing.
+2. **Figures in `printed` are text with a decimal point,** every digit as on the receipt: `"1.75"`, not `1.75` and not `"1,75"`.
+3. **`units` is the quantity of the asset, `amount` is money.** Always positive. BUY: everything paid, fee included. SELL: what was really received.
+4. **If the wallet shows a different change than the order screen, the wallet wins.**
+5. **`markPrice`** only for a harvest: the market price just before the sale, not the price on the receipt. Write it down before you confirm.
+6. **`decided`** is the amount the asset holder decided, as an angle: `(1/4)π`, `(1/2)π`, `π`, `(1 + 3/4)π`, `2π`. `null` if nothing was decided.
+7. **Leave out** the event number, asset name, asset class, lot and anchors. The booker adds them.
 8. **Be discreet.** No name, wallet address, place or local currency.
 
-Allowed values: `action` BUY or SELL. `assetClass` crypto or stock. `venue` Binance, Lemon Cash, or Robinhood (self-custody wallet). `quoteAsset` USDT, USDC or USD. `executedAtPrecision` second, minute, approx or day.
+## The new fields
 
-Swaps, withdrawals and corrections are not covered. Describe them in words and the booker writes the event.
+`agent`, who wrote the message, as maker/model: `anthropic/claude`, `openai/chatgpt`, `meta/meta-ai`, `moonshot/kimi`, `alibaba/qwen`, `xai/grok`, `microsoft/copilot`, `mistral/mistral`, `deepseek/deepseek`, or `human/asset-holder`.
 
-## The new anchor
+`transactionType`, who made the trade happen:
 
-Teammates do not calculate it. The booker does, for a harvest:
+| Value | Meaning |
+|---|---|
+| `hybrid` | an AI proposes, the human taps. Our normal case |
+| `carbon` | the human alone. `agent` is then `human/asset-holder` |
+| `app-order` | the app waits for a price, such as a Binance limit order |
+| `app-scheduled` | the app waits for a time, such as a Lemon weekend order that runs on Monday |
+| `ai-realtime` | reserved: an AI trades during a live conversation |
+| `ai-scheduled` | reserved: an AI trades on a schedule |
+| `ai-agentic` | reserved: an AI trades on its own decision |
 
-> new anchor = `lotUnitsBefore` × `markPrice` − `amount`, rounded to the cent
+The three reserved values exist so that the model does not have to change later. Today every trade is made by hand.
 
-With `markPrice` missing, the trade can still be booked, but the new anchor stays open and that lot cannot be harvested again until it is known.
+`executionType`, how the app executed it: `instant`, `market`, `limit`, `scheduled` or `recurring`.
+
+Other values: `action` BUY or SELL. `venue` Binance, Lemon or Robinhood. `quoteTicker` USDT, USDC or USD, each counted as exactly 1 USD. `executedAtPrecision` second, minute, approx or day. Swaps, withdrawals and corrections are not covered: describe them in words.
+
+## What the book stores
+
+The same event, after the converter:
+
+```text
+units 25837/3125000 · executionPrice (60 + 11/100)π · amount (495927/1000000)π
+anchorBefore (24 + 19/25)π · anchorAfter (24 + 71/100)π · fee 71/5000000 SOL
+```
+
+- **Formulas** are the top-level fields.
+- **`printed`** keeps the same figures as Decimal128: the evidence, and what MongoDB can add up. For events it also holds the lot and the anchors.
+- **`flows`** has the signed changes: units, usd, usdc, usdt. Balances are sums of `flows`.
+- **Store the angle, never the evaluated exponential.** The circle repeats every 2 USD, so 0, 2 and 80 USD would look the same.
+- **Anchors are rounded to the cent,** or the fractions would grow with every harvest. New anchor = lot units × `markPrice` − `amount`.
 
 ## If you are the booker
 
-1. Save the block as `message.json` and run `uv run book_message.py message.json`. It reports anything wrong in plain words.
-2. Look up the last `EVT` number in `trades`.
-3. Run it again with the next number: `uv run book_message.py message.json EVT-0072`. It prints the document in MongoDB Extended JSON.
-4. Compare it with the receipt, insert it, and set `bookedBy` to your name.
-5. Update the decision log, the January page and the handoff.
-
-The script never connects to MongoDB.
-
-## One message, every interface
-
-[`trade-message.schema.json`](trade-message.schema.json) is the one definition. The others copy it.
-
-| Interface | State | How it uses the message |
-|---|---|---|
-| Copy and paste | works today | the JSON block above |
-| MongoDB | works today | `book_message.py` makes the document for the [strict validator](../trades.validator.json) |
-| MCP | not built | the schema file goes in unchanged as the tool's `inputSchema`; suggested name `submit_trade_message` |
-| GraphQL | not built | the mutation below, beside the [portfolio contract](../../../../rig/docs/portfolio-snapshot-contract.md) |
-
-There is no Mongoose here. Mongoose only works inside a Node program, and a chat model cannot use it. A JSON Schema can be read by any model and any language.
-
-```graphql
-# Draft. Decimal is text, as in the portfolio contract.
-enum TradeAction { BUY SELL }
-
-input FeeInput { asset: String!  qty: Decimal! }
-
-input TradeMessageInput {
-  schema: String!
-  from: String!
-  action: TradeAction!
-  harvest: Boolean!
-  asset: String!
-  assetClass: String!
-  venue: String!
-  method: String!
-  executedAt: DateTime!
-  executedAtPrecision: String!
-  units: Decimal!
-  quoteAsset: String!
-  executionPrice: Decimal
-  amount: Decimal!
-  fee: FeeInput
-  slot: Int
-  decidedUsd: String
-  lots: [String!]
-  lotUnitsBefore: Decimal
-  anchorBefore: Decimal
-  markPrice: Decimal
-  venueOrderId: String
-  source: String!
-  missing: [String!]!
-  notes: String
-}
-
-type TradeMessageResult { accepted: Boolean!  problems: [String!]! }
-
-type Mutation { submitTradeMessage(message: TradeMessageInput!): TradeMessageResult! }
+```bash
+bb -cp .:../../../SCRIPTS trade_message.clj check message.json
+bb -cp .:../../../SCRIPTS trade_message.clj book  message.json EVT-0074
 ```
 
-When these are built, a message should wait for the asset holder's yes before it is booked.
+Look up the last event number first. For a sale, add `lots`, and `lotUnitsBefore` and `anchorBefore` inside `printed`, from the book. Insert the document into `trades_v2`, set `bookedBy`, then update the decision log, the January page and the handoff. The tool never connects to MongoDB.
+
+## Files
+
+| File | What it is |
+|---|---|
+| [`trade-message.schema.json`](trade-message.schema.json) | the contract: the one definition for forms, MCP and GraphQL |
+| [`trade_message.clj`](trade_message.clj) | check, book and migrate |
+| [`trade_message_test.clj`](trade_message_test.clj) | tests, run by GitHub on every change |
+| [`tickers.json`](tickers.json) | ticker to name. A new asset is added here first |
+| [`example-sol-harvest.json`](example-sol-harvest.json), [`example-algo-harvest.json`](example-algo-harvest.json) | the two real harvests of 1 January |
+
+## Version 1 and the migration
+
+`trades` (73 events) is frozen and was not changed. `trades_v2` is its copy in the new shape, made on 1 January 2027 inside MongoDB and compared with the Clojure converter: 73 events, no differences, the same balances and cash, and all 226 formulas give back their decimals. What had no new place is kept under `v1`. `agent`, `transactionType` and `executionType` are `null` on the events of December, because nobody recorded them.
+
+| Version 1 | Version 2 |
+|---|---|
+| `asset`, `quoteAsset`, `fee.asset` | `ticker`, `quoteTicker`, `fee.ticker` |
+| `anchorUsdc` | `anchorBefore` on a sale or withdrawal, otherwise `anchorAfter` |
+| `anchorAfterUsdc` | `anchorAfter` |
+| `signedUnits`, `usdcEqCashFlow`, `usdcWalletFlow`, `usdtWalletFlow` | `flows.units`, `flows.usd`, `flows.usdc`, `flows.usdt` |
+| `slots` | `slot` |
+| `Robinhood (self-custody wallet)`, `Lemon Cash` | `Robinhood`, `Lemon` |
+| `from`, `decidedUsd` (message) | `agent`, `decided` |

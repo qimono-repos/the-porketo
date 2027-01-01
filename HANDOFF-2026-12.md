@@ -1,7 +1,7 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
 **For:** any language model (Claude, ChatGPT, Copilot, DeepSeek, Grok, Kimi, Meta, Mistral, Qwen) or person continuing this work with the asset holder.
-**Written by:** Claude, 29 December 2026. **Last updated:** 1 January 2027, 17:37 Paramaribo time (GMT-3).
+**Written by:** Claude, 29 December 2026. **Last updated:** 1 January 2027, 18:30 Paramaribo time (GMT-3).
 
 **Save one address only, the front door:** <https://github.com/qimono-repos/fundamento/blob/trunk/wiki/knowledge-transfer/the-porketo-door.md>. It never changes and always points to the current handoff. **Links for other models use the normal GitHub page** (`github.com/.../blob/trunk/...`), not the raw address, which fails for some of them. **Start every voice with "Read: handoff of" and the "Last updated" time above.**
 
@@ -170,13 +170,13 @@ At each slot:
 
 ## 6. Recording a trade
 
-- Since November the trade book is **MongoDB Atlas**: database `the_porketo_db`, collection `trades`. Some older pages still call a Google Sheet "the book". That sheet is now the archive.
+- Since November the trade book is **MongoDB Atlas**: database `the_porketo_db`, collection **`trades_v2`** since 1 January 2027, 18:30. The old collection `trades` is frozen: never write to it. Some older pages still call a Google Sheet "the book". That sheet is now the archive.
 - **Everything up to 30 December is booked, EVT-0001 to EVT-0071. EVT-0072 is the Algorand harvest of 1 January. EVT-0073 is the Solana harvest of the same day. The next event is EVT-0074.** Check the last number in the database before using it.
 - EVT-0001 to EVT-0028 are the opening balances of 29 December. Section 3 lists what the others are.
 - Some Lemon sales of 30 December were booked as group totals from the cash balance, because the asset holder needs receipts for purchases only: 15.01 for Nextpower, Enphase and Albemarle, 41.39 for the six quantum stocks, 6.34 for Oklo. No receipts are missing.
 - The collection `sheet_history` holds 212 older trades. They do not count towards today's positions.
 - Book only from a receipt, with its exact figures and no rounding. Never book from a plan. Correct a mistake with a new `CORRECTION` event; never edit an old one.
-- **No access to MongoDB?** Hand over each trade as a [trade message](the-porketo/no-sql/the_porketo_db/trade-message/README.md): one JSON block, with the format, a real example and the rules on one page. Link for other models: <https://github.com/qimono-repos/the-porketo/blob/trunk/the-porketo/no-sql/the_porketo_db/trade-message/README.md>. The booker (Claude today) checks it and books it.
+- **No access to MongoDB?** Hand over each trade as a version 2 [trade message](the-porketo/no-sql/the_porketo_db/trade-message/README.md): one JSON block, with the format, a real example and the rules on one page. Link for other models: <https://github.com/qimono-repos/the-porketo/blob/trunk/the-porketo/no-sql/the_porketo_db/trade-message/README.md>. The booker (Claude today) checks it and books it.
 
 ## 7. Still open
 

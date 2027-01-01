@@ -1,0 +1,30 @@
+name: trade-message
+
+on:
+  push:
+    paths:
+      - "the-porketo/no-sql/the_porketo_db/trade-message/**"
+      - "the-porketo/SCRIPTS/pi_notation.clj"
+      - ".github/workflows/trade-message.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: the-porketo/no-sql/the_porketo_db/trade-message
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Babashka
+        uses: DeLaGuardo/setup-clojure@13.8.0
+        with:
+          bb: 1.13.233
+      - name: Tests
+        run: bb -cp .:../../../SCRIPTS trade_message_test.clj
+      - name: Examples pass the check
+        run: for f in example-*.json; do bb -cp .:../../../SCRIPTS trade_message.clj check "$f"; done

@@ -1,6 +1,6 @@
 # Six voices: decision log, January 2027
 
-**Last updated:** 1 January 2027, 17:37 Paramaribo time (UTC-3).
+**Last updated:** 1 January 2027, 18:30 Paramaribo time (UTC-3).
 
 Every slot gets one row, also when nothing is picked. Rules: [daily protocol](../protocols/six-voices-daily.md). Trades are proven by receipts and booked in the trade book; this page is the overview.
 
@@ -15,5 +15,6 @@ Every slot gets one row, also when nothing is picked. Rules: [daily protocol](..
 
 Newest first: cash per app, new decisions, corrections, questions.
 
+- 1 January, 18:30: the trade message is now version 2, and the trade book is the collection `trades_v2`.
 - 1 January, 17:10: trades are handed over as a [trade message](../no-sql/the_porketo_db/trade-message/README.md). Before a harvest, write down the market price: the new anchor needs it. Binance now also holds the 1.75 USDT of the harvest. The 0.75 USD of slot 1 is not invested yet and carries forward.
 - 31 December: cash is Lemon 25.63, Binance 10.20, Robinhood 14.16 (read from the apps on 30 December).
