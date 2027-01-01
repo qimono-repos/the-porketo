@@ -1,9 +1,9 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
 **For:** any language model (Claude, ChatGPT, Copilot, DeepSeek, Grok, Kimi, Meta, Mistral, Qwen) or person continuing this work with the asset holder.
-**Written by:** Claude, 29 December 2026. **Last updated:** 1 January 2027, 17:20 Paramaribo time (GMT-3).
+**Written by:** Claude, 29 December 2026. **Last updated:** 1 January 2027, 17:25 Paramaribo time (GMT-3).
 
-**Save one address only, the front door:** <https://raw.githubusercontent.com/qimono-repos/fundamento/trunk/wiki/knowledge-transfer/the-porketo-door.md>. It never changes and always points to the current handoff. **Start every voice with "Read: handoff of" and the "Last updated" time above.**
+**Save one address only, the front door:** <https://github.com/qimono-repos/fundamento/blob/trunk/wiki/knowledge-transfer/the-porketo-door.md>. It never changes and always points to the current handoff. **Links for other models use the normal GitHub page** (`github.com/.../blob/trunk/...`), not the raw address, which fails for some of them. **Start every voice with "Read: handoff of" and the "Last updated" time above.**
 
 **This address is sunsetting.** `https://github.com/qimono-repos/the-porketo` becomes `https://github.com/qimono-repos/borso` on **Saturday 9 January 2027, 15:00 Paramaribo time**. Until the asset holder confirms the move, keep using the old address: the new one does not open yet. Save both, and say what of yours holds the old one (connector, saved prompt, scheduled task). The folder `the-porketo/` keeps its name. Warning: QIM-81. Move: QIM-82.
 
@@ -22,7 +22,6 @@ This file stands on its own. The links are for detail. The asset holder is movin
 ```text
 You are continuing a small trading project with me, the asset holder. Read this handoff first:
 https://github.com/qimono-repos/the-porketo/blob/trunk/HANDOFF-2026-12.md
-(plain text: https://raw.githubusercontent.com/qimono-repos/the-porketo/trunk/HANDOFF-2026-12.md)
 
 If you cannot open it, say so and I will paste or upload it. Do not answer from memory.
 
@@ -175,7 +174,7 @@ At each slot:
 - Some Lemon sales of 30 December were booked as group totals from the cash balance, because the asset holder needs receipts for purchases only: 15.01 for Nextpower, Enphase and Albemarle, 41.39 for the six quantum stocks, 6.34 for Oklo. No receipts are missing.
 - The collection `sheet_history` holds 212 older trades. They do not count towards today's positions.
 - Book only from a receipt, with its exact figures and no rounding. Never book from a plan. Correct a mistake with a new `CORRECTION` event; never edit an old one.
-- **No access to MongoDB?** Hand over each trade as a [trade message](the-porketo/no-sql/the_porketo_db/trade-message/README.md): one JSON block, with the format, a real example and the rules on one page. Plain text: <https://raw.githubusercontent.com/qimono-repos/the-porketo/trunk/the-porketo/no-sql/the_porketo_db/trade-message/README.md>. The booker (Claude today) checks it and books it.
+- **No access to MongoDB?** Hand over each trade as a [trade message](the-porketo/no-sql/the_porketo_db/trade-message/README.md): one JSON block, with the format, a real example and the rules on one page. Link for other models: <https://github.com/qimono-repos/the-porketo/blob/trunk/the-porketo/no-sql/the_porketo_db/trade-message/README.md>. The booker (Claude today) checks it and books it.
 
 ## 7. Still open
 

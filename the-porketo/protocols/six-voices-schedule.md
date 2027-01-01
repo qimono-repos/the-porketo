@@ -24,7 +24,7 @@ If you can only schedule one a day, take 11:30 and end each voice with: "Absent 
 
 AT EACH RUN
 1. Open the front door. It links to the current handoff, the daily protocol and the decision log; read all three:
-https://raw.githubusercontent.com/qimono-repos/fundamento/trunk/wiki/knowledge-transfer/the-porketo-door.md
+https://github.com/qimono-repos/fundamento/blob/trunk/wiki/knowledge-transfer/the-porketo-door.md
 2. Look up the live price and latest news for both assets.
 3. Decide one final order, invest or harvest. No "if". Hold is not allowed. A harvest is 150% of the gain above the anchor, at most half of the position. Never harvest at or below the anchor.
 4. Send me the voice. Do not ask questions or wait for an answer.
@@ -60,7 +60,7 @@ Create a second scheduled task: every day from 1 to 31 January 2027 at 12:00, ti
 If you cannot schedule a second one, say so and read this page at the start of your next voice instead.
 
 Open the front door and follow its link to the decision log:
-https://raw.githubusercontent.com/qimono-repos/fundamento/trunk/wiki/knowledge-transfer/the-porketo-door.md
+https://github.com/qimono-repos/fundamento/blob/trunk/wiki/knowledge-transfer/the-porketo-door.md
 
 If "Last updated" is not today, send only: "Couple [number]: log not updated yet."
 Otherwise send me at most 100 output tokens, same channel as your voice:

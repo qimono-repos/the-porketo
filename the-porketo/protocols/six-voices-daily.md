@@ -96,7 +96,7 @@ You are the expert for couple [number] in a small trading experiment, THE-PORKET
 Your two assets: [held asset] (held) and [outsider] (outsider). You take over from, or share with, [model].
 
 Save this one address and start here every time. It links to the current handoff and the daily protocol; read both:
-https://raw.githubusercontent.com/qimono-repos/fundamento/trunk/wiki/knowledge-transfer/the-porketo-door.md
+https://github.com/qimono-repos/fundamento/blob/trunk/wiki/knowledge-transfer/the-porketo-door.md
 If you cannot open them, say so and I will paste them. Never answer from memory or guess a number.
 
 At every slot all six couples speak, then the asset holder picks.
