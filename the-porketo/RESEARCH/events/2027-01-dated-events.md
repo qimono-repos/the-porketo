@@ -7,7 +7,8 @@
 | Mon 4 Jan | IONQ | joins the S&P MidCap 400 before the open | yes |
 | Mon 4 Jan | QBTS | talks to investors, Rosenblatt, online | yes |
 | **Tue 5 Jan** | **ANT** | **up to 303 million shares become free to sell** | yes |
-| 6 to 8 Jan | QBTS | shows its machines at CES, Las Vegas | yes |
+| 6 to 9 Jan | IONQ, QBTS, IBM | CES, Las Vegas; big speeches from 4 January ([our CES page](2027-01-ces-2027.md)) | yes |
+| 12 to 14 Jan | JKS | energy summit, Abu Dhabi | yes |
 | Fri 8 Jan | all | US jobs report | yes |
 | Tue 12 Jan | OKLO | planned sales by the founders' trusts may start, up to 2.5 million shares | one source |
 | Wed 13 Jan | all | US inflation (CPI) | yes |
