@@ -41,6 +41,7 @@
 19. **Anchors for IonQ and First Solar** (Albert, 2026-12-30, 17:44): IonQ keeps two lots, 4.23 and 75.33; First Solar is one lot at 12.94. All the anchors for 1 January are in section 4a.
 20. **One expert per couple** (2026-12-31): each model covers one held asset and one outsider, and every turn ends in one order, invest or harvest. At every slot all six couples speak, then the asset holder picks, within 0.75 USD a slot or 1.50 a day. Outsiders on the [couples list](../../AI/coverage/README.md) may be bought, as an exception to decision 1. Rules: [daily protocol](../../protocols/six-voices-daily.md).
 21. **Harvest 150% of the gain, and move the anchor** (31 December, 03:08). What is left after a harvest is the new anchor. Never more than half of a position at once. The opening anchors in section 4a stay. [Decision and case study](2026-12-31-harvest-150-moving-anchor.md).
+22. **Wrapped assets count as the stock** (2 January 2027, 02:46). A bStock on Binance or a CDR on Lemon is the stock for us. One form per asset, never both. A closed market is no reason to skip a stock. [Rule](2027-01-02-wrapped-assets.md).
 
 ## 2. Leans from the first call
 

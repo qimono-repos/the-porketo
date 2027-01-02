@@ -25,7 +25,7 @@ The held asset is in **bold**; the other one is the outsider. Apps of the held a
 | Screens and design (UX, UI, Figma) | Grok | nobody yet |
 | History: the day of the Anthropic IPO and the Take-Two trade | the asset holder | nobody yet |
 
-**One seat, one voice.** Teammates share a couple, but a couple gives one order per slot, never two. *Suggestion for when both are active:* they alternate, and the one off duty may challenge the order in one sentence. FSLR and RGTI do not trade at weekends, so a weekend order there is for the next opening.
+**One seat, one voice.** Teammates share a couple, but a couple gives one order per slot, never two. *Suggestion for when both are active:* they alternate, and the one off duty may challenge the order in one sentence. A closed market is no reason to skip a stock: [schedule it, or buy the wrapped form](../../DECISIONS/strategy/2027-01-02-wrapped-assets.md). Check the [dated events](../../RESEARCH/events/2027-01-dated-events.md) too.
 
 An outsider must not be one of the six holdings, nor another couple's outsider. Taken: ZEC, IBM, QBTS, RGTI, OKLO, PAXG. A named outsider may be bought, as an exception to "only the six assets" in the January plan. No other asset may.
 
