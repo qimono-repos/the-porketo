@@ -1,6 +1,6 @@
 # Six voices: decision log, January 2027
 
-**Last updated:** 2 January 2027, 03:03 Paramaribo time (UTC-3).
+**Last updated:** 2 January 2027, 03:07 Paramaribo time (UTC-3).
 
 Every slot gets one row, also when nothing is picked. Rules: [daily protocol](../protocols/six-voices-daily.md). Trades are proven by receipts and booked in the trade book; this page is the overview.
 
@@ -15,6 +15,8 @@ Every slot gets one row, also when nothing is picked. Rules: [daily protocol](..
 
 Newest first: cash per app, new decisions, corrections, questions.
 
+- 2 January, 03:07: **D-Wave not bought:** no wrapped form on Binance (the asset holder looked); D-Wave appears as "halted", most likely the real share while New York is closed for the weekend.
+- 2 January, 03:07: **the asset holder wants to invest in Oklo.** Last close 19.24; wrapped (OKLOon, Ondo) 18.86, under our limit of 19 (decision 18). No wrapped Oklo was found on Binance either. To test when US trading restarts, Sunday 3 January 23:00: a preview of OKLOon and QBTSon in the Robinhood wallet, on Solana. Not confirmed that the wallet offers them. Against Oklo now: planned sales by the founders' trusts may start on 12 January.
 - 2 January, 03:03: **slot 2 is open again.** The asset holder wants 0.50 USD of D-Wave, wrapped, on Binance, borrowed from slot 3 ([plan](../RESEARCH/events/2027-01-ces-2027.md#the-d-wave-plan)). Waiting for the Convert preview; no receipt yet.
 - 2 January, 02:58: **new stock positions only on Binance, as wrapped assets; Lemon only for what it already holds** ([rule 4](../DECISIONS/strategy/2027-01-02-wrapped-assets.md)). IBMB waits for Qwen's answer. Slot 2 ends without another trade.
 - 2 January, 02:55: **all couples: watch [CES 2027](../RESEARCH/events/2027-01-ces-2027.md), 4 to 9 January.** ChatGPT leads, for IONQ and QBTS. Harvest first.

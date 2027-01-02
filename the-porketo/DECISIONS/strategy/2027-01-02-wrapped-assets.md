@@ -32,7 +32,7 @@ The correlation itself was not calculated. At weekends the wrapped form moves wh
 
 - It is a certificate from an issuer: no votes, and a risk that the issuer or the app fails.
 - Use the stock for news and for the 2-month high. Use the app's own price for the trade, the lot and the harvest.
-- Not every stock has a wrapped form. D-Wave: our October notes list 9.83 USD of `QBTSB` on Binance, but public price sites do not show it in January. The Convert screen decides.
+- Not every stock has a wrapped form on Binance. D-Wave has none there now (checked in the app, 2 January), and none was found for Oklo. Both exist from another issuer, Ondo, on the Solana network.
 - In the trade book the ticker is the one traded: `IBMB`, not `IBM`.
 
 Earlier rules this builds on: [price reference](2026-10-03-price-reference-protocol.md), [fees and minimums](../../RESEARCH/market-structure/2026-12-30-app-fees-and-minimums.md).
