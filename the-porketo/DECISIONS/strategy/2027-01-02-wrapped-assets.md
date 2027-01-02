@@ -9,7 +9,7 @@
 3. **A closed market is no reason to skip a stock.** Buy the wrapped form on Binance at any hour, or schedule the order in Lemon for the next opening.
 
 4. **New stock positions go through Binance, as wrapped assets** (the asset holder, 2 January, 02:58). Lemon already holds a large part of the money, so no new asset is opened there. Lemon is only for harvesting, and adding to, what it already holds: Anthropic and the solar names. IonQ is also held there; it was not named.
-   *Consequence:* a stock without a confirmed wrapped form on Binance, such as D-Wave, cannot be opened for now. The First Solar order for 4 January stays valid.
+   *Consequence:* a stock without a wrapped form on Binance cannot be opened for now. The First Solar order for 4 January stays valid.
 
 ## Which forms we use
 
@@ -32,7 +32,7 @@ The correlation itself was not calculated. At weekends the wrapped form moves wh
 
 - It is a certificate from an issuer: no votes, and a risk that the issuer or the app fails.
 - Use the stock for news and for the 2-month high. Use the app's own price for the trade, the lot and the harvest.
-- Not every stock has a wrapped form. D-Wave (QBTS) was not confirmed on Binance.
+- Not every stock has a wrapped form. D-Wave: our October notes list 9.83 USD of `QBTSB` on Binance, but public price sites do not show it in January. The Convert screen decides.
 - In the trade book the ticker is the one traded: `IBMB`, not `IBM`.
 
 Earlier rules this builds on: [price reference](2026-10-03-price-reference-protocol.md), [fees and minimums](../../RESEARCH/market-structure/2026-12-30-app-fees-and-minimums.md).
