@@ -1,7 +1,7 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
 **For:** any language model (Claude, ChatGPT, Copilot, DeepSeek, Grok, Kimi, Meta, Mistral, Qwen) or person continuing this work with the asset holder.
-**Written by:** Claude, 29 December 2026. **Last updated:** 2 January 2027, 03:17 Paramaribo time (GMT-3).
+**Written by:** Claude, 29 December 2026. **Last updated:** 2 January 2027, 03:27 Paramaribo time (GMT-3).
 
 **Save one address only, the front door:** <https://github.com/qimono-repos/fundamento/blob/trunk/wiki/knowledge-transfer/the-porketo-door.md>. It never changes and always points to the current handoff. **Links for other models use the normal GitHub page** (`github.com/.../blob/trunk/...`), not the raw address, which fails for some of them. **Start every voice with "Read: handoff of" and the "Last updated" time above.**
 
@@ -15,9 +15,9 @@
 
 **Order placed, not filled yet: EVT-0074.** First Solar, 1.50 USDT = (1 + 1/2)π on Lemon, scheduled for the open of Monday 4 January. It uses the 6 units of slots 1 and 2. **The money is already set aside:** Lemon's free cash is 24.13 by calculation (25.63 − 1.50), and 1.50 is on order. On Monday a `BUY` or a `CANCEL` with `order: EVT-0074` closes it ([two sides](the-porketo/no-sql/the_porketo_db/trade-message/README.md#orders-that-wait-two-sides-two-events)). Whoever gets the receipt books it.
 
-**Slot 2 is open for one trade** (2 January): no harvest possible. D-Wave was not bought: no wrapped form on Binance. **Oklo is wanted** and waits for Sunday 23:00, when US trading restarts ([note](the-porketo/JOURNAL/2027-01-six-voices-log.md)). For tonight, [DeepSeek is asked about 0.50 USD of PAX Gold](the-porketo/AI/coverage/deepseek-focus-on-pax-gold.md). No receipt yet. IBM (as IBMB on Binance) waits for [Qwen's answer](the-porketo/AI/coverage/qwen-focus-on-ibm-urgent.md). **New stock positions open only on Binance, as wrapped assets;** Lemon is for what it already holds.
+**Slot 2 is closed. Done on 2 January, 03:22: PAX Gold,** 0.00014045 PAXG for 0.50 USDC on Binance, at 3559.81 (EVT-0075), decided with DeepSeek. A new lot, **anchor 0.50**; it reaches the smallest harvest (1/6) from about 4,351. The 0.50 is borrowed from slot 3. Binance cash on the screen: 9.70 USDC and 1.75 USDT. **Oklo is wanted** and waits for Sunday 23:00, when US trading restarts. IBM (as IBMB on Binance) waits for [Qwen's answer](the-porketo/AI/coverage/qwen-focus-on-ibm-urgent.md). **New stock positions open only on Binance, as wrapped assets;** Lemon is for what it already holds.
 
-**Next step: slot 3, Saturday 2 January, 11:30.** Harvests first: SOL from about 61.41, ALGO big lot above 0.1123, small lot above 0.1172. Then 0.75 USD to invest. Crypto and wrapped stocks (bStocks) trade this weekend; US stocks reopen on Monday 4 January at 11:30 Paramaribo time. Before that open, look again at the First Solar order.
+**Next step: slot 3, Saturday 2 January, 11:30.** Harvests first: SOL from about 61.41, ALGO big lot above 0.1123, small lot above 0.1172. Then **0.25 USD** to invest (0.50 was borrowed). Crypto and wrapped stocks (bStocks) trade this weekend; US stocks reopen on Monday 4 January at 11:30 Paramaribo time. Before that open, look again at the First Solar order.
 
 **New on 2 January:** a wrapped asset counts as the stock, and we hold only one form of each ([rule](the-porketo/DECISIONS/strategy/2027-01-02-wrapped-assets.md)). Before each pick, read the [dated events](the-porketo/RESEARCH/events/2027-01-dated-events.md) and think about 10 days ahead. Next: IONQ and QBTS on 4 January, ANT share release on 5 January. **All couples watch [CES 2027](the-porketo/RESEARCH/events/2027-01-ces-2027.md), 4 to 9 January.**
 
@@ -177,7 +177,7 @@ At each slot:
 ## 6. Recording a trade
 
 - Since November the trade book is **MongoDB Atlas**: database `the_porketo_db`, collection **`trades_v2`** since 1 January 2027, 18:13. The old collection `trades` is frozen: never write to it. Some older pages still call a Google Sheet "the book". That sheet is now the archive.
-- **Everything up to 30 December is booked, EVT-0001 to EVT-0071. EVT-0072 is the Algorand harvest of 1 January. EVT-0073 is the Solana harvest of the same day. EVT-0074 is the First Solar order. The next event is EVT-0075.** Check the last number in the database before using it.
+- **Everything up to 30 December is booked, EVT-0001 to EVT-0071. EVT-0072 is the Algorand harvest of 1 January. EVT-0073 is the Solana harvest of the same day. EVT-0074 is the First Solar order. EVT-0075 is PAX Gold. The next event is EVT-0076.** Check the last number in the database before using it.
 - EVT-0001 to EVT-0028 are the opening balances of 29 December. Section 3 lists what the others are.
 - Some Lemon sales of 30 December were booked as group totals from the cash balance, because the asset holder needs receipts for purchases only: 15.01 for Nextpower, Enphase and Albemarle, 41.39 for the six quantum stocks, 6.34 for Oklo. No receipts are missing.
 - The collection `sheet_history` holds 212 older trades. They do not count towards today's positions.

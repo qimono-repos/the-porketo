@@ -6,6 +6,7 @@
 **Trades done so far (30 December):** all of them, and all are booked (up to EVT-0071). See "Now" in section 4. No receipts are missing.
 **1 January 2027, 16:48:** first harvest, 15.72948691 ALGO for 1.75 USDT (EVT-0072), booked from the first [trade message](../../no-sql/the_porketo_db/trade-message/README.md). The new anchor of the big lot is 20.11, from the market price 0.1122 seen at 16:47.
 **1 January 2027, 17:28:** second harvest, 0.00826784 SOL for 0.495927 USDT (EVT-0073). The three Solana lots are now one, with anchor 24.71.
+**2 January 2027, 03:22:** PAX Gold, 0.00014045 PAXG for 0.50 USDC on Binance (EVT-0075). First outsider of January; anchor 0.50.
 **1 January 2027, about 20:05:** First Solar ordered for 1.50 USDT on Lemon, for the open of 4 January (EVT-0074). Set aside, not filled yet.
 **Supersedes, for January:** November's cadence of 6 slots a day at 1.50 USDC. January runs 2 slots a day at 0.75 USD (section 5a).
 **Unit:** from 1 January 2027, 1 unit = 0.25 USD = π/4, so a slot is 3 units (decision 13). Where a dated note below says "1 unit of 0.75", it uses the unit of 2026.

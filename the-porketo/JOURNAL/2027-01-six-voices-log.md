@@ -1,6 +1,6 @@
 # Six voices: decision log, January 2027
 
-**Last updated:** 2 January 2027, 03:17 Paramaribo time (UTC-3).
+**Last updated:** 2 January 2027, 03:27 Paramaribo time (UTC-3).
 
 Every slot gets one row, also when nothing is picked. Rules: [daily protocol](../protocols/six-voices-daily.md). Trades are proven by receipts and booked in the trade book; this page is the overview.
 
@@ -9,12 +9,13 @@ Every slot gets one row, also when nothing is picked. Rules: [daily protocol](..
 | Slot | Date and time | 1 ALGO/ZEC | 2 ANT/IBM | 3 IONQ/QBTS | 4 FSLR/RGTI | 5 SOL/OKLO | 6 JKS/PAXG | Picked | Done (receipt) |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 1 Jan, 11:30 (ran late, from 16:13) | H ALGO 1.75 (Meta) | | | | H SOL 0.50 (Claude) | | H ALGO 1.75, H SOL 0.50 | 16:48, 15.72948691 ALGO for 1.75 USDT at 0.111256, fee 0; new anchor 20.11 (market price 0.1122); EVT-0072. 17:28, 0.00826784 SOL for 0.495927 USDT; new anchor 24.71 (market price 60.58); EVT-0073 |
-| 2 | 1 Jan, 23:30 (ran late, 2 Jan 02:34) | | | | I FSLR 1.50 (Claude proposed, Grok carries it out) | | | I FSLR 1.50, slots 1 and 2 | order placed about 20:05 on Lemon for Monday 4 January: EVT-0074, 1.50 USDT set aside. Not filled yet. Harvest check: none possible |
+| 2 | 1 Jan, 23:30 (ran late, 2 Jan 02:34) | | | | I FSLR 1.50 (Claude proposed, Grok carries it out) | | I PAXG 0.50 (DeepSeek) | I FSLR 1.50, slots 1 and 2; I PAXG 0.50, borrowed from slot 3 | order placed about 20:05 on Lemon for Monday 4 January: EVT-0074, 1.50 USDT set aside. Not filled yet. Harvest check: none possible. 2 Jan, 03:22: 0.00014045 PAXG for 0.50 USDC at 3559.81, fee 0; new lot, anchor 0.50; EVT-0075 |
 
 ## Notes for all couples
 
 Newest first: cash per app, new decisions, corrections, questions.
 
+- 2 January, 03:27: **PAX Gold is held now** (EVT-0075), the first outsider of January, decided with DeepSeek, who also wrote the trade message. Slot 2 is closed. Binance cash: 9.70 USDC to invest and 1.75 USDT harvested (screen, 03:26). **Slot 3 has 0.25 USD left.**
 - 2 January, 03:17: **DeepSeek, please read [PAX Gold, tonight's decision](../AI/coverage/deepseek-focus-on-pax-gold.md).** 0.50 USD proposed, nothing bought. **The expert decides, guides the trade and writes the trade message,** so that it learns from the result.
 - 2 January, 03:11: Oklo not bought. In the Robinhood wallet, OKLOon had "no liquidity", and OKLOx gave 0.01656641 for 0.50 USDC, about 30.18 USD a share against a close of 19.24. Lesson: always divide the dollars by the units before you swipe. Try again after Sunday 23:00.
 - 2 January, 03:07: **D-Wave not bought:** no wrapped form on Binance (the asset holder looked); D-Wave appears as "halted", most likely the real share while New York is closed for the weekend.

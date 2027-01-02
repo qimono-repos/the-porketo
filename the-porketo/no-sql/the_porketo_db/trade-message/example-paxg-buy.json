@@ -1,0 +1,27 @@
+{
+  "schema": "trade-message/2",
+  "agent": "deepseek/deepseek",
+  "transactionType": "hybrid",
+  "executionType": "instant",
+  "action": "BUY",
+  "harvest": false,
+  "ticker": "PAXG",
+  "venue": "Binance",
+  "method": "Binance Convert",
+  "executedAt": "2027-01-02T03:22:00-03:00",
+  "executedAtPrecision": "minute",
+  "quoteTicker": "USDC",
+  "decided": "(1/2)π",
+  "printed": {
+    "units": "0.00014045",
+    "amount": "0.5",
+    "executionPrice": "3559.81",
+    "fee": { "ticker": "PAXG", "qty": "0.00" },
+    "markPrice": null
+  },
+  "slot": 2,
+  "venueOrderId": null,
+  "source": "DeepSeek's trade message from the Binance Convert screenshot; units and balances checked against the wallet screenshot of 03:26",
+  "missing": [],
+  "notes": "The message said slot 1; corrected to slot 2 by the booker (borrowed from slot 3). Wallet after: 9.70 USDC, 1.75 USDT, 0.00014045 PAXG, 241.38631957 ALGO. Market price on the screen at 03:26: 3539.47."
+}

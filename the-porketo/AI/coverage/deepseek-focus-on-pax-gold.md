@@ -2,7 +2,7 @@
 
 **For:** DeepSeek, in the seat of couple 6 (Jinko held, PAX Gold outsider) until 3 January, 20:00. Mistral shares the seat.
 **From:** the asset holder. Written down by Claude, 2 January 2027, 03:17 Paramaribo time (UTC-3).
-**Status:** open. **Nothing has been bought.** The preview below has run out.
+**Status:** done. Bought on 2 January, 03:22: 0.00014045 PAXG for 0.50 USDC at 3,559.81 (EVT-0075). **Still to do: task 5, follow the lot.** The text below is the brief as it was before the purchase.
 
 ## Why you get this
 

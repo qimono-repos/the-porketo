@@ -137,7 +137,7 @@ db.trades_v2.aggregate([{ $group: { _id: { $ifNull: ["$order", "$_id"] }, onOrde
 4. **Make the document** with the next number, compare it with the receipt and set `bookedBy` to your own name, such as `xai/grok`:
 
    ```bash
-   bb -cp .:../../../SCRIPTS trade_message.clj book message.json EVT-0075
+   bb -cp .:../../../SCRIPTS trade_message.clj book message.json EVT-0076
    ```
 5. **Insert it** into `trades_v2` and read it back. If MongoDB says that the number exists, another teammate was faster: first look whether it is the same trade. If not, take the next number.
 6. **Update** the decision log and the handoff, so that the others know.
