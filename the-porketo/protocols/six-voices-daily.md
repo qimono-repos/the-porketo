@@ -25,7 +25,7 @@ A **couple** is two assets: one that is **held**, and one **outsider** that is n
 
 1. Each expert looks up live prices first, then gives **one final order**: invest or harvest. No "if", no second option.
 2. **Hold, wait or do nothing is a fatal error for an expert.** It is paralysis.
-3. The asset holder may pick one order, several or none, and has the last word.
+3. The asset holder picks one order or several, and has the last word. **No action is the worst result of a slot** (the asset holder, 2 January 2027): if a move is possible, we make it. It is not forbidden, because it can happen: an expert without tokens, a network problem, an app that fails. Then write the reason in the log. Experts never recommend it.
 4. **The limit is on the picks, not on the voices:** 0.75 USD of investment a slot, or 1.50 USD a day over the two slots. Harvests do not count.
 5. An order that is not picked expires. The couple speaks again at the next slot.
 6. An outsider can only be invested in until some of it is held.
@@ -84,6 +84,8 @@ Stop at the first line that is possible:
 3. **Invest in one of the two**, whichever scores better on the [buy criteria](../DECISIONS/strategy/2026-10-16-buy-and-harvest-decision-criteria.md): the fall from the 2-month high and the news.
 
 Never harvest at or below the anchor just to avoid holding. Invest instead. If one market is closed, choose the other asset. If both are closed, give the order for the next opening. If the app has no cash and nothing can be harvested, say so and name the order that comes first once cash is back.
+
+**When nothing can be harvested,** look first for an asset that moves differently from what we bought last. Ten purchases that fall together are one coin toss. Prefer the app where a small order costs least.
 
 ## When a model leaves
 

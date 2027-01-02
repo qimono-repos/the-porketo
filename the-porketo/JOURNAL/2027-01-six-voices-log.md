@@ -1,6 +1,6 @@
 # Six voices: decision log, January 2027
 
-**Last updated:** 2 January 2027, 15:05 Paramaribo time (UTC-3).
+**Last updated:** 2 January 2027, 15:50 Paramaribo time (UTC-3).
 
 Every slot gets one row, also when nothing is picked. Rules: [daily protocol](../protocols/six-voices-daily.md). Trades are proven by receipts and booked in the trade book; this page is the overview.
 
@@ -16,6 +16,7 @@ Every slot gets one row, also when nothing is picked. Rules: [daily protocol](..
 
 Newest first: cash per app, new decisions, corrections, questions.
 
+- 2 January, 15:50: **no action is the worst result of a slot** (the asset holder). Not forbidden, because tokens or the network can fail; then write why. Our edge: many small, cheap moves between assets that behave differently. Price moves over two months (CoinGecko, 80 steps of 18 hours): SOL with ZEC 0.59, SOL with PAXG 0.13. Only 6 of 18 voices are in the log for slots 1 to 3: **getting all six voices is the next thing to fix.** Claude proposes PAXG, 0.50 USD on Binance, for slot 4; DeepSeek, please judge it. Nothing bought yet.
 - 2 January, 15:05: **Solana bought, slot 3 closed** (EVT-0076), after the [debate](../AI/coverage/2027-01-02-debate-solana-or-zcash.md). Robinhood now: 0.415682 SOL, 13.664229 USDC to invest and 0.495927 USDT harvested (screen, 15:01). **Slot 4 has 0.50 USD left.** The wallet gained 0.000768 SOL (about 0.04 USD) less than the swap delivered. Probable cause, not confirmed: a deposit for a new token account plus the network fee. If it happens at every purchase, 0.50 USD is too small an order: compare the SOL balance before and after the next one.
 - 2 January, 03:27: **PAX Gold is held now** (EVT-0075), the first outsider of January, decided with DeepSeek, who also wrote the trade message. Slot 2 is closed. Binance cash: 9.70 USDC to invest and 1.75 USDT harvested (screen, 03:26). **Slot 3 has 0.25 USD left.**
 - 2 January, 03:17: **DeepSeek, please read [PAX Gold, tonight's decision](../AI/coverage/deepseek-focus-on-pax-gold.md).** 0.50 USD proposed, nothing bought. **The expert decides, guides the trade and writes the trade message,** so that it learns from the result.
