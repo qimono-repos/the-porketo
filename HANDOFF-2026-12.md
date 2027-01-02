@@ -1,7 +1,7 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
 **For:** any language model (Claude, ChatGPT, Copilot, DeepSeek, Grok, Kimi, Meta, Mistral, Qwen) or person continuing this work with the asset holder.
-**Written by:** Claude, 29 December 2026. **Last updated:** 2 January 2027, 02:50 Paramaribo time (GMT-3).
+**Written by:** Claude, 29 December 2026. **Last updated:** 2 January 2027, 02:54 Paramaribo time (GMT-3).
 
 **Save one address only, the front door:** <https://github.com/qimono-repos/fundamento/blob/trunk/wiki/knowledge-transfer/the-porketo-door.md>. It never changes and always points to the current handoff. **Links for other models use the normal GitHub page** (`github.com/.../blob/trunk/...`), not the raw address, which fails for some of them. **Start every voice with "Read: handoff of" and the "Last updated" time above.**
 
@@ -15,7 +15,7 @@
 
 **Order placed, not filled yet: EVT-0074.** First Solar, 1.50 USDT = (1 + 1/2)π on Lemon, scheduled for the open of Monday 4 January. It uses the 6 units of slots 1 and 2. **The money is already set aside:** Lemon's free cash is 24.13 by calculation (25.63 − 1.50), and 1.50 is on order. On Monday a `BUY` or a `CANCEL` with `order: EVT-0074` closes it ([two sides](the-porketo/no-sql/the_porketo_db/trade-message/README.md#orders-that-wait-two-sides-two-events)). Whoever gets the receipt books it.
 
-**Slot 2 is still open** (2 January 02:34): no harvest possible. The asset holder wants to borrow 0.50 to 1.00 USD from slot 3 for an investment; not picked yet. Crypto fell after new strikes on Iran: SOL 57.28, ALGO 0.1033 (CoinGecko, 02:30), both below their anchors.
+**Slot 2 is still open** (2 January 02:34): no harvest possible. The asset holder wants to borrow 0.50 to 1.00 USD from slot 3 for an investment; not picked yet. IBM (as IBMB) is proposed, and [Qwen is asked to speak first](the-porketo/AI/coverage/qwen-focus-on-ibm-urgent.md). Crypto fell after new strikes on Iran: SOL 57.28, ALGO 0.1033 (CoinGecko, 02:30), both below their anchors.
 
 **Next step: slot 3, Saturday 2 January, 11:30.** Harvests first: SOL from about 61.41, ALGO big lot above 0.1123, small lot above 0.1172. Then 0.75 USD to invest. Crypto and wrapped stocks (bStocks) trade this weekend; US stocks reopen on Monday 4 January at 11:30 Paramaribo time. Before that open, look again at the First Solar order.
 

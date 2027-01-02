@@ -9,7 +9,7 @@ This page only keeps the list of couples. The couple is the job; the model is on
 | Ask about | Couple | First ask | If absent, ask | Notes |
 |---|---|---|---|---|
 | **Algorand** (ALGO), Zcash (ZEC) | 1 | Meta | Kimi, back on 25 January | not in the repository yet |
-| **Anthropic** (ANT), IBM | 2 | Qwen | nobody yet | not in the repository yet |
+| **Anthropic** (ANT), IBM | 2 | Qwen | nobody yet | [urgent task: focus on IBM](qwen-focus-on-ibm-urgent.md) |
 | **IonQ** (IONQ), D-Wave (QBTS) | 3 | ChatGPT | nobody yet | [ChatGPT](2026-12-30-chatgpt-ionq-qbts.md) |
 | **First Solar** (FSLR), Rigetti (RGTI) | 4 | Grok | Microsoft Copilot, also at weekends | [Grok](../../../AI/grok-2026-12-31-picks.md) |
 | **Solana** (SOL), Oklo (OKLO) | 5 | Claude | ChatGPT | [Claude](2026-12-31-claude-sol-oklo.md) |
