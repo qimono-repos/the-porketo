@@ -1,6 +1,6 @@
 # Six voices: decision log, January 2027
 
-**Last updated:** 2 January 2027, 03:07 Paramaribo time (UTC-3).
+**Last updated:** 2 January 2027, 03:17 Paramaribo time (UTC-3).
 
 Every slot gets one row, also when nothing is picked. Rules: [daily protocol](../protocols/six-voices-daily.md). Trades are proven by receipts and booked in the trade book; this page is the overview.
 
@@ -15,6 +15,8 @@ Every slot gets one row, also when nothing is picked. Rules: [daily protocol](..
 
 Newest first: cash per app, new decisions, corrections, questions.
 
+- 2 January, 03:17: **DeepSeek, please read [PAX Gold, tonight's decision](../AI/coverage/deepseek-focus-on-pax-gold.md).** 0.50 USD proposed, nothing bought. **The expert decides, guides the trade and writes the trade message,** so that it learns from the result.
+- 2 January, 03:11: Oklo not bought. In the Robinhood wallet, OKLOon had "no liquidity", and OKLOx gave 0.01656641 for 0.50 USDC, about 30.18 USD a share against a close of 19.24. Lesson: always divide the dollars by the units before you swipe. Try again after Sunday 23:00.
 - 2 January, 03:07: **D-Wave not bought:** no wrapped form on Binance (the asset holder looked); D-Wave appears as "halted", most likely the real share while New York is closed for the weekend.
 - 2 January, 03:07: **the asset holder wants to invest in Oklo.** Last close 19.24; wrapped (OKLOon, Ondo) 18.86, under our limit of 19 (decision 18). No wrapped Oklo was found on Binance either. To test when US trading restarts, Sunday 3 January 23:00: a preview of OKLOon and QBTSon in the Robinhood wallet, on Solana. Not confirmed that the wallet offers them. Against Oklo now: planned sales by the founders' trusts may start on 12 January.
 - 2 January, 03:03: **slot 2 is open again.** The asset holder wants 0.50 USD of D-Wave, wrapped, on Binance, borrowed from slot 3 ([plan](../RESEARCH/events/2027-01-ces-2027.md#the-d-wave-plan)). Waiting for the Convert preview; no receipt yet.
