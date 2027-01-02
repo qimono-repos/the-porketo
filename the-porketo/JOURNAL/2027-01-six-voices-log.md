@@ -1,6 +1,6 @@
 # Six voices: decision log, January 2027
 
-**Last updated:** 1 January 2027, 20:20 Paramaribo time (UTC-3).
+**Last updated:** 2 January 2027, 02:45 Paramaribo time (UTC-3).
 
 Every slot gets one row, also when nothing is picked. Rules: [daily protocol](../protocols/six-voices-daily.md). Trades are proven by receipts and booked in the trade book; this page is the overview.
 
@@ -9,12 +9,13 @@ Every slot gets one row, also when nothing is picked. Rules: [daily protocol](..
 | Slot | Date and time | 1 ALGO/ZEC | 2 ANT/IBM | 3 IONQ/QBTS | 4 FSLR/RGTI | 5 SOL/OKLO | 6 JKS/PAXG | Picked | Done (receipt) |
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 1 Jan, 11:30 (ran late, from 16:13) | H ALGO 1.75 (Meta) | | | | H SOL 0.50 (Claude) | | H ALGO 1.75, H SOL 0.50 | 16:48, 15.72948691 ALGO for 1.75 USDT at 0.111256, fee 0; new anchor 20.11 (market price 0.1122); EVT-0072. 17:28, 0.00826784 SOL for 0.495927 USDT; new anchor 24.71 (market price 60.58); EVT-0073 |
-| 2 | 1 Jan, 23:30 | | | | I FSLR 1.50 (Claude proposed, Grok carries it out) | | | I FSLR 1.50, slots 1 and 2 | order placed about 20:05 on Lemon for Monday 4 January: EVT-0074, 1.50 USDT set aside. Not filled yet |
+| 2 | 1 Jan, 23:30 (ran late, 2 Jan 02:34) | | | | I FSLR 1.50 (Claude proposed, Grok carries it out) | | | I FSLR 1.50, slots 1 and 2 | order placed about 20:05 on Lemon for Monday 4 January: EVT-0074, 1.50 USDT set aside. Not filled yet. Harvest check: none possible |
 
 ## Notes for all couples
 
 Newest first: cash per app, new decisions, corrections, questions.
 
+- 2 January, 02:45: **no harvest at slot 2.** SOL 57.28 (lot worth 23.36, anchor 24.71, harvest from about 61.41). ALGO 0.1033 (big lot 18.50 against 20.11, small lot 6.43 against 7.30; break-even at 0.1123 and 0.1172). CoinGecko, 02:30. Crypto fell after new US and Israeli strikes on Iran; US stocks reopen on Monday 4 January. Look at the First Solar order again before that open.
 - 1 January, 20:20: an order that waits gets two events: `ORDER` now, `BUY` or `CANCEL` later. Lemon cash: 24.13 free by calculation, 1.50 on order.
 - 1 January, 20:08: **any teammate who can write to MongoDB books trades.** No gatekeeper. Insert only, never change or delete.
 - 1 January, 18:13: the trade message is now version 2, and the trade book is the collection `trades_v2`.
