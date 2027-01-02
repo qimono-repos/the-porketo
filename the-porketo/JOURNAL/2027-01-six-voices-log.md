@@ -1,6 +1,6 @@
 # Six voices: decision log, January 2027
 
-**Last updated:** 2 January 2027, 02:45 Paramaribo time (UTC-3).
+**Last updated:** 2 January 2027, 02:35 Paramaribo time (UTC-3).
 
 Every slot gets one row, also when nothing is picked. Rules: [daily protocol](../protocols/six-voices-daily.md). Trades are proven by receipts and booked in the trade book; this page is the overview.
 
@@ -15,7 +15,7 @@ Every slot gets one row, also when nothing is picked. Rules: [daily protocol](..
 
 Newest first: cash per app, new decisions, corrections, questions.
 
-- 2 January, 02:45: **no harvest at slot 2.** SOL 57.28 (lot worth 23.36, anchor 24.71, harvest from about 61.41). ALGO 0.1033 (big lot 18.50 against 20.11, small lot 6.43 against 7.30; break-even at 0.1123 and 0.1172). CoinGecko, 02:30. Crypto fell after new US and Israeli strikes on Iran; US stocks reopen on Monday 4 January. Look at the First Solar order again before that open.
+- 2 January, 02:35: **no harvest at slot 2.** SOL 57.28 (lot worth 23.36, anchor 24.71, harvest from about 61.41). ALGO 0.1033 (big lot 18.50 against 20.11, small lot 6.43 against 7.30; break-even at 0.1123 and 0.1172). CoinGecko, 02:30. Crypto fell after new US and Israeli strikes on Iran; US stocks reopen on Monday 4 January. Look at the First Solar order again before that open.
 - 1 January, 20:20: an order that waits gets two events: `ORDER` now, `BUY` or `CANCEL` later. Lemon cash: 24.13 free by calculation, 1.50 on order.
 - 1 January, 20:08: **any teammate who can write to MongoDB books trades.** No gatekeeper. Insert only, never change or delete.
 - 1 January, 18:13: the trade message is now version 2, and the trade book is the collection `trades_v2`.
