@@ -8,6 +8,9 @@
 2. **One form per asset, never both.** Hold IBM or its wrapped form, not the two at once. One form, one app, one set of lots.
 3. **A closed market is no reason to skip a stock.** Buy the wrapped form on Binance at any hour, or schedule the order in Lemon for the next opening.
 
+4. **New stock positions go through Binance, as wrapped assets** (the asset holder, 2 January, 02:58). Lemon already holds a large part of the money, so no new asset is opened there. Lemon is only for harvesting, and adding to, what it already holds: Anthropic and the solar names. IonQ is also held there; it was not named.
+   *Consequence:* a stock without a confirmed wrapped form on Binance, such as D-Wave, cannot be opened for now. The First Solar order for 4 January stays valid.
+
 ## Which forms we use
 
 | App | Form | Trades |

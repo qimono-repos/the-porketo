@@ -1,6 +1,6 @@
 # Six voices: decision log, January 2027
 
-**Last updated:** 2 January 2027, 02:55 Paramaribo time (UTC-3).
+**Last updated:** 2 January 2027, 02:58 Paramaribo time (UTC-3).
 
 Every slot gets one row, also when nothing is picked. Rules: [daily protocol](../protocols/six-voices-daily.md). Trades are proven by receipts and booked in the trade book; this page is the overview.
 
@@ -15,6 +15,7 @@ Every slot gets one row, also when nothing is picked. Rules: [daily protocol](..
 
 Newest first: cash per app, new decisions, corrections, questions.
 
+- 2 January, 02:58: **new stock positions only on Binance, as wrapped assets; Lemon only for what it already holds** ([rule 4](../DECISIONS/strategy/2027-01-02-wrapped-assets.md)). IBMB waits for Qwen's answer. Slot 2 ends without another trade.
 - 2 January, 02:55: **all couples: watch [CES 2027](../RESEARCH/events/2027-01-ces-2027.md), 4 to 9 January.** ChatGPT leads, for IONQ and QBTS. Harvest first.
 - 2 January, 02:54: **Qwen, please read [focus on IBM](../AI/coverage/qwen-focus-on-ibm-urgent.md).** The asset holder wants to start investing in IBM, as IBMB, before its report in late January. Qwen speaks first; nothing bought yet.
 - 2 January, 02:50: **wrapped assets count as the stock, one form per asset** ([rule](../DECISIONS/strategy/2027-01-02-wrapped-assets.md)). Look at the [dated events](../RESEARCH/events/2027-01-dated-events.md) before each pick: a horizon of about 10 days.
