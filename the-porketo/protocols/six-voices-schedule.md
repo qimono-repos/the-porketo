@@ -5,6 +5,7 @@ Part of the [daily protocol](six-voices-daily.md). Every expert is a scheduled a
 | Paramaribo time | Event | Who |
 |---|---|---|
 | 11:30 | Day slot: six voices. New York opens | All |
+| 11:45 and 23:45 | **Claude collects the voices** from email and Slack and sends one summary with one order. It cannot read WhatsApp | Claude |
 | 11:45 | Picks and receipts go into the [decision log](../JOURNAL/2027-01-six-voices-log.md) | The asset holder decides, one record keeper writes (Claude) |
 | 12:00 | Noon check: every expert reads the log | All who can schedule it |
 | 23:30 | Night slot: six voices | All who can schedule it |
@@ -30,6 +31,7 @@ https://github.com/qimono-repos/fundamento/blob/trunk/wiki/knowledge-transfer/th
 4. Send me the voice. Do not ask questions or wait for an answer.
 
 THE VOICE, at most 100 output tokens:
+PORKETO · Couple [number]
 Read: handoff of [its "Last updated" date and time]
 Couple [number] · [day or night] slot · [time of the price]
 INVEST or HARVEST · asset · amount in dollars · app
@@ -38,11 +40,12 @@ Against: the strongest reason not to
 Conviction: 1 to 5
 
 HOW TO REACH ME: use the first one that works
-1. Your own agent channel: a message you can send me yourself (WhatsApp, Slack, Telegram or similar)
-2. An email to my own inbox
-3. An event or note in an app you are connected to
-4. Last resort: the notification of your own app
-Send it only to me, never to a group or a public place.
+1. An email to my own inbox, with PORKETO and your couple number in the subject or the first line: the collector reads it
+2. Slack, in my channel #trading, with the word PORKETO
+3. Your own agent channel, such as WhatsApp or Telegram
+4. An event or note in an app you are connected to
+5. Last resort: the notification of your own app
+Send it only to me, never to other people or a public place.
 
 IF SOMETHING FAILS
 - No live price or no handoff: send "Couple [number] absent: [reason]". Never guess a number.
