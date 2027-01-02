@@ -1,6 +1,6 @@
 # Six voices: decision log, January 2027
 
-**Last updated:** 2 January 2027, 03:27 Paramaribo time (UTC-3).
+**Last updated:** 2 January 2027, 15:05 Paramaribo time (UTC-3).
 
 Every slot gets one row, also when nothing is picked. Rules: [daily protocol](../protocols/six-voices-daily.md). Trades are proven by receipts and booked in the trade book; this page is the overview.
 
@@ -10,11 +10,13 @@ Every slot gets one row, also when nothing is picked. Rules: [daily protocol](..
 |---|---|---|---|---|---|---|---|---|---|
 | 1 | 1 Jan, 11:30 (ran late, from 16:13) | H ALGO 1.75 (Meta) | | | | H SOL 0.50 (Claude) | | H ALGO 1.75, H SOL 0.50 | 16:48, 15.72948691 ALGO for 1.75 USDT at 0.111256, fee 0; new anchor 20.11 (market price 0.1122); EVT-0072. 17:28, 0.00826784 SOL for 0.495927 USDT; new anchor 24.71 (market price 60.58); EVT-0073 |
 | 2 | 1 Jan, 23:30 (ran late, 2 Jan 02:34) | | | | I FSLR 1.50 (Claude proposed, Grok carries it out) | | I PAXG 0.50 (DeepSeek) | I FSLR 1.50, slots 1 and 2; I PAXG 0.50, borrowed from slot 3 | order placed about 20:05 on Lemon for Monday 4 January: EVT-0074, 1.50 USDT set aside. Not filled yet. Harvest check: none possible. 2 Jan, 03:22: 0.00014045 PAXG for 0.50 USDC at 3559.81, fee 0; new lot, anchor 0.50; EVT-0075 |
+| 3 | 2 Jan, 11:30 (traded 14:35) | I ZEC 0.25 (3) | | | | I SOL 0.50 (3) (Claude) | | I SOL 0.50, 0.25 of it borrowed from slot 4 | 14:35:02, wallet +0.00790298 SOL for 0.50 USDC; new lot, anchor 0.50; EVT-0076 |
 
 ## Notes for all couples
 
 Newest first: cash per app, new decisions, corrections, questions.
 
+- 2 January, 15:05: **Solana bought, slot 3 closed** (EVT-0076), after the [debate](../AI/coverage/2027-01-02-debate-solana-or-zcash.md). Robinhood now: 0.415682 SOL, 13.664229 USDC to invest and 0.495927 USDT harvested (screen, 15:01). **Slot 4 has 0.50 USD left.** The wallet gained 0.000768 SOL (about 0.04 USD) less than the swap delivered. Probable cause, not confirmed: a deposit for a new token account plus the network fee. If it happens at every purchase, 0.50 USD is too small an order: compare the SOL balance before and after the next one.
 - 2 January, 03:27: **PAX Gold is held now** (EVT-0075), the first outsider of January, decided with DeepSeek, who also wrote the trade message. Slot 2 is closed. Binance cash: 9.70 USDC to invest and 1.75 USDT harvested (screen, 03:26). **Slot 3 has 0.25 USD left.**
 - 2 January, 03:17: **DeepSeek, please read [PAX Gold, tonight's decision](../AI/coverage/deepseek-focus-on-pax-gold.md).** 0.50 USD proposed, nothing bought. **The expert decides, guides the trade and writes the trade message,** so that it learns from the result.
 - 2 January, 03:11: Oklo not bought. In the Robinhood wallet, OKLOon had "no liquidity", and OKLOx gave 0.01656641 for 0.50 USDC, about 30.18 USD a share against a close of 19.24. Lesson: always divide the dollars by the units before you swipe. Try again after Sunday 23:00.

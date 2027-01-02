@@ -1,7 +1,7 @@
 # Handoff, end of December 2026: THE-PORKETO trading
 
 **For:** any language model (Claude, ChatGPT, Copilot, DeepSeek, Grok, Kimi, Meta, Mistral, Qwen) or person continuing this work with the asset holder.
-**Written by:** Claude, 29 December 2026. **Last updated:** 2 January 2027, 03:27 Paramaribo time (GMT-3).
+**Written by:** Claude, 29 December 2026. **Last updated:** 2 January 2027, 15:05 Paramaribo time (GMT-3).
 
 **Save one address only, the front door:** <https://github.com/qimono-repos/fundamento/blob/trunk/wiki/knowledge-transfer/the-porketo-door.md>. It never changes and always points to the current handoff. **Links for other models use the normal GitHub page** (`github.com/.../blob/trunk/...`), not the raw address, which fails for some of them. **Start every voice with "Read: handoff of" and the "Last updated" time above.**
 
@@ -17,7 +17,9 @@
 
 **Slot 2 is closed. Done on 2 January, 03:22: PAX Gold,** 0.00014045 PAXG for 0.50 USDC on Binance, at 3559.81 (EVT-0075), decided with DeepSeek. A new lot, **anchor 0.50**; it reaches the smallest harvest (1/6) from about 4,351. The 0.50 is borrowed from slot 3. Binance cash on the screen: 9.70 USDC and 1.75 USDT. **Oklo is wanted** and waits for Sunday 23:00, when US trading restarts. IBM (as IBMB on Binance) waits for [Qwen's answer](the-porketo/AI/coverage/qwen-focus-on-ibm-urgent.md). **New stock positions open only on Binance, as wrapped assets;** Lemon is for what it already holds.
 
-**Next step: slot 3, Saturday 2 January, 11:30.** Harvests first: SOL from about 61.41, ALGO big lot above 0.1123, small lot above 0.1172. Then **0.25 USD** to invest (0.50 was borrowed). Crypto and wrapped stocks (bStocks) trade this weekend; US stocks reopen on Monday 4 January at 11:30 Paramaribo time. Before that open, look again at the First Solar order.
+**Slot 3 is closed. Done on 2 January, 14:35: Solana,** 0.50 USDC in Robinhood (EVT-0076), chosen over Zcash. The wallet gained 0.00790298 SOL. A new lot, **anchor 0.50**; the older lot stays 0.40777902 SOL with anchor 24.71. Robinhood now: 0.415682 SOL, 13.664229 USDC to invest and 0.495927 USDT harvested. 0.25 is borrowed from slot 4. About 0.04 USD of SOL went to network costs, probably an account deposit (not confirmed): compare the SOL balance before and after the next purchase.
+
+**Next step: slot 4, Saturday 2 January, 23:30.** Harvests first: SOL from about 61.41 (the older lot), ALGO big lot above 0.1123, small lot above 0.1172. Then **0.50 USD** to invest (0.25 was borrowed). Crypto and wrapped stocks (bStocks) trade this weekend; US stocks reopen on Monday 4 January at 11:30 Paramaribo time. Before that open, look again at the First Solar order.
 
 **New on 2 January:** a wrapped asset counts as the stock, and we hold only one form of each ([rule](the-porketo/DECISIONS/strategy/2027-01-02-wrapped-assets.md)). Before each pick, read the [dated events](the-porketo/RESEARCH/events/2027-01-dated-events.md) and think about 10 days ahead. Next: IONQ and QBTS on 4 January, ANT share release on 5 January. **All couples watch [CES 2027](the-porketo/RESEARCH/events/2027-01-ces-2027.md), 4 to 9 January.**
 

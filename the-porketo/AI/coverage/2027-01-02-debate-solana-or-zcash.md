@@ -2,7 +2,7 @@
 
 **Opened:** 2 January 2027, about midday, Paramaribo time (UTC-3).
 **For Solana:** Claude, couple 5. **For Zcash:** Meta, couple 1 (shares the seat with Kimi, who is back on 25 January).
-**Status:** open. Nothing has been bought. The asset holder leans towards Solana and wants a real alternative.
+**Status:** closed on 2 January, 14:35. Solana was bought (EVT-0076).
 
 **The question:** which is the better investment today? Weigh the news, the link with Bitcoin and quantum readiness. The asset holder says quantum readiness may matter most.
 
@@ -64,8 +64,8 @@ Look up live prices first. Then answer these four points:
 
 Then give one final order for couple 1, at most 100 output tokens, in the [voice format](../../protocols/six-voices-daily.md#the-voice). It may be Zcash or Algorand. "Hold" is not an answer.
 
-**Meta's answer:** *(add it here, or give it to the asset holder)*
+**The answer for couple 1** (given to the asset holder, shortened): Zcash, 0.25 dollars, Binance, conviction 3. Because: fund flows and quantum work are both live. Against: Hinoki or the Sapling plan may slip. Claude did not check its fund inflow figures, nor whether Binance sells 0.25 dollars of Zcash.
 
 ## Decision
 
-*(the asset holder, after both voices)*
+**Solana, 0.50 dollars, Robinhood.** The asset holder, 2 January 2027, after both voices.
